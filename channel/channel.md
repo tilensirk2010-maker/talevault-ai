@@ -5,7 +5,7 @@
 - Who watches (age, what they want from me): [not known yet, ask]
 - Usual video length: serial episodes 40 to 52 s; "In This Town" story 2:54
 - Upload days and time: about one a day since 2026-12-22 (three on 2026-12-25); no fixed time. Channel says "New stories every week."
-- Three channels like mine: @Alexfilms1725 (true history), @robloxcalypzi ("In This Town" stories, main model), @Bloxystory-w2y ("In This Town" Shorts), @BorkyYT (Roblox "what if" stories), @Giangiu-Eng (3D "what if" stories with clever twists), @Crovvle ("In this world" mysteries), @stickpsy101 (40-second stick figure Shorts)
+- Three channels like mine: @Alexfilms1725 (true history), @robloxcalypzi ("In This Town" stories, main model), @Bloxystory-w2y ("In This Town" Shorts), @BorkyYT (Roblox "what if" stories), @Giangiu-Eng (3D "what if" stories with clever twists), @Crovvle ("In this world" mysteries), @stickpsy101 (40-second stick figure Shorts), @tyc3xmegashorts (big-picture "In this town" stories)
 - What my best video so far did right: too early to say (21 channel views in all)
 
 ## Formats
@@ -65,6 +65,15 @@
 - The last words run straight into the first line, so a replay feels like one story.
 - Dating advice does not fit TaleVault. Use the shape for family, friends, pets and school.
 
+## MEGASHORTS, @tyc3xmegashorts (added 2026-12-25, checked the same day)
+
+- 139K subscribers, 290 videos, 278M views. Most of that came from 14 to 31 second edits of other people's clips (74M, 35M). Do not copy that part: reused clips risk copyright claims and losing monetization.
+- The newest uploads are "In this town" style stories, 2:24 to 2:51 long. Blade Over Our Heads: 6.7M in about a day. My Gaze Kills: 1.5M. Dad Holds Up The Sky: 1.1M. The other nine: 27K to 138K.
+- Opens on one huge picture you can see at once (a blade over the town, a dad holding the sky).
+- Everybody believes something and nobody ever checked. The kid checks, and the truth is different.
+- A gesture shown early (Dad's arm over my head) returns as the last picture with a new meaning.
+- A side character comes back in different stories (Mrs. Dabney), so the stories feel like one world.
+
 ## TaleVault recipe (the user asked for videos built from all the channels they send)
 
 Use this for every new script, with our own stories:
@@ -79,3 +88,5 @@ Use this for every new script, with our own stories:
 8. 0:55 to 2:20 long, a new picture for each phrase, one-word captions, titles that say the rule.
 9. When it fits, let the last line lead back into the first, so the video loops (StickPsy101).
 10. Now and then make a quick one: 30 to 45 seconds, one small moment everybody knows (StickPsy101).
+11. The first picture must be huge and clear with the sound off. A gesture from early on comes back at the end with a new meaning (MEGASHORTS).
+12. Reuse a side character across stories, so it feels like one town (MEGASHORTS). Ours: Nina's grandma.
