@@ -5,7 +5,7 @@
 - Who watches (age, what they want from me): [not known yet, ask]
 - Usual video length: serial episodes 40 to 52 s; "In This Town" story 2:54
 - Upload days and time: about one a day since 2026-12-22 (three on 2026-12-25); no fixed time. Channel says "New stories every week."
-- Three channels like mine: @Alexfilms1725 (true history), @robloxcalypzi ("In This Town" stories, main model), @Bloxystory-w2y ("In This Town" Shorts), @BorkyYT (Roblox "what if" stories), @Giangiu-Eng (3D "what if" stories with clever twists), @Crovvle ("In this world" mysteries)
+- Three channels like mine: @Alexfilms1725 (true history), @robloxcalypzi ("In This Town" stories, main model), @Bloxystory-w2y ("In This Town" Shorts), @BorkyYT (Roblox "what if" stories), @Giangiu-Eng (3D "what if" stories with clever twists), @Crovvle ("In this world" mysteries), @stickpsy101 (40-second stick figure Shorts)
 - What my best video so far did right: too early to say (21 channel views in all)
 
 ## Formats
@@ -56,6 +56,15 @@
 - One-word titles with an emoji: only one of 12 took off, so keep our titles that say the rule.
 - Darker than our stories. Take the mystery, not the cruelty.
 
+## StickPsy101 (added 2026-12-25, checked the same day)
+
+- 2D stick figure Shorts about small couple habits. Joined Nov 27, 2026: 4.57K subscribers, 29 videos, 12.5M views. Top: 7.2M, 1.4M, 1.0M, 810K. Most are 0:26 to 0:44 long, about one a day.
+- One tiny moment everybody knows per video, never two.
+- Opens on the moment, then a warning ("That's a great sign, unless...").
+- Explains the feeling with one childhood picture (asleep in the back seat, someone awake in front).
+- The last words run straight into the first line, so a replay feels like one story.
+- Dating advice does not fit TaleVault. Use the shape for family, friends, pets and school.
+
 ## TaleVault recipe (the user asked for videos built from all the channels they send)
 
 Use this for every new script, with our own stories:
@@ -68,3 +77,5 @@ Use this for every new script, with our own stories:
 6. True stories: open on one absurd fact and stay deadpan (Alexfilms).
 7. The last line changes what the story meant, or is a short dry joke. No like or subscribe ask.
 8. 0:55 to 2:20 long, a new picture for each phrase, one-word captions, titles that say the rule.
+9. When it fits, let the last line lead back into the first, so the video loops (StickPsy101).
+10. Now and then make a quick one: 30 to 45 seconds, one small moment everybody knows (StickPsy101).

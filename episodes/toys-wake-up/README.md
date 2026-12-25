@@ -8,6 +8,7 @@
 
 - Early rule "they freeze exactly how they are" is a joke with the robot, then the ending.
 - "Mine never did" sounds like Button does not care. The twist turns it around: he was awake every year.
+- The last line fixes the rule: he wakes every year, so he could let go, and does not. It also leads back into "Once a year" when the video loops.
 
 ## Pictures, by beat
 
