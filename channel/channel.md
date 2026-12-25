@@ -5,7 +5,7 @@
 - Who watches (age, what they want from me): [not known yet, ask]
 - Usual video length: serial episodes 40 to 52 s; "In This Town" story 2:54
 - Upload days and time: about one a day since 2026-12-22 (three on 2026-12-25); no fixed time. Channel says "New stories every week."
-- Three channels like mine: @Alexfilms1725 (true history), @robloxcalypzi ("In This Town" stories, main model), @Bloxystory-w2y ("In This Town" Shorts), @BorkyYT (Roblox "what if" stories), @Giangiu-Eng (3D "what if" stories with clever twists)
+- Three channels like mine: @Alexfilms1725 (true history), @robloxcalypzi ("In This Town" stories, main model), @Bloxystory-w2y ("In This Town" Shorts), @BorkyYT (Roblox "what if" stories), @Giangiu-Eng (3D "what if" stories with clever twists), @Crovvle ("In this world" mysteries)
 - What my best video so far did right: too early to say (21 channel views in all)
 
 ## Formats
@@ -47,14 +47,23 @@
 - The clever plan turns out to be for someone he loves, then a short dry joke ends it.
 - A returning hero makes a series. The channel says openly that the voice is synthetic and most stories are fiction.
 
-## TaleVault recipe (the user asked for videos built from all five channels)
+## Crovvle (added 2026-12-25, checked the same day)
+
+- "In this world" Roblox stories, 663 subscribers, 12 videos, 1:46 to 2:46 long. One video (Photo) has 959K views; five have 22K to 54K; the other six are under 3.5K.
+- The big one opens with the rule, then a disaster to someone the hero loves, then an open question, all in about 11 seconds.
+- One or two physical details planted early (eyes drawn on shoe soles, green laces) solve the mystery later.
+- The villain is someone the hero trusts, and the last line shows the full cost of the rule.
+- One-word titles with an emoji: only one of 12 took off, so keep our titles that say the rule.
+- Darker than our stories. Take the mystery, not the cruelty.
+
+## TaleVault recipe (the user asked for videos built from all the channels they send)
 
 Use this for every new script, with our own stories:
 
-1. First line: the strange rule or claim, in one breath (Calypzi, GianGiu, BorkyYT).
+1. First line: the strange rule or claim, in one breath (Calypzi, GianGiu, BorkyYT). Right after it, a personal problem and an open question (Crovvle).
 2. Four or five quick jokes about how people live with the rule (BorkyYT).
 3. One friend, pet or family member the hero cares about (Calypzi, Bloxystory).
-4. Plant one small thing early that looks like a joke. It decides the ending (GianGiu, BorkyYT).
+4. Plant one small thing early that looks like a joke. It decides the ending (GianGiu, BorkyYT, Crovvle).
 5. Ask what the viewer is thinking, then answer it (GianGiu).
 6. True stories: open on one absurd fact and stay deadpan (Alexfilms).
 7. The last line changes what the story meant, or is a short dry joke. No like or subscribe ask.
