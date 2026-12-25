@@ -5,7 +5,7 @@
 - Who watches (age, what they want from me): [not known yet, ask]
 - Usual video length: serial episodes 40 to 52 s; "In This Town" story 2:54
 - Upload days and time: about one a day since 2026-12-22 (three on 2026-12-25); no fixed time. Channel says "New stories every week."
-- Three channels like mine: @Alexfilms1725 (true history), @robloxcalypzi ("In This Town" stories, main model), @Bloxystory-w2y ("In This Town" Shorts)
+- Three channels like mine: @Alexfilms1725 (true history), @robloxcalypzi ("In This Town" stories, main model), @Bloxystory-w2y ("In This Town" Shorts), @BorkyYT (Roblox "what if" stories)
 - What my best video so far did right: too early to say (21 channel views in all)
 
 ## Formats
@@ -29,3 +29,11 @@
 - Shape of the top ones: rule in the first sentence, two or three quick funny examples, one friendship or crush, the rule turns on the hero, a feeling at the end. 1:07 to 2:52 long.
 - Alex_Films: started Dec 2026, 27 subscribers, about 1,300 views on most stories, 284 to 511 on the first four Top 5 parts. Opens on one absurd true fact, deadpan.
 - Use the shape, never their stories, words or footage. "Every lie grows a tail" (Bloxystory) is already close to my lie story.
+
+## BorkyYT (added 2026-12-25, checked the same day)
+
+- 202K subscribers. Top Shorts: 12.5M (dogs can say one sentence), 11.5M, 9.5M, 8.2M (the floor really is lava). Newest ones start lower, so judge after days, not hours.
+- Shape: one childhood "what if" as the rule, then four or five fast jokes about how the town lives with it, then one friend or pet, and the last line changes what everything meant.
+- What looks like a weakness early on (carrying cushions everywhere) is what saves the day.
+- Pace: about 200 words a minute, no pauses. Titles are short and say the rule.
+- Copy the shape only, never the stories, words or footage.
