@@ -5,7 +5,7 @@
 - Who watches (age, what they want from me): [not known yet, ask]
 - Usual video length: serial episodes 40 to 52 s; "In This Town" story 2:54
 - Upload days and time: about one a day since 2026-12-22 (three on 2026-12-25); no fixed time. Channel says "New stories every week."
-- Three channels like mine: @Alexfilms1725 (true history), @robloxcalypzi ("In This Town" stories, main model), @Bloxystory-w2y ("In This Town" Shorts), @BorkyYT (Roblox "what if" stories)
+- Three channels like mine: @Alexfilms1725 (true history), @robloxcalypzi ("In This Town" stories, main model), @Bloxystory-w2y ("In This Town" Shorts), @BorkyYT (Roblox "what if" stories), @Giangiu-Eng (3D "what if" stories with clever twists)
 - What my best video so far did right: too early to say (21 channel views in all)
 
 ## Formats
@@ -37,3 +37,25 @@
 - What looks like a weakness early on (carrying cushions everywhere) is what saves the day.
 - Pace: about 200 words a minute, no pauses. Titles are short and say the rule.
 - Copy the shape only, never the stories, words or footage.
+
+## GianGiu-Eng (added 2026-12-25, checked the same day)
+
+- English channel of @giangiu2482. Joined Nov 26, 2026: 5.08K subscribers, 16 videos, 8.8M views. Three videos made almost all of it: 5.1M (school and prison are almost the same, 0:54), 2.2M (smartest man steals the Mona Lisa), 1.2M (smartest man in Alcatraz). Most others sit at 20K to 56K.
+- The first line is a strange claim or a "What if". The proof starts in the next sentence.
+- Every small thing comes back: a mug, a spoon, "See you tomorrow, they say."
+- It asks the question the viewer is thinking ("How does he open it?") and answers at once.
+- The clever plan turns out to be for someone he loves, then a short dry joke ends it.
+- A returning hero makes a series. The channel says openly that the voice is synthetic and most stories are fiction.
+
+## TaleVault recipe (the user asked for videos built from all five channels)
+
+Use this for every new script, with our own stories:
+
+1. First line: the strange rule or claim, in one breath (Calypzi, GianGiu, BorkyYT).
+2. Four or five quick jokes about how people live with the rule (BorkyYT).
+3. One friend, pet or family member the hero cares about (Calypzi, Bloxystory).
+4. Plant one small thing early that looks like a joke. It decides the ending (GianGiu, BorkyYT).
+5. Ask what the viewer is thinking, then answer it (GianGiu).
+6. True stories: open on one absurd fact and stay deadpan (Alexfilms).
+7. The last line changes what the story meant, or is a short dry joke. No like or subscribe ask.
+8. 0:55 to 2:20 long, a new picture for each phrase, one-word captions, titles that say the rule.
