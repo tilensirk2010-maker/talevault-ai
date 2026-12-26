@@ -1,0 +1,491 @@
+{
+"mara": {
+"eyelashes": "eyelashes02",
+"teeth": "teeth_base",
+"race": {
+"caucasian": 1
+},
+"male": 0.05,
+"age": 0.44,
+"weight": 0.42,
+"muscle": 0.5,
+"height": 0.55,
+"skin": "skin_young_caucasian_female_bare.jpg",
+"eye": "green",
+"hair": "toigo_blunt_bob",
+"outfit": "toigo_female_double-breasted_suit",
+"shoes": "shoes06",
+"eyebrows": "eyebrow009",
+"m": {
+"eyebrows": {
+"tint": "#6b4a35"
+},
+"outfit": {
+"lum": 1.0
+},
+"hair": {
+"tint": "#6e6058"
+}
+},
+"d": {
+"head/head-oval": 0.5,
+"nose/nose-scale-horiz-decr": 0.35,
+"nose/nose-point-up": 0.3,
+"*eyes/eye-scale-incr": 0.3,
+"*cheek/cheek-bones-incr": 0.3,
+"mouth/mouth-lowerlip-volume-incr": 0.25,
+"mouth/mouth-upperlip-volume-incr": 0.2,
+"chin/chin-width-decr": 0.3
+},
+"strands": {
+"n": 6500,
+"over": 0.3,
+"w": 0.006,
+"wave": 0.1
+}
+},
+"ivo": {
+"eyelashes": "eyelashes01",
+"teeth": "teeth_base",
+"race": {
+"caucasian": 1
+},
+"male": 1,
+"age": 0.93,
+"weight": 0.6,
+"muscle": 0.5,
+"height": 0.52,
+"skin": "skin_old_caucasian_male.jpg",
+"eye": "blue",
+"hair": "short04",
+"outfit": "toigo_male_double-breasted_suit",
+"shoes": "shoes06",
+"eyebrows": "eyebrow011",
+"m": {
+"hair": {
+"tint": "#c9c6bf"
+},
+"eyebrows": {
+"tint": "#d0ccc4"
+}
+},
+"cap": 1,
+"d": {
+"head/head-square": 0.4,
+"nose/nose-scale-vert-incr": 0.35,
+"nose/nose-hump-incr": 0.5,
+"nose/nose-volume-incr": 0.5,
+"*eyes/eye-bag-incr": 0.6,
+"*ears/ear-scale-incr": 0.5,
+"*ears/ear-lobe-incr": 0.5,
+"neck/neck-double-incr": 0.3,
+"mouth/mouth-laugh-lines-in": 0.5
+}
+},
+"timo": {
+"eyelashes": "eyelashes01",
+"teeth": "teeth_base",
+"race": {
+"caucasian": 1
+},
+"male": 1,
+"age": 0.25,
+"weight": 0.5,
+"muscle": 0.5,
+"height": 0.5,
+"skin": "skin_young_caucasian_male2_bare.jpg",
+"eye": "brown",
+"hair": "culturalibre_hair_05",
+"outfit": "male_casualsuit05",
+"shoes": "shoes02",
+"eyebrows": "eyebrow001",
+"m": {
+"outfit": {
+"tint": "#ff7a5c",
+"lum": 1.5
+},
+"eyebrows": {
+"tint": "#7a5a40"
+}
+},
+"d": {
+"*ears/ear-wing-incr": 0.5,
+"nose/nose-point-up": 0.45,
+"head/head-round": 0.4,
+"*eyes/eye-scale-incr": 0.25,
+"*cheek/cheek-volume-incr": 0.4
+}
+},
+"adele": {
+"eyelashes": "eyelashes02",
+"teeth": "teeth_base",
+"race": {
+"african": 1
+},
+"male": 0,
+"age": 0.66,
+"weight": 0.5,
+"muscle": 0.5,
+"height": 0.55,
+"skin": "skin_middleage_african_female.jpg",
+"eye": "brown",
+"hair": "rehmanpolanski_hair_bun_brown",
+"outfit": "male_casualsuit05",
+"shoes": "shoes01",
+"eyebrows": "eyebrow006",
+"m": {
+"hair": {
+"tint": "#4a3d36"
+},
+"eyebrows": {
+"tint": "#1a1310"
+},
+"outfit": {
+"tint": "#5f86c8",
+"lum": 1.6
+}
+},
+"d": {
+"*cheek/cheek-bones-incr": 0.5,
+"chin/chin-width-decr": 0.3
+}
+},
+"bruno": {
+"eyelashes": "eyelashes01",
+"teeth": "teeth_base",
+"race": {
+"caucasian": 1
+},
+"male": 1,
+"age": 0.68,
+"weight": 0.95,
+"muscle": 0.5,
+"height": 0.6,
+"skin": "skin_middleage_caucasian_male.jpg",
+"eye": "brownlight",
+"hair": "short01",
+"outfit": "male_casualsuit01",
+"shoes": "shoes02",
+"eyebrows": "eyebrow012",
+"m": {
+"eyebrows": {
+"tint": "#2c1f18"
+}
+},
+"d": {
+"head/head-round": 0.6,
+"neck/neck-double-incr": 0.7,
+"nose/nose-volume-incr": 0.5,
+"*cheek/cheek-volume-incr": 0.6
+}
+},
+"tall": {
+"eyelashes": "eyelashes01",
+"teeth": "teeth_base",
+"race": {
+"caucasian": 1
+},
+"male": 1,
+"age": 0.6,
+"weight": 0.25,
+"muscle": 0.35,
+"height": 0.7,
+"skin": "skin_young_caucasian_male_bare.jpg",
+"eye": "ice",
+"hair": "culturalibre_hair_02",
+"outfit": "male_elegantsuit01",
+"shoes": "shoes01",
+"eyebrows": "eyebrow002",
+"m": {
+"eyebrows": {
+"tint": "#1c1512"
+},
+"body": {
+"tint": "#dfe3e6"
+}
+},
+"d": {
+"head/head-rectangular": 0.5,
+"head/head-fat-decr": 0.8,
+"*cheek/cheek-bones-incr": 0.8,
+"*cheek/cheek-volume-decr": 0.7,
+"*eyes/eye-scale-incr": 0.35,
+"chin/chin-height-incr": 0.4,
+"mouth/mouth-scale-horiz-incr": 0.5
+}
+},
+"lena": {
+"eyelashes": "eyelashes02",
+"teeth": "teeth_base",
+"race": {
+"caucasian": 1
+},
+"male": 0.05,
+"age": 0.6,
+"weight": 0.55,
+"muscle": 0.5,
+"height": 0.55,
+"skin": "skin_middleage_caucasian_female.jpg",
+"eye": "brownlight",
+"hair": "toigo_curled_under_bob",
+"outfit": "male_casualsuit05",
+"shoes": "shoes06",
+"eyebrows": "eyebrow003",
+"m": {
+"eyebrows": {
+"tint": "#8a5a3a"
+}
+},
+"d": {
+"head/head-round": 0.5,
+"nose/nose-point-up": 0.2,
+"*cheek/cheek-volume-incr": 0.4,
+"mouth/mouth-angles-up": 0.4
+},
+"strands": {
+"n": 6500,
+"over": 0.15,
+"w": 0.006,
+"wave": 0.05
+}
+},
+"c1": {
+"eyelashes": "eyelashes01",
+"teeth": "teeth_base",
+"race": {
+"caucasian": 1
+},
+"male": 0,
+"age": 0.62,
+"weight": 0.6,
+"muscle": 0.5,
+"height": 0.5,
+"skin": "skin_middleage_caucasian_female.jpg",
+"eye": "brown",
+"hair": "long01",
+"outfit": "male_casualsuit05",
+"shoes": "shoes04",
+"eyebrows": "eyebrow003",
+"m": {
+"outfit": {
+"tint": "#c8a05a",
+"lum": 1.5
+},
+"eyebrows": {
+"tint": "#4a3020"
+}
+},
+"d": {
+"head/head-round": 0.4
+}
+},
+"c2": {
+"eyelashes": "eyelashes01",
+"teeth": "teeth_base",
+"race": {
+"caucasian": 1
+},
+"male": 1,
+"age": 0.6,
+"weight": 0.55,
+"muscle": 0.6,
+"height": 0.6,
+"skin": "skin_middleage_caucasian_male.jpg",
+"eye": "blue",
+"hair": "short04",
+"outfit": "male_casualsuit05",
+"shoes": "shoes02",
+"eyebrows": "eyebrow012",
+"m": {
+"outfit": {
+"tint": "#5a7ab0",
+"lum": 1.3
+},
+"eyebrows": {
+"tint": "#3a281c"
+}
+},
+"d": {
+"head/head-square": 0.6,
+"nose/nose-volume-incr": 0.4
+}
+},
+"c3": {
+"eyelashes": "eyelashes01",
+"teeth": "teeth_base",
+"race": {
+"caucasian": 1
+},
+"male": 0,
+"age": 0.9,
+"weight": 0.62,
+"muscle": 0.45,
+"height": 0.42,
+"skin": "skin_old_caucasian_female.jpg",
+"eye": "grey",
+"hair": "rehmanpolanski_hair_bun_brown",
+"outfit": "male_casualsuit05",
+"shoes": "shoes01",
+"eyebrows": "eyebrow006",
+"m": {
+"outfit": {
+"tint": "#b07ac0",
+"lum": 1.4
+},
+"hair": {
+"tint": "#d8d4cc"
+},
+"eyebrows": {
+"tint": "#a8a298"
+}
+},
+"d": {
+"head/head-round": 0.5
+}
+},
+"c4": {
+"eyelashes": "eyelashes01",
+"teeth": "teeth_base",
+"race": {
+"african": 1
+},
+"male": 1,
+"age": 0.5,
+"weight": 0.45,
+"muscle": 0.55,
+"height": 0.62,
+"skin": "skin_young_african_male.jpg",
+"eye": "darkbrown",
+"hair": "afro01",
+"outfit": "male_casualsuit01",
+"shoes": "shoes02",
+"eyebrows": "eyebrow001",
+"m": {
+"eyebrows": {
+"tint": "#14100d"
+}
+},
+"d": {}
+},
+"c5": {
+"eyelashes": "eyelashes01",
+"teeth": "teeth_base",
+"race": {
+"asian": 1
+},
+"male": 0,
+"age": 0.5,
+"weight": 0.45,
+"muscle": 0.5,
+"height": 0.52,
+"skin": "skin_young_asian_female.jpg",
+"eye": "darkbrown",
+"hair": "ponytail01",
+"outfit": "male_casualsuit05",
+"shoes": "shoes04",
+"eyebrows": "eyebrow009",
+"m": {
+"outfit": {
+"tint": "#e06a6a",
+"lum": 1.5
+},
+"eyebrows": {
+"tint": "#1c1410"
+}
+},
+"d": {
+"head/head-oval": 0.4
+}
+},
+"c6": {
+"eyelashes": "eyelashes01",
+"teeth": "teeth_base",
+"race": {
+"caucasian": 1
+},
+"male": 1,
+"age": 0.92,
+"weight": 0.45,
+"muscle": 0.45,
+"height": 0.5,
+"skin": "skin_old_caucasian_male.jpg",
+"eye": "lightblue",
+"hair": "short04",
+"outfit": "male_elegantsuit01",
+"shoes": "shoes06",
+"eyebrows": "eyebrow011",
+"m": {
+"hair": {
+"tint": "#e0dcd4"
+},
+"eyebrows": {
+"tint": "#c9c4ba"
+}
+},
+"d": {
+"nose/nose-hump-incr": 0.6,
+"head/head-rectangular": 0.5
+}
+},
+"c7": {
+"eyelashes": "eyelashes01",
+"teeth": "teeth_base",
+"race": {
+"asian": 1
+},
+"male": 1,
+"age": 0.27,
+"weight": 0.55,
+"muscle": 0.5,
+"height": 0.55,
+"skin": "skin_young_asian_male.jpg",
+"eye": "darkbrown",
+"hair": "short01",
+"outfit": "male_casualsuit05",
+"shoes": "shoes02",
+"eyebrows": "eyebrow001",
+"m": {
+"outfit": {
+"tint": "#e8c84a",
+"lum": 1.6
+},
+"eyebrows": {
+"tint": "#1c1410"
+}
+},
+"d": {
+"head/head-round": 0.5
+}
+},
+"c8": {
+"eyelashes": "eyelashes01",
+"teeth": "teeth_base",
+"race": {
+"caucasian": 1
+},
+"male": 0,
+"age": 0.24,
+"weight": 0.5,
+"muscle": 0.5,
+"height": 0.5,
+"skin": "skin_young_caucasian_female_bare.jpg",
+"eye": "blue",
+"hair": "elvs_double_mh_braid",
+"outfit": "male_casualsuit05",
+"shoes": "shoes04",
+"eyebrows": "eyebrow009",
+"m": {
+"outfit": {
+"tint": "#6ac0b0",
+"lum": 1.6
+},
+"eyebrows": {
+"tint": "#4a3424"
+}
+},
+"d": {
+"head/head-round": 0.4,
+"*cheek/cheek-volume-incr": 0.4
+}
+}
+}

@@ -1,0 +1,2 @@
+cd "$(dirname "$0")"; rm -rf ch; for fr in .10 .92; do for j in 0 1 2 3; do (L=""; for((i=j;i<144;i+=4)); do L="$L,$i"; done; PICK=${L:1} FR=$fr node run.js pick ch/$fr | grep -v done) & done; wait; done
+for p in 0 1 2; do rm -rf ch/t; mkdir ch/t; for((i=p*48;i<p*48+48;i++)); do n=$(printf %03d $i); cp ch/.10/$n.jpg ch/t/${n}a.jpg; cp ch/.92/$n.jpg ch/t/${n}b.jpg; done; ffmpeg -v error -y -pattern_type glob -i "ch/t/*.jpg" -vf "scale=320:-1,tile=8x12" -frames:v 1 ch/p$p.jpg; done; echo CHDONE

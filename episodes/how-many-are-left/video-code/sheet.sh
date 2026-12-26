@@ -1,0 +1,2 @@
+# sheet.sh out cols fr shot...   (pictures of the shots at the moment fr)
+cd "$(dirname "$0")"; o=$1; c=$2; fr=$3; shift 3; rm -rf $o; A=("$@"); for j in 0 1 2 3; do L=""; for((i=j;i<${#A[@]};i+=4)); do L="$L,${A[i]}"; done; [ -n "$L" ] && (PICK=${L:1} FR=$fr timeout 118 node run.js pick $o 2>&1 | grep -v ^done | head -5) & done; wait; ffmpeg -v error -y -pattern_type glob -i "$o/*.jpg" -vf "scale=${SZ:-640}:-1,tile=$c" -frames:v 1 $o.jpg; ls $o | tr '\n' ' '
