@@ -1,6 +1,6 @@
 # Once A Year, Every Toy Wakes Up
 
-- Narration: `story.txt` (first person, past tense). Status: draft, waiting for a yes before the video is made.
+- Narration: `story.txt` (first person, past tense). Status: video made (1080x1920, 2:22), not uploaded yet.
 - Everything here is invented. No real people, brands or known toy characters.
 - Best upload day: December 30 or 31, because the story happens on the last night of the year.
 
@@ -23,4 +23,8 @@
 | PAYOFF | Snowy street, socks, the boy with the box, the eye blinks, the jump |
 | END | Silence, snow, frozen toys in the windows; Nina at school with the bear stuck to her |
 
-Voices needed: Nina (narrator), Grandma, one school kid.
+Voices (ElevenLabs through Composio, about 18 cents in total): Nina = Jessica, Grandma = Lily, school kid = Laura.
+
+Music and sound effects are made in code (`video-code/mix.py`), nothing licensed.
+
+`video-code/` holds the code for the pictures and sound. The voice files are not saved here.
