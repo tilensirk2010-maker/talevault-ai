@@ -1,0 +1,9 @@
+# Four Came Out
+
+- Invented horror story, 53 seconds. Nothing in it is true. No blood, no violence.
+- Same look as `six-steps-scary-house` (same house, rain and movie colours), plus four people, a car and a dining room.
+- Voices: Will (big brother), Chris (Dad), Sarah (Mom), Jessica (Sam and the fifth voice). Cost: 4.8 cents.
+- Clue for the comments: at "Five." the child at the far end of the table is not Sam.
+- Audience: scary, so not for small children. Upload as "not made for kids".
+- Plan: post live on Saturday Jan 2, 2027 at 21:10 (Nova Gorica), only after the user has seen it.
+- Rebuild: put `video-code/` next to a copy of `six-steps-scary-house/video-code` (textures from `tex.py`, `npm i`), run `python3 build.py`, `python mix.py four`, then `rend.sh`.
