@@ -14,6 +14,7 @@
 
 - Now: Shorts only.
 - The user wants the Shorts to not look mass produced: every Short gets its own storyteller, music, caption style and joke format, and goes out at a different time (one in the afternoon, one in the evening, never the same minute).
+- Uploading (user's choice, 2026-12-26): do not use YouTube's schedule for new videos. Show the user the video first, then upload it as public at the planned time (set a reminder for that time, and keep the video file somewhere it will still exist then). The videos already scheduled for Dec 26-30, 2026 stay scheduled.
 - After YouTube is connected and about 30 Shorts are uploaded: remind the user to make a long video. Start with about 5 minutes.
 - Long story ideas: "I'm The Only Kid In My Town With A Shadow", "Everyone In My Town Forgets Me At Midnight", "I'm The Only One In My Town Who Can Hear The Clock".
 
