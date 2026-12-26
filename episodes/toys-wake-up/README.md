@@ -1,6 +1,6 @@
 # Once A Year, Every Toy Wakes Up
 
-- Narration: `story.txt` (first person, past tense). Status: video made (1080x1920, 2:22), not uploaded yet.
+- Narration: `story.txt` (first person, past tense). Status: uploaded 2026-12-26, goes public 2026-12-30 18:45 (Nova Gorica): https://youtube.com/shorts/NRs_yIVKFqo
 - Everything here is invented. No real people, brands or known toy characters.
 - Best upload day: December 30 or 31, because the story happens on the last night of the year.
 
