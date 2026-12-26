@@ -5,7 +5,7 @@
 - Who watches (age, what they want from me): [not known yet, ask]
 - Usual video length: serial episodes 40 to 52 s; "In This Town" story 2:54
 - Upload days and time: about one a day since 2026-12-22 (three on 2026-12-25); no fixed time. Channel says "New stories every week."
-- Three channels like mine: @Alexfilms1725 (true history), @robloxcalypzi ("In This Town" stories, main model), @Bloxystory-w2y ("In This Town" Shorts), @BorkyYT (Roblox "what if" stories), @Giangiu-Eng (3D "what if" stories with clever twists), @Crovvle ("In this world" mysteries), @stickpsy101 (40-second stick figure Shorts), @tyc3xmegashorts (big-picture "In this town" stories)
+- Three channels like mine: @Alexfilms1725 (true history), @robloxcalypzi ("In This Town" stories, main model), @Bloxystory-w2y ("In This Town" Shorts), @BorkyYT (Roblox "what if" stories), @Giangiu-Eng (3D "what if" stories with clever twists), @Crovvle ("In this world" mysteries), @stickpsy101 (40-second stick figure Shorts), @tyc3xmegashorts (big-picture "In this town" stories), @AshFilmsYT (long 25 to 39 minute town stories)
 - What my best video so far did right: too early to say (21 channel views in all)
 
 ## Formats
@@ -74,6 +74,19 @@
 - A gesture shown early (Dad's arm over my head) returns as the last picture with a new meaning.
 - A side character comes back in different stories (Mrs. Dabney), so the stories feel like one world.
 
+## AshFilms, @AshFilmsYT (added 2026-12-26, checked the same day)
+
+- LONG videos, not Shorts: 24 to 39 minutes each, plus two compilations of 4 to 5 hours. No Shorts found on the channel.
+- Account made May 2026, first visible video about Dec 12, 2026. 15.5K subscribers, 27 videos, 4.2M views in about two weeks. One or two videos a day.
+- Top: The Only Town Left On Earth 522K, The ONLY Giant In My Town 469K, Most Hated Kid 454K, Only Boy 381K, Only Poor Kid 318K. Newest ones start at 18K to 105K.
+- Titles: "I'm The Only ... In My Town", "Everyone In My Town ... Except Me". The hero is the odd one out, and the title says it.
+- First 40 seconds: the rule, then a list of the wildest things that will happen this week, as teasers without the answer. Then "It all started with a [small thing]" and "You see, my town is called ...".
+- A countdown the viewer can follow ("on Saturday at noon").
+- Funny exact numbers (400 people, 79,212 boos, 6 minutes for the ladder).
+- Ordinary-looking oddities (every chair has a seat belt, the pies are always warm) are all explained by the twist.
+- The end goes back over the clues, tells what happened to every side character, and closes with a short dry line that turns the title around.
+- Use the shape only, never their towns, names or jokes.
+
 ## TaleVault recipe (the user asked for videos built from all the channels they send)
 
 Use this for every new script, with our own stories:
@@ -90,3 +103,5 @@ Use this for every new script, with our own stories:
 10. Now and then make a quick one: 30 to 45 seconds, one small moment everybody knows (StickPsy101).
 11. The first picture must be huge and clear with the sound off. A gesture from early on comes back at the end with a new meaning (MEGASHORTS).
 12. Reuse a side character across stories, so it feels like one town (MEGASHORTS). Ours: Nina's grandma.
+13. For longer videos (4 minutes or more): after the rule, tease three or four wild moments that are coming, start with "It all started with a ...", and use a countdown. At the end, explain the clues and say what happened to everybody (AshFilms).
+14. Use exact funny numbers instead of "many" or "a lot" (AshFilms).
