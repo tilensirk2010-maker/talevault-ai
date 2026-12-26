@@ -1,6 +1,7 @@
 # My channel
 
-- Channel name: Tale Vault, @TaleVault-newstorieseveryweek, ID UCQn9RUKllFCJi2gDm0AP8Kw, made 2026-12-26. Connected through Composio (account alias "Tale Vault"). Ask before every upload, change or publish; the first upload goes up as private.
+- Channel name: Tale Vault, @TaleVault-newstorieseveryweek, ID UCQn9RUKllFCJi2gDm0AP8Kw, made 2026-12-26. Connected through Composio (account alias "Tale Vault"). Ask before every upload, change or publish.
+- Made for kids: the user chose "not made for kids" for every upload (2026-12-26). If a story is clearly aimed at young children, say so before uploading.
 - First channel: @Newstories-everyweek, 8 subscribers on 2026-12-25
 - Niche, in one line: short scripted stories with a twist, as vertical Shorts
 - Who watches (age, what they want from me): [not known yet, ask]
