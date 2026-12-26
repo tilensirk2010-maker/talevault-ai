@@ -235,20 +235,21 @@ def storm():
         if t<T('c3'):add(fx,tabor(1,1),t,.10+.01*i if i%2==0 else .05)
     e=T('c3')+.42;add(fx,gong(31,4),e,1.0);roar(e+.4,1.7,1.25,52);rumble(e,D,.7);CUT(.06,('b7','b8','b9','b10','c0','d8','d9','d10','c3'))
 def crunch_():n=int(.09*SR);return filt(rng.normal(size=n),[300,2600],'band')*np.exp(-np.arange(n)/SR*45)
+_Q=None
+q=.30;bass=(38,41,45,44,43,46,50,49,45,49,52,50,38,45,41,37);mel=((1,74),(1.66,77),(2.5,76),(4,73),(5.66,74),(6.5,69),(9,72),(9.66,74),(10.5,70),(12,69),(13,68),(13.66,69))
+def sneak(a,b,top=1,sn=1):
+    i=0
+    while a+i*q<b-.05:
+        t=a+i*q;k=i%16;add(mus,pluck(bass[k],.42),t,.75);add(mus,tuba(bass[k],.12,.12),t)
+        if k%4==3:add(mus,pluck(bass[k]+12,.16),t+q*.66,.3)
+        if sn and i%2:add(mus,clap(.8),t,.16);add(fx,clk(1),t,.05)
+        add(mus,tick(),t+q*.66,.05)
+        if top:
+            for bt,n in mel:
+                if int(bt)==k:add(mus,bell(n,1.1,.6),t+(bt%1)*q,.34)
+        i+=1
 def crown():
     # my own sneaky detective tune in D minor: walking bass, finger snaps, soft bells
-    q=.30;bass=(38,41,45,44,43,46,50,49,45,49,52,50,38,45,41,37);mel=((1,74),(1.66,77),(2.5,76),(4,73),(5.66,74),(6.5,69),(9,72),(9.66,74),(10.5,70),(12,69),(13,68),(13.66,69))
-    def sneak(a,b,top=1,sn=1):
-        i=0
-        while a+i*q<b-.05:
-            t=a+i*q;k=i%16;add(mus,pluck(bass[k],.42),t,.75);add(mus,tuba(bass[k],.12,.12),t)
-            if k%4==3:add(mus,pluck(bass[k]+12,.16),t+q*.66,.3)
-            if sn and i%2:add(mus,clap(.8),t,.16);add(fx,clk(1),t,.05)
-            add(mus,tick(),t+q*.66,.05)
-            if top:
-                for bt,n in mel:
-                    if int(bt)==k:add(mus,bell(n,1.1,.6),t+(bt%1)*q,.34)
-            i+=1
     w=lambda k,i:next(l for l in d['L'] if l['k']==k)['w'][i][1]
     add(fx,gong(38,2.5),0,.35);sneak(0,T('a4')-.05);ding(T('a1')+.35,.18)
     for i in range(4):add(mus,brass((50+i*2,57+i*2),.35,.34),w('a2',i)-.03);add(fx,whoosh(),w('a2',i)-.12,.25)
@@ -268,6 +269,19 @@ def crown():
     for i in range(6):add(mus,pluck((62,61,62,65,64,61)[i],.12),T('b10')+.15+i*.27,.6);add(fx,crunch_(),T('b10')+.15+i*.27,.10)
     sneak(T('b11'),T('b12'),0,1);riser(T('b11')+.4,T('b12')+.1,.08);add(fx,gong(38,2.6),T('b12')+.5,.8);add(mus,brass((50,57,62,65),1.2,.55),T('b12')+.5)
     sneak(T('b13')-.05,T('b14')+.1);add(fx,chirp(1400,300,.9),T('b14')+.25,.10);add(fx,chirp(300,1500,.8),D-1.1,.10);[add(fx,clk(i%2),T('b14')+.2+i*.09,.18) for i in range(16)];add(mus,brass((50,57,62),.7,.4),D-1.35);CUT(.05,('a4','a7','b1','b7','b8','b12'))
+def answer():
+    add(fx,gong(38,2.5),0,.35);sneak(0,T('a4')-.05);add(mus,brass((50,56,62),.7,.4),T('a0')+.42)
+    for i in range(5):add(fx,bup(700+i*90,1000+i*110,.06),T('a1')+.08+i*.09,.3)
+    add(fx,whoosh(),T('a1')+.8,.35);ding(T('a3')+.35,.35);add(mus,brass((53,57,62),.8,.45),T('a3')+.35)
+    u=T('a4')+.42;add(fx,clk(1),u,.8);n=int(.8*SR);add(fx,filt(rng.normal(size=n),[250,2600],'band')*env(n,.04,.5),u+.05,.55);[add(fx,bup(260+i*35,120,.08),u+.1+i*.07,.25) for i in range(8)]
+    sneak(T('a4')+1.0,T('a6')+.32,0,1);add(fx,boing(260,.5),T('a5')+1.05,.35)
+    u=T('a6')+.35;add(fx,clk(0),u,1.0);add(fx,thud(),u,.6);hush(u+.02,T('a7')+.05,.0);add(fx,bell(98,.5,.5),T('a6')+.95,.4);add(fx,whoosh(),T('a6')+1.0,.25)
+    sneak(T('a7'),T('a10')-.32,1,1);steps(T('a7')+.4,T('a7')+1.2,.22,.12,0)
+    for i in range(7):add(fx,crunch_(),T('a8')+.1+i*.27,.12)
+    n=int(.62*SR);add(fx,filt(rng.normal(size=n),[300,2500],'band')*np.linspace(0,1,n)**1.6*env(n,.05,.02),T('a10')-.62,.3)
+    add(fx,gong(38,2.6),T('a10')+.05,.7);add(mus,brass((50,57,62,66),1.1,.6),T('a10'));add(fx,thud(),T('a10'),.7)
+    sneak(T('a11'),T('a13')+.6,1,1);whine(T('a11')+.8,.5,.08)
+    u=T('a13')+.78;hush(u-.2,u-.02,.0);pop_(u,.7);slide(u,.4,400,1200,.10);[add(mus,bell(m_,2.2,.9),u+.22+i*.06,.45) for i,m_ in enumerate((74,78,81,86))];add(mus,brass((50,57,62,66),1.5,.6),u+.2);add(mus,kick(),u+.2,.8);crowd(u+.2,D-.1,.10,.3);CUT(.05,('a4','a6','a10','a11'))
 def slide_():return chirp(700,240,.45)
 def snow():
     # my own winter waltz in G: bells and piano; sad part slow in E minor; at the end everybody together
@@ -330,7 +344,7 @@ def snow():
         i+=1
     crowd(e,T('c11')+1.4,.14,.4);[add(mus,bell(n,2.6),D-1.0+j*.05,.4) for j,n in enumerate((67,71,74,79))];ding(T('c11')+1.7,.35);CUT(.045,('b2','c0','c1','c3','c4','c5'))
 clamp=lambda x:min(1,max(0,x))
-{'giant':giant,'storm':storm,'snow':snow,'crown':crown}[NM]()
+{'giant':giant,'storm':storm,'snow':snow,'crown':crown,'answer':answer}[NM]()
 sil=np.convolve(sil,np.ones(2400)/2400,'same');mus=mus*sil
 ir=rng.normal(size=int(.9*SR))*np.exp(-np.arange(int(.9*SR))/SR*6);ir=filt(ir,3500,'low');ir/=np.sqrt((ir**2).sum());mus=mus+.16*fftconvolve(mus,ir)[:N];fx=fx+.1*fftconvolve(fx,ir)[:N]
 # bring the music of every video to the same level before mixing
