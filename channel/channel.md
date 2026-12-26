@@ -104,6 +104,9 @@
 
 - "Killer dot" reel by playwhereabouts (a puzzle game's channel): 32 s, about 2.1M views in about a day and a half. A house seen from above, five colored dots with eyes, a clock that runs through the day. The power goes out, White is dead, the door is locked from the inside. "You already saw how the killer got in. Which dot did it? Comment the color. Or watch again." What works: the clue is really in the video, so people watch again and comment their guess; the end runs back into the start. Idea of ours: the stolen crown in a museum (the thief stands still as a statue: five statues before the lights go out, four after; the shoes tell who).
 
+- "Giant wolf" reel by goopie.yt: 131 s, about 792K plays. "In this town, a giant wolf blows away whole villages." Three little pigs as three towns, each safe in its own way. What works: an old story everybody knows, made huge, with a new ending. Our version: episodes/giant-egg.
+- "Swimming pool" reel by hiddenhome.3d: 50 s. A cut-open picture shows how a pool is built. What works: a chain of "But..." and "So...", one problem per sentence, ends with "Congratulations". Our version: episodes/crane-down.
+
 ## TaleVault recipe (the user asked for videos built from all the channels they send)
 
 Use this for every new script, with our own stories:
