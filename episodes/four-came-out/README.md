@@ -7,4 +7,4 @@
 - Audience: scary, so not for small children. Upload as "not made for kids".
 - Plan: post live on Saturday Jan 2, 2027 at 21:10 (Nova Gorica), only after the user has seen it.
 - Rebuild: put `video-code/` next to a copy of `six-steps-scary-house/video-code` (textures from `tex.py`, `npm i`), run `python3 build.py`, `python mix.py four`, then `rend.sh`.
-- Status: finished and sent to the user on Dec 26, waiting for their OK. 53.0 s, 1080x1920, -14.2 LUFS.
+- Status: the user watched it and said yes on Dec 26. Post live on Jan 2, 2027 at 21:10, title 1. 53.0 s, 1080x1920, -14.2 LUFS.
