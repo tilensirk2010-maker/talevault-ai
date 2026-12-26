@@ -1,6 +1,6 @@
 # I Made A Scary Story In 6 Steps
 
-- Quick Short, 38 seconds. Status: video made 2026-12-26 and sent to the user, not uploaded (waiting for a time).
+- Quick Short, 38 seconds. Status: video made 2026-12-26 and sent to the user, not uploaded (goes out Wednesday 2026-12-30 at 21:05 Slovenian time, public, not scheduled on YouTube, not made for kids).
 - Everything is invented. Idea of the wipes: the "City" reel the user sent; house, story and twist are our own.
 - Voice: Callum (4 cents). Music, storm and effects made in code.
 - Twist: the shadow already stands next to the ugly house at 0:02, so people go back to check. The last picture cuts back to the storm.

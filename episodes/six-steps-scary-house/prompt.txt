@@ -1,0 +1,8 @@
+Make a vertical 1080x1920 video, 30 fps, about 40 seconds, with three.js in a headless browser. Save every frame and join them with ffmpeg. Show one scary house being built in 6 steps, always from the same camera. Start with plain grey boxes. Each step wipes across the screen:
+1 details: windows, fence, dead trees
+2 textures: old wood, rust, peeling paint
+3 rain, and puddles that reflect the house
+4 light: one window turns on
+5 fog, and a dark person stands in the garden
+6 movie colors, and the person is gone
+Twist: go back to the grey first version. The person was already there. A calm, creepy voice tells the story. Show the spoken words on screen. Make the rain, thunder and music in code. Look at a picture of every step and fix what looks wrong before you make the full video.
