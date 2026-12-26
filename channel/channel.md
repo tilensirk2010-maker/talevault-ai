@@ -97,6 +97,11 @@
 - The end goes back over the clues, tells what happened to every side character, and closes with a short dry line that turns the title around.
 - Use the shape only, never their towns, names or jokes.
 
+## Instagram reels (added 2026-12-26, checked the same day)
+
+- "City" reel by adilet.fndr: 28 s, about 895K views in 5 hours. Ugly boxes become a realistic car game in 6 steps; a bright line wipes across for each step. People stay to see the end result. Our version keeps the wipes and adds a twist (episodes/six-steps-scary-house).
+- "Giant shark" reel by jexarioo: 110 s, about 2.1M views in about a day and a half. "In this town, 10,000 people pretend to be one giant shark." The user likes this kind of story and channel. What works: one crazy rule in the first sentence, a danger that explains it (big fish fear sharks), every person has a job in the shark (tail, teeth, fin, eye), funny details about rich and cheap homes, then a hero with one job and a problem. Big pictures: whole shark, then inside. Our stories must use our own idea, not the shark.
+
 ## TaleVault recipe (the user asked for videos built from all the channels they send)
 
 Use this for every new script, with our own stories:

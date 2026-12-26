@@ -1,0 +1,1 @@
+cd /tmp/claude-0/s/190609863419/scratchpad/house; mkdir -p fr; for w in 0 1 2 3; do node run.js frames fr $((1143*w/4)) $((1143*(w+1)/4)) > w$w.log 2>&1 & done; wait; echo frames $(ls fr | wc -l); cat w?.log | grep -v shader | cut -c1-200 | head
