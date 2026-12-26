@@ -222,4 +222,7 @@ bed=mus*dm*1.0+np.tanh(fx*df*.62);mix=vo*1.0+bed;mix=mix[:int(D*SR)];mix[-int(.4
 bp=lambda x:F(x,[300,4000],'band');vb,bb=bp(m),bp(bed.mean(1));rt=[(20*np.log10(np.sqrt((vb[int(l['s']*SR):int(l['e']*SR)]**2).mean())/np.sqrt((bb[int(l['s']*SR):int(l['e']*SR)]**2).mean()+1e-12)),i) for i,l in enumerate(L)]
 print('voice over bed: min',sorted(rt)[:14],'median',np.median([r[0] for r in rt]));print('peak',np.abs(mix).max())
 sf.write('raw.wav',mix.astype(np.float32),SR,subtype='FLOAT')
-f='loudnorm=I=-14:TP=-1.5:LRA=14';subprocess.run(['ffmpeg','-y','-v','error','-i','raw.wav','-af','acompressor=threshold=-14dB:ratio=2.5:attack=8:release=160,'+f+',alimiter=limit=0.84:level=0','-ar','48000','mix.wav'],check=True)
+# the last step (loudness -14.3, scares stay loud) : volume + limiter, see README
+import re
+o=subprocess.run(['ffmpeg','-hide_banner','-i','raw.wav','-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr;g=-14.3-float(re.findall(r'I:\s+(-[\d.]+) LUFS',o)[-1])
+subprocess.run(['ffmpeg','-y','-v','error','-i','raw.wav','-af','volume=%.2fdB,aresample=192000,alimiter=limit=0.82:attack=3:release=90:level=0,aresample=48000'%g,'-c:a','pcm_s16le','mix2.wav'],check=True)
