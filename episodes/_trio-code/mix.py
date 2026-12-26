@@ -235,6 +235,40 @@ def storm():
         if t<T('c3'):add(fx,tabor(1,1),t,.10+.01*i if i%2==0 else .05)
     e=T('c3')+.42;add(fx,gong(31,4),e,1.0);roar(e+.4,1.7,1.25,52);rumble(e,D,.7);CUT(.06,('b7','b8','b9','b10','c0','d8','d9','d10','c3'))
 def crunch_():n=int(.09*SR);return filt(rng.normal(size=n),[300,2600],'band')*np.exp(-np.arange(n)/SR*45)
+def crown():
+    # my own sneaky detective tune in D minor: walking bass, finger snaps, soft bells
+    q=.30;bass=(38,41,45,44,43,46,50,49,45,49,52,50,38,45,41,37);mel=((1,74),(1.66,77),(2.5,76),(4,73),(5.66,74),(6.5,69),(9,72),(9.66,74),(10.5,70),(12,69),(13,68),(13.66,69))
+    def sneak(a,b,top=1,sn=1):
+        i=0
+        while a+i*q<b-.05:
+            t=a+i*q;k=i%16;add(mus,pluck(bass[k],.42),t,.75);add(mus,tuba(bass[k],.12,.12),t)
+            if k%4==3:add(mus,pluck(bass[k]+12,.16),t+q*.66,.3)
+            if sn and i%2:add(mus,clap(.8),t,.16);add(fx,clk(1),t,.05)
+            add(mus,tick(),t+q*.66,.05)
+            if top:
+                for bt,n in mel:
+                    if int(bt)==k:add(mus,bell(n,1.1,.6),t+(bt%1)*q,.34)
+            i+=1
+    w=lambda k,i:next(l for l in d['L'] if l['k']==k)['w'][i][1]
+    add(fx,gong(38,2.5),0,.35);sneak(0,T('a4')-.05);ding(T('a1')+.35,.18)
+    for i in range(4):add(mus,brass((50+i*2,57+i*2),.35,.34),w('a2',i)-.03);add(fx,whoosh(),w('a2',i)-.12,.25)
+    for i in range(3):add(fx,clk(i%2),T('a4')-.05+i*.12,.35)
+    [add(fx,gong(50,1.6),T('a4')+.35+i*.62,.5) for i in range(2)];sneak(T('a5'),T('a7')+.55,1,1)
+    x=T('a5')+.7;add(fx,clk(1),x,.9);add(fx,clk(0),x+.09,.9);add(fx,thud(),x+.05,.3);steps(T('a5'),T('a6'),.24,.10,0)
+    # lights out: nothing but small steps
+    u=T('a7')+.95;add(fx,clk(0),u,1.0);add(fx,thud(),u,.6);hush(u+.02,T('b0')+.1,.0);[add(fx,thud(),u+.35+i*.27,.22) for i in range(3)];add(fx,bell(98,.5,.5),u+.98,.35);add(fx,whoosh(),u+1.0,.2)
+    add(fx,clk(1),T('b0')+.12,.9);add(fx,gong(38,2.6),T('b1')+.5,.7);add(mus,brass((50,53,56,59),1.1,.5),T('b1')+.5);[add(fx,thud(),T('b2')+.15+i*.16,.6) for i in range(3)]
+    n=int(1.2*SR);add(mus,strings((50,56),1.6,.16,1400,1),T('b2')+.2)
+    sneak(T('b3'),T('b7')-.02,1,1);steps(T('b3'),T('b4'),.3,.10,0)
+    for k,n_ in(('b4',4),('b6',4),('b8',5)):
+        for i in range(n_):add(fx,bup(700+i*90,1000+i*110,.06),T(k)+.1+i*.13,.35)
+    ding(T('b5')+.15,.25);u=T('b7');hush(u-.02,T('b8')-.02,.0);add(fx,slide_(),u+.80,.16)
+    add(fx,whoosh(),T('b8')-.1,.4);add(fx,gong(41,2),T('b8')+.6,.7);add(mus,strings((50,56,62),1.9,.2,1800,1),T('b8'))
+    sneak(T('b9'),T('b10'),0,0);add(mus,bell(80,1.2),T('b9')+.7,.4)
+    for i in range(6):add(mus,pluck((62,61,62,65,64,61)[i],.12),T('b10')+.15+i*.27,.6);add(fx,crunch_(),T('b10')+.15+i*.27,.10)
+    sneak(T('b11'),T('b12'),0,1);riser(T('b11')+.4,T('b12')+.1,.08);add(fx,gong(38,2.6),T('b12')+.5,.8);add(mus,brass((50,57,62,65),1.2,.55),T('b12')+.5)
+    sneak(T('b13')-.05,T('b14')+.1);add(fx,chirp(1400,300,.9),T('b14')+.25,.10);add(fx,chirp(300,1500,.8),D-1.1,.10);[add(fx,clk(i%2),T('b14')+.2+i*.09,.18) for i in range(16)];add(mus,brass((50,57,62),.7,.4),D-1.35);CUT(.05,('a4','a7','b1','b7','b8','b12'))
+def slide_():return chirp(700,240,.45)
 def snow():
     # my own winter waltz in G: bells and piano; sad part slow in E minor; at the end everybody together
     mel=((0,79),(1,83),(2,86),(3,84),(5,81),(6,83),(7,79),(8,76),(9,74),(11,79),(12,81),(13,83),(14,84),(15,86),(17,83),(18,81),(19,78),(20,74),(21,79))
@@ -296,7 +330,7 @@ def snow():
         i+=1
     crowd(e,T('c11')+1.4,.14,.4);[add(mus,bell(n,2.6),D-1.0+j*.05,.4) for j,n in enumerate((67,71,74,79))];ding(T('c11')+1.7,.35);CUT(.045,('b2','c0','c1','c3','c4','c5'))
 clamp=lambda x:min(1,max(0,x))
-{'giant':giant,'storm':storm,'snow':snow}[NM]()
+{'giant':giant,'storm':storm,'snow':snow,'crown':crown}[NM]()
 sil=np.convolve(sil,np.ones(2400)/2400,'same');mus=mus*sil
 ir=rng.normal(size=int(.9*SR))*np.exp(-np.arange(int(.9*SR))/SR*6);ir=filt(ir,3500,'low');ir/=np.sqrt((ir**2).sum());mus=mus+.16*fftconvolve(mus,ir)[:N];fx=fx+.1*fftconvolve(fx,ir)[:N]
 # bring the music of every video to the same level before mixing

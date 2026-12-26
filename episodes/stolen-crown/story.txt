@@ -1,37 +1,34 @@
 [HOOK]
 One of these four stole the crown.
-You have one minute to find out who.
+Find out who, before I finish.
 
-[RULES]
-The museum closes at ten.
-Red, Blue, Green and Yellow are the last visitors.
+[THE FOUR]
+Red. Blue. Green. Yellow.
 Watch their shoes.
 
 [THE NIGHT]
 Ten o'clock.
 The guard locks the crown room.
-One door. One key. No windows.
+One door. No windows.
 Then the lights go out.
 
 [THE CRIME]
-Three seconds later, they come back.
+They come back.
 The crown is gone.
 And the door is still locked.
 
-[THE CLUES]
-Red says, "I was at the paintings."
-Blue says, "I was at the dinosaur."
-Green says, "I was in the toilet."
-Yellow says nothing.
-The guard counts everything.
-Four paintings. One dinosaur. Four statues.
+[THE CLUE]
+So the guard counts the room.
+Four paintings.
+One rope.
+Four statues.
 Wait.
-Before ten, there were five statues.
+Before ten, there were five.
 
-[THE ANSWER IS THERE]
-So one statue was never a statue.
-It walked out when the guard opened the door.
-And it forgot one thing.
+[ALMOST THE ANSWER]
+One statue was never a statue.
+It walked out right behind him.
+But it made one mistake.
 Statues don't wear shoes.
 
 [END]
