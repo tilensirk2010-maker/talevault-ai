@@ -8,6 +8,12 @@
 - Three channels like mine: @Alexfilms1725 (true history), @robloxcalypzi ("In This Town" stories, main model), @Bloxystory-w2y ("In This Town" Shorts), @BorkyYT (Roblox "what if" stories), @Giangiu-Eng (3D "what if" stories with clever twists), @Crovvle ("In this world" mysteries), @stickpsy101 (40-second stick figure Shorts), @tyc3xmegashorts (big-picture "In this town" stories), @AshFilmsYT (long 25 to 39 minute town stories)
 - What my best video so far did right: too early to say (21 channel views in all)
 
+## Plan (decided by the user on 2026-12-26)
+
+- Now: Shorts only.
+- After YouTube is connected and about 30 Shorts are uploaded: remind the user to make a long video. Start with about 5 minutes.
+- Long story ideas: "I'm The Only Kid In My Town With A Shadow", "Everyone In My Town Forgets Me At Midnight", "I'm The Only One In My Town Who Can Hear The Clock".
+
 ## Formats
 
 1. "The Boy Who Received a Message From Tomorrow": serial thriller, third person, present tense. Episodes 1 to 5 are out.
