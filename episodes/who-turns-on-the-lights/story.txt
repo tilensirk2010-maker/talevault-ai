@@ -2,104 +2,121 @@
 Leo: Nobody has lived in this city for thirty-one years.
 Leo: But every night, at nine o'clock, somebody turns on the lights.
 Leo: My sister wanted to know who.
-Leo: Now I know. And I wish I didn't.
+Leo: Now I know. And I can never leave.
 
 [THE ROAD]
 Leo: The city is called Marrow Hill. You won't find it on a new map.
-Leo: Forty thousand people lived there. They all left in one evening. Nobody ever said why.
-Leo: My grandmother was one of them. She never talked about it. She only had one rule.
-Leo: Every night, before bed, she checked that a light was on. In every room.
-Leo: When she died, my sister Ana found a key in her coat. On the key was an address. Garden Street, number nine. Marrow Hill.
-Ana: One hour, Leo. We look at her old home, we take a picture, and we go.
-Leo: She said one hour. I remember that.
+Leo: Forty thousand people lived there. They all left in one night. Nobody ever said why.
+Leo: My grandmother was one of them. She never talked about it. But she had one strange rule.
+Leo: She never, ever slept in the dark. There was a lamp in every room. And every night, she checked them all.
+Leo: Last month, she died. And my sister Ana found a key in her coat.
+Leo: On the key, there was an address. Garden Street, number nine. Marrow Hill.
+Ana: One hour, Leo. We see her old home, we take a picture, and we go.
+Leo: One hour. I still think about that.
 
 [THE CITY]
-Leo: We got there at seven. The sun was already low.
-Leo: You have to imagine it. Whole streets, and not one sound. No birds. No dogs. Trees growing out of the buses.
-Leo: There was a toy shop with the toys still in the window. There was a school with the coats still on the hooks.
-Leo: And a big wheel, in the middle of the park. It was turning. Very slowly. There was no wind.
+Leo: We got there in the evening. The sun was already low.
+Leo: You have to imagine it. Whole streets, and not one sound. No birds. No dogs. Trees were growing out of the buses.
+Leo: The toy shop still had toys in the window. All of them were looking at the street.
+Leo: In the park, there was a big wheel. It was turning. Very slowly.
+Leo: There was no wind.
 Ana: It's old. Old things move.
-Leo: Then I saw the wall.
-Leo: Somebody had painted words on it, as tall as a house. They were old, but we could still read them.
-Leo: Stay where it is bright.
+Leo: Then we came around the corner, and I saw the wall.
+Leo: Somebody had painted words on it, as tall as a house.
+Leo: Stay in the light.
+Leo: And under it, much smaller, like a child wrote it: They are still counting.
 
 [GARDEN STREET]
 Leo: Number nine was on the fourth floor. The key still worked.
-Leo: Everything was there. Her cups. Her books. A birthday cake on the table, turned to stone.
-Leo: Ana found a photo of Grandma, with a man next to her. They had the same smile. We had never seen him before.
-Leo: On the back, it said: Me and my brother Tomas. The last summer.
+Leo: Everything was still there. Her cups. Her books. A birthday cake on the table, with dust on it like snow.
+Leo: Ana found a photo. Grandma, and a man with the same smile.
+Leo: On the back, it said: Me and my brother Tomas. Our last summer.
 Leo: Grandma never told us that she had a brother.
-Leo: Then I looked at the floor. The whole room was full of dust. Our shoes made marks in it.
-Leo: But there were other marks. They were not from shoes. They came out of the dark hallway. They stopped right behind the sofa.
-Leo: And they did not go back.
+Leo: And then I looked at the floor.
+Leo: The whole room was full of dust. Our shoes made marks in it. Two people. Two lines of steps.
+Leo: But there was a third line.
+Leo: Small feet. No shoes. They came out of the dark hallway, and they stopped behind the sofa.
+Leo: They did not go back.
 
 [NINE O'CLOCK]
-Ana: Leo. What time is it?
+Ana: Leo? What time is it?
 Leo: It was eight fifty-nine.
-Leo: Outside, the sun was gone. I have never seen a dark like that. It was not just black. It was close.
-Leo: And behind the sofa, something breathed in.
+Leo: Outside, the sun was gone. I have never seen a dark like that. It did not feel empty. It felt full.
+Leo: And behind the sofa, something breathed in. And it whispered.
+Them: Forty-one.
 Leo: Then, click.
 Leo: One street light. Then the next one. Then the whole street. Then the whole city.
-Leo: And whatever was behind the sofa was gone.
-Leo: Ana looked out of the window. She was smiling.
-Ana: Someone is here. Someone is turning them on!
+Leo: And there was nothing behind the sofa.
+Ana: Someone is here, Leo. Someone is turning them on!
 
-[THE FOLLOW]
-Leo: We ran down the stairs. We should have run to the car.
-Leo: But the lights made a road for us, right to a tall building with a red door. The old power station.
-Leo: That was when the first lamp went out behind us.
-Leo: Then the second. One by one, they were going out. And every time, the dark came one lamp closer.
-Leo: In the dark, there were people. I think they were people.
-Leo: They did not run. They just stood there. Hundreds of them. And every time a lamp went out, they were standing closer.
+[THE STAIRS]
+Leo: We ran down the stairs. There was one old lamp on every floor.
+Leo: On the third floor, the lamp above us went out.
+Them: Forty-two.
+Leo: It was a different voice. And it was closer.
+Leo: On the second floor, the next lamp went out.
+Them: Forty-three.
+Leo: I held Ana's hand. I could hear our feet on the stairs. Hers. And mine.
+Leo: And one more.
+
+[THE STREET]
+Leo: We should have run to the car. But the car was in the dark.
+Leo: The lights made a road for us. It went to a tall building with a red door.
+Leo: And behind us, the street lights started to die. One by one.
+Them: Fifty. Fifty-one. Fifty-two.
+Leo: Every time a light went out, they counted. And every time, the dark came one step closer.
 Ana: Don't look back. Leo, don't look back!
 Leo: I looked back.
-Leo: They all had their hands over their eyes. Like children, when they count in a game.
-Leo: And they were counting.
+Leo: There were hundreds of them. They did not run. They just stood there, in the dark, in a long line.
+Leo: They all had their hands over their eyes. Like children do, when they play hide and seek.
+Leo: The light above them went out. And when I could see again, they were standing right behind us.
 
 [THE RED DOOR]
 Leo: The red door opened. A hand pulled us in.
-Viktor: Quiet. They can't see the light. But they can hear you.
-Leo: He was the oldest man I have ever seen. He had one candle, and a wall full of switches. There was one switch for every street.
-Viktor: Thirty-one years. Every night at nine. If the lights are on, they sleep. If the lights are off, they play.
+Tomas: Quiet. They can't see you. But they can hear you.
+Leo: He was the oldest man I have ever seen. He had one candle, and a wall full of switches. One switch for every street.
 Ana: Who are they?
-Viktor: Everyone who was outside, the night the power failed. My neighbors. My teacher. My sister got out. I made sure of that.
+Tomas: My neighbors. My teacher. Everyone who was outside, the night the power failed.
+Tomas: In the light, they sleep. In the dark, they play. And every time a light goes out, they count one more.
+Leo: What happens at one hundred?
+Tomas: Then they stop counting. And they come to find you. All of you. In every city.
 Leo: Ana held up the photo. Her hand was shaking.
-Leo: The old man looked at it for a very long time.
-Viktor: She kept the key.
-Leo: His name was not Viktor, like it said on his coat. The coat was from the man before him.
-Leo: His name was Tomas.
+Leo: He looked at it for a very long time.
+Tomas: She kept the key.
+Leo: And then I saw it. The same smile. It was Tomas.
 
 [THE SWITCH]
-Leo: Then the candle moved, and I saw his hands. They were so old that he could not push the switches anymore.
-Leo: That was why the lamps were going out.
-Tomas: I need someone to hold the big switch. Only until the morning. Then you can go home.
-Leo: Outside, something knocked on the red door. Very softly. Then a hundred hands knocked.
-Leo: And all the voices said the same thing.
-Voices: Ready or not.
-Leo: Ana ran to the switch. But I was closer.
-Leo: I pushed it up with both hands, and the whole city turned white.
-Leo: The knocking stopped.
+Leo: He had done it alone, every night, for thirty-one years. But now his hands were too old. He could not push the big switch anymore.
+Leo: That was why the lights were dying.
+Leo: Then the candle went out.
+Them: Ninety-four. Ninety-five.
+Leo: Something knocked on the red door. Very softly.
+Them: Ninety-six.
+Leo: Then a hundred hands knocked.
+Them: Ninety-seven. Ninety-eight.
+Leo: The door opened. Just a little. And I saw fingers.
+Leo: I ran. I found the switch in the dark. I pushed it with everything I had.
+Them: Ninety-nine.
+Leo: And the whole city turned white.
 
 [MORNING]
-Leo: In the morning, the streets were empty again. Ana and I walked to the car. The sun was so warm.
-Leo: Tomas came with us, up to the last lamp. He had not seen the sun on that road for thirty-one years.
-Ana: Come with us. Both of you. Get in.
-Leo: Tomas looked at the car. He looked at the city. Then he looked at me.
-Leo: And I understood. If everybody leaves, nobody turns on the lights.
-Leo: And then they don't stay in the city.
+Leo: In the morning, the streets were empty again. The sun was so warm.
+Leo: We walked to the car. Tomas came with us, up to the last lamp.
+Ana: Get in. Both of you. We are going home.
+Leo: Tomas looked at the car. He looked at his hands. Then he looked at me.
+Leo: And I understood.
+Leo: They are at ninety-nine. They need only one more light. And somebody has to keep it on.
 
-[TWIST]
-Leo: So that is who turns on the lights.
-Leo: Ana drove Tomas home. He sleeps in Grandma's old room now. With every lamp on.
-Leo: And me? I have a coat that says Viktor.
-Leo: Every night, at nine o'clock, I push the big switch. It's not so bad. You get used to the quiet.
-Leo: Ana comes every Sunday. She brings me soup, and new batteries. She says she is looking for a way to end it.
-Leo: But I have to tell you one more thing.
-Leo: Last night, all the lamps were on. Every street. I checked them twice.
-Leo: And one of them was standing under the light.
-Leo: It took its hands off its eyes.
-Leo: It isn't hiding anymore. It finished counting.
+[WHO TURNS ON THE LIGHTS]
+Leo: So now you know who turns on the lights.
+Leo: Ana took Tomas home. He sleeps in Grandma's room now. With every lamp on.
+Leo: And every night, at nine o'clock, I push the big switch. Every lamp. Every street. I never miss one.
+Leo: But last night, one lamp blinked. At the end of Garden Street. Only for a second.
+Leo: I ran there. The lamp was on again. Everything was quiet.
+Leo: But somebody was standing under it.
+Leo: And it slowly took its hands away from its eyes.
 
 [END]
-Leo: So please. Tonight, before you go to sleep, check one thing for me.
-Leo: Is your light on?
+Leo: So please. Before you go to sleep tonight, check one thing for me.
+Leo: Is your light still on?
+Them: One hundred.

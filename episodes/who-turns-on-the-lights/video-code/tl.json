@@ -1,0 +1,2099 @@
+{
+"dur": 497.75,
+"L": [
+{
+"i": 0,
+"who": "Leo",
+"t": "Nobody has lived in this city for thirty-one years.",
+"sec": "HOOK",
+"f": "v/000.wav",
+"s": 1.2,
+"e": 4.567,
+"p": [
+[
+1.2,
+4.57,
+"Nobody has lived in this city for thirty-one years."
+]
+]
+},
+{
+"i": 1,
+"who": "Leo",
+"t": "But every night, at nine o'clock, somebody turns on the lights.",
+"sec": "HOOK",
+"f": "v/001.wav",
+"s": 5.067,
+"e": 9.3,
+"p": [
+[
+5.07,
+9.3,
+"But every night, at nine o'clock, somebody turns on the lights."
+]
+]
+},
+{
+"i": 2,
+"who": "Leo",
+"t": "My sister wanted to know who.",
+"sec": "HOOK",
+"f": "v/002.wav",
+"s": 9.8,
+"e": 11.78,
+"p": [
+[
+9.8,
+11.78,
+"My sister wanted to know who."
+]
+]
+},
+{
+"i": 3,
+"who": "Leo",
+"t": "Now I know. And I can never leave.",
+"sec": "HOOK",
+"f": "v/003.wav",
+"s": 12.68,
+"e": 15.262,
+"p": [
+[
+12.68,
+13.48,
+"Now I know."
+],
+[
+13.86,
+15.26,
+"And I can never leave."
+]
+]
+},
+{
+"i": 4,
+"who": "Leo",
+"t": "The city is called Marrow Hill. You won't find it on a new map.",
+"sec": "THE ROAD",
+"f": "v/004.wav",
+"s": 20.362,
+"e": 24.503,
+"p": [
+[
+20.36,
+22.18,
+"The city is called Marrow Hill."
+],
+[
+22.8,
+24.5,
+"You won't find it on a new map."
+]
+]
+},
+{
+"i": 5,
+"who": "Leo",
+"t": "Forty thousand people lived there. They all left in one night. Nobody ever said why.",
+"sec": "THE ROAD",
+"f": "v/005.wav",
+"s": 25.003,
+"e": 31.161,
+"p": [
+[
+25.0,
+26.84,
+"Forty thousand people lived there."
+],
+[
+27.42,
+28.86,
+"They all left in one night."
+],
+[
+29.48,
+31.16,
+"Nobody ever said why."
+]
+]
+},
+{
+"i": 6,
+"who": "Leo",
+"t": "My grandmother was one of them. She never talked about it. But she had one strange rule.",
+"sec": "THE ROAD",
+"f": "v/006.wav",
+"s": 31.661,
+"e": 37.689,
+"p": [
+[
+31.66,
+33.3,
+"My grandmother was one of them."
+],
+[
+33.82,
+35.06,
+"She never talked about it."
+],
+[
+35.64,
+37.69,
+"But she had one strange rule."
+]
+]
+},
+{
+"i": 7,
+"who": "Leo",
+"t": "She never, ever slept in the dark. There was a lamp in every room. And every night, she checked them all.",
+"sec": "THE ROAD",
+"f": "v/007.wav",
+"s": 38.189,
+"e": 45.02,
+"p": [
+[
+38.19,
+40.25,
+"She never, ever slept in the dark."
+],
+[
+40.95,
+42.59,
+"There was a lamp in every room."
+],
+[
+43.15,
+45.02,
+"And every night, she checked them all."
+]
+]
+},
+{
+"i": 8,
+"who": "Leo",
+"t": "Last month, she died. And my sister Ana found a key in her coat.",
+"sec": "THE ROAD",
+"f": "v/008.wav",
+"s": 45.52,
+"e": 50.252,
+"p": [
+[
+45.52,
+46.88,
+"Last month, she died."
+],
+[
+47.58,
+50.25,
+"And my sister Ana found a key in her coat."
+]
+]
+},
+{
+"i": 9,
+"who": "Leo",
+"t": "On the key, there was an address. Garden Street, number nine. Marrow Hill.",
+"sec": "THE ROAD",
+"f": "v/009.wav",
+"s": 50.752,
+"e": 55.616,
+"p": [
+[
+50.75,
+52.45,
+"On the key, there was an address."
+],
+[
+52.93,
+54.25,
+"Garden Street, number nine."
+],
+[
+54.67,
+55.62,
+"Marrow Hill."
+]
+]
+},
+{
+"i": 10,
+"who": "Ana",
+"t": "One hour, Leo. We see her old home, we take a picture, and we go.",
+"sec": "THE ROAD",
+"f": "v/010.wav",
+"s": 56.416,
+"e": 60.761,
+"p": [
+[
+56.42,
+57.46,
+"One hour, Leo."
+],
+[
+57.88,
+60.76,
+"We see her old home, we take a picture, and we go."
+]
+]
+},
+{
+"i": 11,
+"who": "Leo",
+"t": "One hour. I still think about that.",
+"sec": "THE ROAD",
+"f": "v/011.wav",
+"s": 61.261,
+"e": 63.641,
+"p": [
+[
+61.26,
+61.98,
+"One hour."
+],
+[
+62.22,
+63.64,
+"I still think about that."
+]
+]
+},
+{
+"i": 12,
+"who": "Leo",
+"t": "We got there in the evening. The sun was already low.",
+"sec": "THE CITY",
+"f": "v/012.wav",
+"s": 66.141,
+"e": 69.87,
+"p": [
+[
+66.14,
+67.46,
+"We got there in the evening."
+],
+[
+68.04,
+69.87,
+"The sun was already low."
+]
+]
+},
+{
+"i": 13,
+"who": "Leo",
+"t": "You have to imagine it. Whole streets, and not one sound. No birds. No dogs. Trees were growing out of the buses.",
+"sec": "THE CITY",
+"f": "v/013.wav",
+"s": 70.37,
+"e": 80.236,
+"p": [
+[
+70.37,
+71.84,
+"You have to imagine it."
+],
+[
+72.26,
+74.45,
+"Whole streets, and not one sound."
+],
+[
+74.87,
+75.95,
+"No birds."
+],
+[
+76.37,
+77.46,
+"No dogs."
+],
+[
+77.88,
+80.24,
+"Trees were growing out of the buses."
+]
+]
+},
+{
+"i": 14,
+"who": "Leo",
+"t": "The toy shop still had toys in the window. All of them were looking at the street.",
+"sec": "THE CITY",
+"f": "v/014.wav",
+"s": 80.736,
+"e": 85.931,
+"p": [
+[
+80.74,
+83.44,
+"The toy shop still had toys in the window."
+],
+[
+84.16,
+85.93,
+"All of them were looking at the street."
+]
+]
+},
+{
+"i": 15,
+"who": "Leo",
+"t": "In the park, there was a big wheel. It was turning. Very slowly.",
+"sec": "THE CITY",
+"f": "v/015.wav",
+"s": 86.431,
+"e": 90.655,
+"p": [
+[
+86.43,
+88.09,
+"In the park, there was a big wheel."
+],
+[
+88.57,
+89.31,
+"It was turning."
+],
+[
+89.57,
+90.65,
+"Very slowly."
+]
+]
+},
+{
+"i": 16,
+"who": "Leo",
+"t": "There was no wind.",
+"sec": "THE CITY",
+"f": "v/016.wav",
+"s": 91.155,
+"e": 92.424,
+"p": [
+[
+91.16,
+92.42,
+"There was no wind."
+]
+]
+},
+{
+"i": 17,
+"who": "Ana",
+"t": "It's old. Old things move.",
+"sec": "THE CITY",
+"f": "v/017.wav",
+"s": 93.324,
+"e": 95.525,
+"p": [
+[
+93.32,
+94.03,
+"It's old."
+],
+[
+94.45,
+95.52,
+"Old things move."
+]
+]
+},
+{
+"i": 18,
+"who": "Leo",
+"t": "Then we came around the corner, and I saw the wall.",
+"sec": "THE CITY",
+"f": "v/018.wav",
+"s": 96.425,
+"e": 99.736,
+"p": [
+[
+96.42,
+99.74,
+"Then we came around the corner, and I saw the wall."
+]
+]
+},
+{
+"i": 19,
+"who": "Leo",
+"t": "Somebody had painted words on it, as tall as a house.",
+"sec": "THE CITY",
+"f": "v/019.wav",
+"s": 100.736,
+"e": 104.575,
+"p": [
+[
+100.74,
+104.57,
+"Somebody had painted words on it, as tall as a house."
+]
+]
+},
+{
+"i": 20,
+"who": "Leo",
+"t": "Stay in the light.",
+"sec": "THE CITY",
+"f": "v/020.wav",
+"s": 105.475,
+"e": 106.588,
+"p": [
+[
+105.47,
+106.59,
+"Stay in the light."
+]
+]
+},
+{
+"i": 21,
+"who": "Leo",
+"t": "And under it, much smaller, like a child wrote it: They are still counting.",
+"sec": "THE CITY",
+"f": "v/021.wav",
+"s": 107.688,
+"e": 112.271,
+"p": [
+[
+107.69,
+110.39,
+"And under it, much smaller, like a child wrote it:"
+],
+[
+111.01,
+112.27,
+"They are still counting."
+]
+]
+},
+{
+"i": 22,
+"who": "Leo",
+"t": "Number nine was on the fourth floor. The key still worked.",
+"sec": "GARDEN STREET",
+"f": "v/022.wav",
+"s": 114.571,
+"e": 118.493,
+"p": [
+[
+114.57,
+116.59,
+"Number nine was on the fourth floor."
+],
+[
+117.11,
+118.49,
+"The key still worked."
+]
+]
+},
+{
+"i": 23,
+"who": "Leo",
+"t": "Everything was still there. Her cups. Her books. A birthday cake on the table, with dust on it like snow.",
+"sec": "GARDEN STREET",
+"f": "v/023.wav",
+"s": 118.993,
+"e": 126.65,
+"p": [
+[
+118.99,
+120.21,
+"Everything was still there."
+],
+[
+120.83,
+121.45,
+"Her cups."
+],
+[
+121.77,
+122.39,
+"Her books."
+],
+[
+122.91,
+126.65,
+"A birthday cake on the table, with dust on it like snow."
+]
+]
+},
+{
+"i": 24,
+"who": "Leo",
+"t": "Ana found a photo. Grandma, and a man with the same smile.",
+"sec": "GARDEN STREET",
+"f": "v/024.wav",
+"s": 127.15,
+"e": 131.616,
+"p": [
+[
+127.15,
+128.25,
+"Ana found a photo."
+],
+[
+128.89,
+131.62,
+"Grandma, and a man with the same smile."
+]
+]
+},
+{
+"i": 25,
+"who": "Leo",
+"t": "On the back, it said: Me and my brother Tomas. Our last summer.",
+"sec": "GARDEN STREET",
+"f": "v/025.wav",
+"s": 132.116,
+"e": 136.703,
+"p": [
+[
+132.12,
+133.28,
+"On the back, it said:"
+],
+[
+133.68,
+135.32,
+"Me and my brother Tomas."
+],
+[
+135.66,
+136.7,
+"Our last summer."
+]
+]
+},
+{
+"i": 26,
+"who": "Leo",
+"t": "Grandma never told us that she had a brother.",
+"sec": "GARDEN STREET",
+"f": "v/026.wav",
+"s": 137.203,
+"e": 140.151,
+"p": [
+[
+137.2,
+140.15,
+"Grandma never told us that she had a brother."
+]
+]
+},
+{
+"i": 27,
+"who": "Leo",
+"t": "And then I looked at the floor.",
+"sec": "GARDEN STREET",
+"f": "v/027.wav",
+"s": 141.051,
+"e": 142.752,
+"p": [
+[
+141.05,
+142.75,
+"And then I looked at the floor."
+]
+]
+},
+{
+"i": 28,
+"who": "Leo",
+"t": "The whole room was full of dust. Our shoes made marks in it. Two people. Two lines of steps.",
+"sec": "GARDEN STREET",
+"f": "v/028.wav",
+"s": 143.252,
+"e": 149.933,
+"p": [
+[
+143.25,
+145.09,
+"The whole room was full of dust."
+],
+[
+145.67,
+147.15,
+"Our shoes made marks in it."
+],
+[
+147.65,
+148.31,
+"Two people."
+],
+[
+148.53,
+149.93,
+"Two lines of steps."
+]
+]
+},
+{
+"i": 29,
+"who": "Leo",
+"t": "But there was a third line.",
+"sec": "GARDEN STREET",
+"f": "v/029.wav",
+"s": 150.833,
+"e": 152.456,
+"p": [
+[
+150.83,
+152.46,
+"But there was a third line."
+]
+]
+},
+{
+"i": 30,
+"who": "Leo",
+"t": "Small feet. No shoes. They came out of the dark hallway, and they stopped behind the sofa.",
+"sec": "GARDEN STREET",
+"f": "v/030.wav",
+"s": 153.156,
+"e": 159.587,
+"p": [
+[
+153.16,
+153.94,
+"Small feet."
+],
+[
+154.34,
+155.1,
+"No shoes."
+],
+[
+155.26,
+159.59,
+"They came out of the dark hallway, and they stopped behind the sofa."
+]
+]
+},
+{
+"i": 31,
+"who": "Leo",
+"t": "They did not go back.",
+"sec": "GARDEN STREET",
+"f": "v/031.wav",
+"s": 160.587,
+"e": 162.058,
+"p": [
+[
+160.59,
+162.06,
+"They did not go back."
+]
+]
+},
+{
+"i": 32,
+"who": "Ana",
+"t": "Leo? What time is it?",
+"sec": "NINE O'CLOCK",
+"f": "v/032.wav",
+"s": 164.558,
+"e": 166.511,
+"p": [
+[
+164.56,
+165.1,
+"Leo?"
+],
+[
+165.52,
+166.51,
+"What time is it?"
+]
+]
+},
+{
+"i": 33,
+"who": "Leo",
+"t": "It was eight fifty-nine.",
+"sec": "NINE O'CLOCK",
+"f": "v/033.wav",
+"s": 167.011,
+"e": 168.662,
+"p": [
+[
+167.01,
+168.66,
+"It was eight fifty-nine."
+]
+]
+},
+{
+"i": 34,
+"who": "Leo",
+"t": "Outside, the sun was gone. I have never seen a dark like that. It did not feel empty. It felt full.",
+"sec": "NINE O'CLOCK",
+"f": "v/034.wav",
+"s": 169.762,
+"e": 177.353,
+"p": [
+[
+169.76,
+171.5,
+"Outside, the sun was gone."
+],
+[
+172.06,
+173.92,
+"I have never seen a dark like that."
+],
+[
+174.46,
+175.88,
+"It did not feel empty."
+],
+[
+176.36,
+177.35,
+"It felt full."
+]
+]
+},
+{
+"i": 35,
+"who": "Leo",
+"t": "And behind the sofa, something breathed in. And it whispered.",
+"sec": "NINE O'CLOCK",
+"f": "v/035.wav",
+"s": 178.253,
+"e": 182.227,
+"p": [
+[
+178.25,
+180.79,
+"And behind the sofa, something breathed in."
+],
+[
+181.35,
+182.23,
+"And it whispered."
+]
+]
+},
+{
+"i": 36,
+"who": "Them",
+"t": "Forty-one.",
+"sec": "NINE O'CLOCK",
+"f": "v/036.wav",
+"s": 183.327,
+"e": 184.559,
+"p": [
+[
+183.33,
+184.56,
+"Forty-one."
+]
+]
+},
+{
+"i": 37,
+"who": "Leo",
+"t": "Then, click.",
+"sec": "NINE O'CLOCK",
+"f": "v/037.wav",
+"s": 186.059,
+"e": 187.072,
+"p": [
+[
+186.06,
+187.07,
+"Then, click."
+]
+]
+},
+{
+"i": 38,
+"who": "Leo",
+"t": "One street light. Then the next one. Then the whole street. Then the whole city.",
+"sec": "NINE O'CLOCK",
+"f": "v/038.wav",
+"s": 188.172,
+"e": 194.569,
+"p": [
+[
+188.17,
+189.34,
+"One street light."
+],
+[
+189.76,
+190.92,
+"Then the next one."
+],
+[
+191.34,
+192.77,
+"Then the whole street."
+],
+[
+193.19,
+194.57,
+"Then the whole city."
+]
+]
+},
+{
+"i": 39,
+"who": "Leo",
+"t": "And there was nothing behind the sofa.",
+"sec": "NINE O'CLOCK",
+"f": "v/039.wav",
+"s": 195.769,
+"e": 198.012,
+"p": [
+[
+195.77,
+198.01,
+"And there was nothing behind the sofa."
+]
+]
+},
+{
+"i": 40,
+"who": "Ana",
+"t": "Someone is here, Leo. Someone is turning them on!",
+"sec": "NINE O'CLOCK",
+"f": "v/040.wav",
+"s": 198.912,
+"e": 201.859,
+"p": [
+[
+198.91,
+200.11,
+"Someone is here, Leo."
+],
+[
+200.53,
+201.86,
+"Someone is turning them on!"
+]
+]
+},
+{
+"i": 41,
+"who": "Leo",
+"t": "We ran down the stairs. There was one old lamp on every floor.",
+"sec": "THE STAIRS",
+"f": "v/041.wav",
+"s": 203.859,
+"e": 208.237,
+"p": [
+[
+203.86,
+205.3,
+"We ran down the stairs."
+],
+[
+205.8,
+208.24,
+"There was one old lamp on every floor."
+]
+]
+},
+{
+"i": 42,
+"who": "Leo",
+"t": "On the third floor, the lamp above us went out.",
+"sec": "THE STAIRS",
+"f": "v/042.wav",
+"s": 208.737,
+"e": 211.788,
+"p": [
+[
+208.74,
+211.79,
+"On the third floor, the lamp above us went out."
+]
+]
+},
+{
+"i": 43,
+"who": "Them",
+"t": "Forty-two.",
+"sec": "THE STAIRS",
+"f": "v/043.wav",
+"s": 212.988,
+"e": 214.292,
+"p": [
+[
+212.99,
+214.29,
+"Forty-two."
+]
+]
+},
+{
+"i": 44,
+"who": "Leo",
+"t": "It was a different voice. And it was closer.",
+"sec": "THE STAIRS",
+"f": "v/044.wav",
+"s": 215.192,
+"e": 218.014,
+"p": [
+[
+215.19,
+216.61,
+"It was a different voice."
+],
+[
+216.97,
+218.01,
+"And it was closer."
+]
+]
+},
+{
+"i": 45,
+"who": "Leo",
+"t": "On the second floor, the next lamp went out.",
+"sec": "THE STAIRS",
+"f": "v/045.wav",
+"s": 218.514,
+"e": 221.143,
+"p": [
+[
+218.51,
+221.14,
+"On the second floor, the next lamp went out."
+]
+]
+},
+{
+"i": 46,
+"who": "Them",
+"t": "Forty-three.",
+"sec": "THE STAIRS",
+"f": "v/046.wav",
+"s": 222.343,
+"e": 223.714,
+"p": [
+[
+222.34,
+223.71,
+"Forty-three."
+]
+]
+},
+{
+"i": 47,
+"who": "Leo",
+"t": "I held Ana's hand. I could hear our feet on the stairs. Hers. And mine.",
+"sec": "THE STAIRS",
+"f": "v/047.wav",
+"s": 224.614,
+"e": 231.229,
+"p": [
+[
+224.61,
+226.15,
+"I held Ana's hand."
+],
+[
+226.57,
+228.7,
+"I could hear our feet on the stairs."
+],
+[
+229.12,
+229.86,
+"Hers."
+],
+[
+230.28,
+231.23,
+"And mine."
+]
+]
+},
+{
+"i": 48,
+"who": "Leo",
+"t": "And one more.",
+"sec": "THE STAIRS",
+"f": "v/048.wav",
+"s": 232.429,
+"e": 233.52,
+"p": [
+[
+232.43,
+233.52,
+"And one more."
+]
+]
+},
+{
+"i": 49,
+"who": "Leo",
+"t": "We should have run to the car. But the car was in the dark.",
+"sec": "THE STREET",
+"f": "v/049.wav",
+"s": 237.02,
+"e": 240.822,
+"p": [
+[
+237.02,
+238.48,
+"We should have run to the car."
+],
+[
+239.02,
+240.82,
+"But the car was in the dark."
+]
+]
+},
+{
+"i": 50,
+"who": "Leo",
+"t": "The lights made a road for us. It went to a tall building with a red door.",
+"sec": "THE STREET",
+"f": "v/050.wav",
+"s": 241.322,
+"e": 246.221,
+"p": [
+[
+241.32,
+243.22,
+"The lights made a road for us."
+],
+[
+243.72,
+246.22,
+"It went to a tall building with a red door."
+]
+]
+},
+{
+"i": 51,
+"who": "Leo",
+"t": "And behind us, the street lights started to die. One by one.",
+"sec": "THE STREET",
+"f": "v/051.wav",
+"s": 246.721,
+"e": 251.384,
+"p": [
+[
+246.72,
+249.91,
+"And behind us, the street lights started to die."
+],
+[
+250.33,
+251.38,
+"One by one."
+]
+]
+},
+{
+"i": 52,
+"who": "Them",
+"t": "Fifty. Fifty-one. Fifty-two.",
+"sec": "THE STREET",
+"f": "v/052.wav",
+"s": 251.884,
+"e": 256.598,
+"p": [
+[
+251.88,
+252.9,
+"Fifty."
+],
+[
+253.52,
+254.67,
+"Fifty-one."
+],
+[
+255.29,
+256.6,
+"Fifty-two."
+]
+]
+},
+{
+"i": 53,
+"who": "Leo",
+"t": "Every time a light went out, they counted. And every time, the dark came one step closer.",
+"sec": "THE STREET",
+"f": "v/053.wav",
+"s": 257.598,
+"e": 263.672,
+"p": [
+[
+257.6,
+259.96,
+"Every time a light went out, they counted."
+],
+[
+260.66,
+263.67,
+"And every time, the dark came one step closer."
+]
+]
+},
+{
+"i": 54,
+"who": "Ana",
+"t": "Don't look back. Leo, don't look back!",
+"sec": "THE STREET",
+"f": "v/054.wav",
+"s": 264.172,
+"e": 266.769,
+"p": [
+[
+264.17,
+265.08,
+"Don't look back."
+],
+[
+265.5,
+266.77,
+"Leo, don't look back!"
+]
+]
+},
+{
+"i": 55,
+"who": "Leo",
+"t": "I looked back.",
+"sec": "THE STREET",
+"f": "v/055.wav",
+"s": 267.669,
+"e": 268.701,
+"p": [
+[
+267.67,
+268.7,
+"I looked back."
+]
+]
+},
+{
+"i": 56,
+"who": "Leo",
+"t": "There were hundreds of them. They did not run. They just stood there, in the dark, in a long line.",
+"sec": "THE STREET",
+"f": "v/056.wav",
+"s": 270.701,
+"e": 276.895,
+"p": [
+[
+270.7,
+271.82,
+"There were hundreds of them."
+],
+[
+272.36,
+273.32,
+"They did not run."
+],
+[
+274.04,
+276.89,
+"They just stood there, in the dark, in a long line."
+]
+]
+},
+{
+"i": 57,
+"who": "Leo",
+"t": "They all had their hands over their eyes. Like children do, when they play hide and seek.",
+"sec": "THE STREET",
+"f": "v/057.wav",
+"s": 277.795,
+"e": 283.561,
+"p": [
+[
+277.8,
+280.02,
+"They all had their hands over their eyes."
+],
+[
+280.56,
+283.56,
+"Like children do, when they play hide and seek."
+]
+]
+},
+{
+"i": 58,
+"who": "Leo",
+"t": "The light above them went out. And when I could see again, they were standing right behind us.",
+"sec": "THE STREET",
+"f": "v/058.wav",
+"s": 284.661,
+"e": 290.508,
+"p": [
+[
+284.66,
+286.14,
+"The light above them went out."
+],
+[
+286.86,
+290.51,
+"And when I could see again, they were standing right behind us."
+]
+]
+},
+{
+"i": 59,
+"who": "Leo",
+"t": "The red door opened. A hand pulled us in.",
+"sec": "THE RED DOOR",
+"f": "v/059.wav",
+"s": 293.808,
+"e": 296.968,
+"p": [
+[
+293.81,
+294.91,
+"The red door opened."
+],
+[
+295.45,
+296.97,
+"A hand pulled us in."
+]
+]
+},
+{
+"i": 60,
+"who": "Tomas",
+"t": "Quiet. They can't see you. But they can hear you.",
+"sec": "THE RED DOOR",
+"f": "v/060.wav",
+"s": 297.468,
+"e": 302.152,
+"p": [
+[
+297.47,
+298.31,
+"Quiet."
+],
+[
+298.73,
+300.16,
+"They can't see you."
+],
+[
+300.58,
+302.15,
+"But they can hear you."
+]
+]
+},
+{
+"i": 61,
+"who": "Leo",
+"t": "He was the oldest man I have ever seen. He had one candle, and a wall full of switches. One switch for every street.",
+"sec": "THE RED DOOR",
+"f": "v/061.wav",
+"s": 302.952,
+"e": 311.244,
+"p": [
+[
+302.95,
+305.25,
+"He was the oldest man I have ever seen."
+],
+[
+305.95,
+308.85,
+"He had one candle, and a wall full of switches."
+],
+[
+309.41,
+311.24,
+"One switch for every street."
+]
+]
+},
+{
+"i": 62,
+"who": "Ana",
+"t": "Who are they?",
+"sec": "THE RED DOOR",
+"f": "v/062.wav",
+"s": 311.744,
+"e": 312.532,
+"p": [
+[
+311.74,
+312.53,
+"Who are they?"
+]
+]
+},
+{
+"i": 63,
+"who": "Tomas",
+"t": "My neighbors. My teacher. Everyone who was outside, the night the power failed.",
+"sec": "THE RED DOOR",
+"f": "v/063.wav",
+"s": 313.032,
+"e": 320.225,
+"p": [
+[
+313.03,
+314.21,
+"My neighbors."
+],
+[
+314.63,
+315.82,
+"My teacher."
+],
+[
+316.24,
+320.23,
+"Everyone who was outside, the night the power failed."
+]
+]
+},
+{
+"i": 64,
+"who": "Tomas",
+"t": "In the light, they sleep. In the dark, they play. And every time a light goes out, they count one more.",
+"sec": "THE RED DOOR",
+"f": "v/064.wav",
+"s": 320.725,
+"e": 329.082,
+"p": [
+[
+320.73,
+322.63,
+"In the light, they sleep."
+],
+[
+323.05,
+324.85,
+"In the dark, they play."
+],
+[
+325.27,
+329.08,
+"And every time a light goes out, they count one more."
+]
+]
+},
+{
+"i": 65,
+"who": "Leo",
+"t": "What happens at one hundred?",
+"sec": "THE RED DOOR",
+"f": "v/065.wav",
+"s": 329.582,
+"e": 331.44,
+"p": [
+[
+329.58,
+331.44,
+"What happens at one hundred?"
+]
+]
+},
+{
+"i": 66,
+"who": "Tomas",
+"t": "Then they stop counting. And they come to find you. All of you. In every city.",
+"sec": "THE RED DOOR",
+"f": "v/066.wav",
+"s": 332.34,
+"e": 339.653,
+"p": [
+[
+332.34,
+334.06,
+"Then they stop counting."
+],
+[
+334.48,
+336.29,
+"And they come to find you."
+],
+[
+336.71,
+337.69,
+"All of you."
+],
+[
+338.11,
+339.65,
+"In every city."
+]
+]
+},
+{
+"i": 67,
+"who": "Leo",
+"t": "Ana held up the photo. Her hand was shaking.",
+"sec": "THE RED DOOR",
+"f": "v/067.wav",
+"s": 340.653,
+"e": 343.913,
+"p": [
+[
+340.65,
+342.03,
+"Ana held up the photo."
+],
+[
+342.51,
+343.91,
+"Her hand was shaking."
+]
+]
+},
+{
+"i": 68,
+"who": "Leo",
+"t": "He looked at it for a very long time.",
+"sec": "THE RED DOOR",
+"f": "v/068.wav",
+"s": 344.413,
+"e": 346.717,
+"p": [
+[
+344.41,
+346.72,
+"He looked at it for a very long time."
+]
+]
+},
+{
+"i": 69,
+"who": "Tomas",
+"t": "She kept the key.",
+"sec": "THE RED DOOR",
+"f": "v/069.wav",
+"s": 348.317,
+"e": 349.705,
+"p": [
+[
+348.32,
+349.7,
+"She kept the key."
+]
+]
+},
+{
+"i": 70,
+"who": "Leo",
+"t": "And then I saw it. The same smile. It was Tomas.",
+"sec": "THE RED DOOR",
+"f": "v/070.wav",
+"s": 350.805,
+"e": 354.153,
+"p": [
+[
+350.81,
+351.64,
+"And then I saw it."
+],
+[
+351.87,
+352.82,
+"The same smile."
+],
+[
+352.99,
+354.15,
+"It was Tomas."
+]
+]
+},
+{
+"i": 71,
+"who": "Leo",
+"t": "He had done it alone, every night, for thirty-one years. But now his hands were too old. He could not push the big switch anymore.",
+"sec": "THE SWITCH",
+"f": "v/071.wav",
+"s": 356.653,
+"e": 365.879,
+"p": [
+[
+356.65,
+360.25,
+"He had done it alone, every night, for thirty-one years."
+],
+[
+360.83,
+362.87,
+"But now his hands were too old."
+],
+[
+363.59,
+365.88,
+"He could not push the big switch anymore."
+]
+]
+},
+{
+"i": 72,
+"who": "Leo",
+"t": "That was why the lights were dying.",
+"sec": "THE SWITCH",
+"f": "v/072.wav",
+"s": 366.379,
+"e": 368.376,
+"p": [
+[
+366.38,
+368.38,
+"That was why the lights were dying."
+]
+]
+},
+{
+"i": 73,
+"who": "Leo",
+"t": "Then the candle went out.",
+"sec": "THE SWITCH",
+"f": "v/073.wav",
+"s": 369.276,
+"e": 370.884,
+"p": [
+[
+369.28,
+370.88,
+"Then the candle went out."
+]
+]
+},
+{
+"i": 74,
+"who": "Them",
+"t": "Ninety-four. Ninety-five.",
+"sec": "THE SWITCH",
+"f": "v/074.wav",
+"s": 372.384,
+"e": 375.877,
+"p": [
+[
+372.38,
+373.74,
+"Ninety-four."
+],
+[
+374.36,
+375.88,
+"Ninety-five."
+]
+]
+},
+{
+"i": 75,
+"who": "Leo",
+"t": "Something knocked on the red door. Very softly.",
+"sec": "THE SWITCH",
+"f": "v/075.wav",
+"s": 376.877,
+"e": 380.15,
+"p": [
+[
+376.88,
+378.62,
+"Something knocked on the red door."
+],
+[
+379.08,
+380.15,
+"Very softly."
+]
+]
+},
+{
+"i": 76,
+"who": "Them",
+"t": "Ninety-six.",
+"sec": "THE SWITCH",
+"f": "v/076.wav",
+"s": 381.35,
+"e": 382.697,
+"p": [
+[
+381.35,
+382.7,
+"Ninety-six."
+]
+]
+},
+{
+"i": 77,
+"who": "Leo",
+"t": "Then a hundred hands knocked.",
+"sec": "THE SWITCH",
+"f": "v/077.wav",
+"s": 383.497,
+"e": 385.366,
+"p": [
+[
+383.5,
+385.37,
+"Then a hundred hands knocked."
+]
+]
+},
+{
+"i": 78,
+"who": "Them",
+"t": "Ninety-seven. Ninety-eight.",
+"sec": "THE SWITCH",
+"f": "v/078.wav",
+"s": 386.866,
+"e": 390.302,
+"p": [
+[
+386.87,
+388.34,
+"Ninety-seven."
+],
+[
+388.96,
+390.3,
+"Ninety-eight."
+]
+]
+},
+{
+"i": 79,
+"who": "Leo",
+"t": "The door opened. Just a little. And I saw fingers.",
+"sec": "THE SWITCH",
+"f": "v/079.wav",
+"s": 391.202,
+"e": 394.478,
+"p": [
+[
+391.2,
+392.16,
+"The door opened."
+],
+[
+392.38,
+392.94,
+"Just a little."
+],
+[
+393.18,
+394.48,
+"And I saw fingers."
+]
+]
+},
+{
+"i": 80,
+"who": "Leo",
+"t": "I ran. I found the switch in the dark. I pushed it with everything I had.",
+"sec": "THE SWITCH",
+"f": "v/080.wav",
+"s": 396.078,
+"e": 401.452,
+"p": [
+[
+396.08,
+396.72,
+"I ran."
+],
+[
+397.14,
+398.7,
+"I found the switch in the dark."
+],
+[
+399.3,
+401.45,
+"I pushed it with everything I had."
+]
+]
+},
+{
+"i": 81,
+"who": "Them",
+"t": "Ninety-nine.",
+"sec": "THE SWITCH",
+"f": "v/081.wav",
+"s": 402.152,
+"e": 403.567,
+"p": [
+[
+402.15,
+403.57,
+"Ninety-nine."
+]
+]
+},
+{
+"i": 82,
+"who": "Leo",
+"t": "And the whole city turned white.",
+"sec": "THE SWITCH",
+"f": "v/082.wav",
+"s": 405.167,
+"e": 406.975,
+"p": [
+[
+405.17,
+406.98,
+"And the whole city turned white."
+]
+]
+},
+{
+"i": 83,
+"who": "Leo",
+"t": "In the morning, the streets were empty again. The sun was so warm.",
+"sec": "MORNING",
+"f": "v/083.wav",
+"s": 411.075,
+"e": 415.565,
+"p": [
+[
+411.07,
+413.21,
+"In the morning, the streets were empty again."
+],
+[
+413.88,
+415.56,
+"The sun was so warm."
+]
+]
+},
+{
+"i": 84,
+"who": "Leo",
+"t": "We walked to the car. Tomas came with us, up to the last lamp.",
+"sec": "MORNING",
+"f": "v/084.wav",
+"s": 416.065,
+"e": 420.591,
+"p": [
+[
+416.06,
+417.11,
+"We walked to the car."
+],
+[
+417.81,
+420.59,
+"Tomas came with us, up to the last lamp."
+]
+]
+},
+{
+"i": 85,
+"who": "Ana",
+"t": "Get in. Both of you. We are going home.",
+"sec": "MORNING",
+"f": "v/085.wav",
+"s": 421.091,
+"e": 424.436,
+"p": [
+[
+421.09,
+421.69,
+"Get in."
+],
+[
+422.11,
+422.95,
+"Both of you."
+],
+[
+423.37,
+424.44,
+"We are going home."
+]
+]
+},
+{
+"i": 86,
+"who": "Leo",
+"t": "Tomas looked at the car. He looked at his hands. Then he looked at me.",
+"sec": "MORNING",
+"f": "v/086.wav",
+"s": 424.936,
+"e": 429.591,
+"p": [
+[
+424.94,
+426.48,
+"Tomas looked at the car."
+],
+[
+426.96,
+428.14,
+"He looked at his hands."
+],
+[
+428.44,
+429.59,
+"Then he looked at me."
+]
+]
+},
+{
+"i": 87,
+"who": "Leo",
+"t": "And I understood.",
+"sec": "MORNING",
+"f": "v/087.wav",
+"s": 430.491,
+"e": 431.833,
+"p": [
+[
+430.49,
+431.83,
+"And I understood."
+]
+]
+},
+{
+"i": 88,
+"who": "Leo",
+"t": "They are at ninety-nine. They need only one more light. And somebody has to keep it on.",
+"sec": "MORNING",
+"f": "v/088.wav",
+"s": 432.933,
+"e": 438.972,
+"p": [
+[
+432.93,
+434.33,
+"They are at ninety-nine."
+],
+[
+435.01,
+436.69,
+"They need only one more light."
+],
+[
+437.23,
+438.97,
+"And somebody has to keep it on."
+]
+]
+},
+{
+"i": 89,
+"who": "Leo",
+"t": "So now you know who turns on the lights.",
+"sec": "WHO TURNS ON THE LIGHTS",
+"f": "v/089.wav",
+"s": 441.872,
+"e": 444.343,
+"p": [
+[
+441.87,
+444.34,
+"So now you know who turns on the lights."
+]
+]
+},
+{
+"i": 90,
+"who": "Leo",
+"t": "Ana took Tomas home. He sleeps in Grandma's room now. With every lamp on.",
+"sec": "WHO TURNS ON THE LIGHTS",
+"f": "v/090.wav",
+"s": 444.843,
+"e": 450.709,
+"p": [
+[
+444.84,
+446.42,
+"Ana took Tomas home."
+],
+[
+447.1,
+449.08,
+"He sleeps in Grandma's room now."
+],
+[
+449.42,
+450.71,
+"With every lamp on."
+]
+]
+},
+{
+"i": 91,
+"who": "Leo",
+"t": "And every night, at nine o'clock, I push the big switch. Every lamp. Every street. I never miss one.",
+"sec": "WHO TURNS ON THE LIGHTS",
+"f": "v/091.wav",
+"s": 451.209,
+"e": 459.633,
+"p": [
+[
+451.21,
+454.86,
+"And every night, at nine o'clock, I push the big switch."
+],
+[
+455.28,
+456.29,
+"Every lamp."
+],
+[
+456.71,
+457.81,
+"Every street."
+],
+[
+458.23,
+459.63,
+"I never miss one."
+]
+]
+},
+{
+"i": 92,
+"who": "Leo",
+"t": "But last night, one lamp blinked. At the end of Garden Street. Only for a second.",
+"sec": "WHO TURNS ON THE LIGHTS",
+"f": "v/092.wav",
+"s": 460.833,
+"e": 466.514,
+"p": [
+[
+460.83,
+462.87,
+"But last night, one lamp blinked."
+],
+[
+463.37,
+464.81,
+"At the end of Garden Street."
+],
+[
+465.27,
+466.51,
+"Only for a second."
+]
+]
+},
+{
+"i": 93,
+"who": "Leo",
+"t": "I ran there. The lamp was on again. Everything was quiet.",
+"sec": "WHO TURNS ON THE LIGHTS",
+"f": "v/093.wav",
+"s": 467.014,
+"e": 471.169,
+"p": [
+[
+467.01,
+467.83,
+"I ran there."
+],
+[
+468.27,
+469.45,
+"The lamp was on again."
+],
+[
+469.79,
+471.17,
+"Everything was quiet."
+]
+]
+},
+{
+"i": 94,
+"who": "Leo",
+"t": "But somebody was standing under it.",
+"sec": "WHO TURNS ON THE LIGHTS",
+"f": "v/094.wav",
+"s": 472.769,
+"e": 474.669,
+"p": [
+[
+472.77,
+474.67,
+"But somebody was standing under it."
+]
+]
+},
+{
+"i": 95,
+"who": "Leo",
+"t": "And it slowly took its hands away from its eyes.",
+"sec": "WHO TURNS ON THE LIGHTS",
+"f": "v/095.wav",
+"s": 476.169,
+"e": 479.15,
+"p": [
+[
+476.17,
+479.15,
+"And it slowly took its hands away from its eyes."
+]
+]
+},
+{
+"i": 96,
+"who": "Leo",
+"t": "So please. Before you go to sleep tonight, check one thing for me.",
+"sec": "END",
+"f": "v/096.wav",
+"s": 483.65,
+"e": 487.866,
+"p": [
+[
+483.65,
+484.63,
+"So please."
+],
+[
+485.13,
+487.87,
+"Before you go to sleep tonight, check one thing for me."
+]
+]
+},
+{
+"i": 97,
+"who": "Leo",
+"t": "Is your light still on?",
+"sec": "END",
+"f": "v/097.wav",
+"s": 488.766,
+"e": 490.196,
+"p": [
+[
+488.77,
+490.2,
+"Is your light still on?"
+]
+]
+},
+{
+"i": 98,
+"who": "Them",
+"t": "One hundred.",
+"sec": "END",
+"f": "v/098.wav",
+"s": 493.396,
+"e": 494.752,
+"p": [
+[
+493.4,
+494.75,
+"One hundred."
+]
+]
+}
+]
+}
