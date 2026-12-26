@@ -102,6 +102,8 @@
 - "City" reel by adilet.fndr: 28 s, about 895K views in 5 hours. Ugly boxes become a realistic car game in 6 steps; a bright line wipes across for each step. People stay to see the end result. Our version keeps the wipes and adds a twist (episodes/six-steps-scary-house).
 - "Giant shark" reel by jexarioo: 110 s, about 2.1M views in about a day and a half. "In this town, 10,000 people pretend to be one giant shark." The user likes this kind of story and channel. What works: one crazy rule in the first sentence, a danger that explains it (big fish fear sharks), every person has a job in the shark (tail, teeth, fin, eye), funny details about rich and cheap homes, then a hero with one job and a problem. Big pictures: whole shark, then inside. Our stories must use our own idea, not the shark.
 
+- "Killer dot" reel by playwhereabouts (a puzzle game's channel): 32 s, about 2.1M views in about a day and a half. A house seen from above, five colored dots with eyes, a clock that runs through the day. The power goes out, White is dead, the door is locked from the inside. "You already saw how the killer got in. Which dot did it? Comment the color. Or watch again." What works: the clue is really in the video, so people watch again and comment their guess; the end runs back into the start. Idea of ours: the stolen crown in a museum (the thief stands still as a statue: five statues before the lights go out, four after; the shoes tell who).
+
 ## TaleVault recipe (the user asked for videos built from all the channels they send)
 
 Use this for every new script, with our own stories:
