@@ -1,5 +1,6 @@
 # In This Town, People Couldn't Stop Dancing (True Story)
 
+- Uploaded by the user on 2026-12-26: https://youtube.com/shorts/ninIw_YJCeE
 - Narration: `story.txt` (about 2:20, first person, past tense)
 - Titles to test: `titles.txt`
 - Description: `description.txt`
