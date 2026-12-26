@@ -122,3 +122,10 @@ Use this for every new script, with our own stories:
 12. Reuse a side character across stories, so it feels like one town (MEGASHORTS). Ours: Nina's grandma.
 13. For longer videos (4 minutes or more): after the rule, tease three or four wild moments that are coming, start with "It all started with a ...", and use a countdown. At the end, explain the clues and say what happened to everybody (AshFilms).
 14. Use exact funny numbers instead of "many" or "a lot" (AshFilms).
+
+## Rules from the user (Dec 26, 2026)
+
+- Never write in a video description that the voices are made with AI.
+- Exactly 2 videos a day. Post them live at the time, never schedule them on YouTube.
+- Show every new video to the user before it goes public.
+- New videos end with one short spoken line that asks for a one-word comment.

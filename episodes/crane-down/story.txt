@@ -1,0 +1,31 @@
+[HOOK]
+Tom: How do you get a crane down from the top of a skyscraper?
+
+[THE CLIMB]
+Tom: To build a tall building, you need a tall crane.
+Tom: But the building keeps growing.
+Tom: So you put the crane inside it.
+Tom: Every few floors, strong jacks push it up, and the crane climbs with the building.
+
+[THE PROBLEM]
+Tom: Sixty floors later, the building is done.
+Tom: But now your crane is stuck on the roof.
+Tom: No crane on the street can reach it.
+Tom: And it is far too heavy for a helicopter.
+
+[THE TRICK]
+Tom: So the big crane does one last job.
+Tom: It lifts up a smaller crane.
+Tom: The smaller crane takes the big crane apart, and lowers it down, piece by piece.
+Tom: But now the smaller crane is stuck on the roof.
+Tom: So before that, it lifts up an even smaller crane.
+Tom: And that one takes the small crane apart.
+Tom: But now the tiny crane is stuck on the roof.
+
+[THE ANSWER]
+Tom: So the workers take it apart by hand.
+Tom: They carry the pieces inside.
+Tom: And they press zero.
+Tom: Congratulations. You got a crane down from a skyscraper.
+Tom: With a crane, a crane, and an elevator.
+Tom: Would you work up there? Comment YES or NO.
