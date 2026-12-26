@@ -129,6 +129,6 @@ Use this for every new script, with our own stories:
 ## Rules from the user (Dec 26, 2026)
 
 - Never write in a video description that the voices are made with AI.
-- Exactly 2 videos a day. Post them live at the time, never schedule them on YouTube.
+- Exactly 2 Shorts a day. A long video may go between them as a third. Post them live at the time, never schedule them on YouTube.
 - Show every new video to the user before it goes public.
 - New videos end with one short spoken line that asks for a one-word comment.

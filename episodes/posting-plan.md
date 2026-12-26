@@ -10,9 +10,9 @@ Posted live at the time, not scheduled on YouTube (Dec 26-30 were already schedu
 | Dec 30 | 18:45 Toys | 21:05 Scary house in 6 steps |
 | Dec 31 | 15:25 Inside the snowman | 18:10 Who stole the crown |
 | Jan 1 | 16:40 The crown answer | 20:15 Sleeping giant |
-| Jan 2 | 15:50 Fake thunderstorm | 21:10 Four came out (approved) |
+| Jan 2 | 15:50 Fake thunderstorm, **18:30 long film: Who Turns On The Lights** | 21:10 Four came out (approved) |
 | Jan 3 | 13:50 Crane down | 19:25 Giant egg |
 
 The two music videos (`moon-king`) wait until the user has added a song.
 
-The long scary film (`who-turns-on-the-lights`) has no day yet: the user watches it first.
+A long video may go between the two Shorts of a day, as a third video (the user said so on Dec 26). The user approved uploading the whole scary film.

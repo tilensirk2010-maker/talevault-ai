@@ -2,7 +2,7 @@
 
 - Long horizontal scary story for normal YouTube, about 8 minutes, 1920x1080. All invented.
 - Look: same style as the scary house, but a whole abandoned city.
-- Status: voice A (Leo, `am_michael`) chosen by the user on Dec 26. Film is being rendered (24 frames per second, 11,946 pictures, 8:17). Show it to the user before posting; not posted yet.
+- Status: voice A (Leo, `am_michael`) chosen by the user on Dec 26. Film finished (24 frames per second, 11,946 pictures, 8:17). Approved by the user; goes live on Jan 2 at 18:30.
 - Free voices: Kokoro (Apache-2.0). Model from the npm package `kokoro-q8-shards`, voices from `kokoro-js`, run with the Python package `kokoro-onnx`. The Composio wallet had only $0.24 on Dec 26, too little for 8 minutes.
 
 ## How it is made
