@@ -6,7 +6,7 @@ Posted live at the time, not scheduled on YouTube (Dec 26-30 were already schedu
 |---|---|---|
 | Dec 27 | 15:40 Mom | 21:50 Dog |
 | Dec 28 | 16:25 Grandma | 20:35 Lie |
-| Dec 29 | 17:10 Pizza | 21:20 Shadow |
+| Dec 29 | 17:10 Pizza | 21:15 Two Earths (the user posts it alone) |
 | Dec 30 | 18:45 Sleeping giant | 21:05 Scary house in 6 steps |
 | Dec 31 | 15:25 Last words of the year (user video) | 18:10 Toys (scheduled on YouTube) |
 | Jan 1 | 16:40 Four came out | 20:15 Who stole the crown |
@@ -102,3 +102,5 @@ Changed on Dec 27: the user sent the finished edit with the speech (80 s, 720p).
 `ship-toy`: Sat Jan 16, 20:47 and `fridge-v2`: Sun Jan 17, 15:38. The user said yes on Dec 27, reminders set. Rocket: Thu Jan 14, 17:05 and monster: Thu Jan 14, 20:22, yes on Dec 27, reminders set. Jan 14 is full.
 
 **Every Short gets a custom thumbnail (the user, Dec 27): see `_thumbnails/README.md`.** The Alexander description does not name the other channel (the user, Dec 27).
+
+`shadows-tell-the-truth`: moved by the user from Dec 29 to the next free place, Sat Jan 16, 14:52. Jan 16 is full (ship 20:47). Taken off the YouTube schedule on Dec 28 at 9:12. `two-earths`: the user adds the song and schedules it in YouTube for Dec 29, 21:15.
