@@ -43,3 +43,7 @@ Ideas for Jan 4 to 9, approved by the user on Dec 27 ("yeah this are good"). Scr
 Snow globe loop: finished and sent to the user on Dec 27, waiting for their yes and a day.
 
 15. A true life told as "I" (idea from reel DhbFA4nNx44 by protx1: the life of Cristiano Ronaldo in Roblox style, 96 s, 1.7M views, 217K likes). Shape: "In this town ..." first line, poor start, doctors say never again, comes back, big win, a last line for the family. Ours: a person from history, only checked facts, told in third person or marked as our words. Idea: Wilma Rudolph (told she might never walk well, three gold medals in Rome 1960). Not decided by the user yet.
+
+## Tent series (Two Dads), decided by the user on Dec 27
+
+About 5 parts, one part a day plus one other video, so still exactly 2 a day. Viewers vote in the comments (TENT or OUTSIDE), I count the votes the next day and only then write the next part. YouTube has no poll in the comments like Instagram; the poll sticker is only in the app. After an upload: write a comment with the question, the user pins it. Start day not decided yet.
