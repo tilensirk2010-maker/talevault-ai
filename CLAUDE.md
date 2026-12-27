@@ -6,3 +6,4 @@ YouTube Shorts channel Tale Vault, @TaleVault-newstorieseveryweek (since 2026-12
 - `episodes/<name>/` holds one folder per video: `story.txt` (narration with beat markers), titles, description and fact notes.
 - True stories: keep facts and invented parts listed separately, and say in the description what is invented.
 - After every Short upload, set its custom thumbnail: `episodes/_thumbnails/README.md` (pictures and how). This also counts for reminders that do not mention it.
+- If an upload fails at its planned time (for example quotaExceeded): tell the user right away and send the video file, title, description and thumbnail, ready to copy. The user uploads it and says so (decided Dec 27). Do not upload it later yourself unless the user asks, so it never goes up twice. Counts for every upload reminder.
