@@ -107,4 +107,4 @@ Changed on Dec 27: the user sent the finished edit with the speech (80 s, 720p).
 
 `shadows-tell-the-truth`: moved by the user from Dec 29 to the next free place, Sat Jan 16, 14:52. Jan 16 is full (ship 20:47). Taken off the YouTube schedule on Dec 28 at 9:12. `two-earths`: saved as a draft in the YouTube app on the user's phone; the user posts it alone on Dec 29 at 21:15, reminder set.
 
-Alexander with subtitles (test, Dec 27): `out/Alexander Speech - Subtitles Lower.mp4`, 1080p, subtitles low on the screen as the user asked, code in `alexander-the-great/speech/video-code/subtitles`. The user has not chosen yet; until then the reminder on Jan 15 uses the version without subtitles.
+Alexander with subtitles (test, Dec 27): `out/Alexander Speech - Subtitles Lower.mp4`, 1080p, subtitles low on the screen as the user asked, code in `alexander-the-great/speech/video-code/subtitles`. The user said yes to this version on Dec 27: Fri Jan 15, 20:12, reminder updated.
