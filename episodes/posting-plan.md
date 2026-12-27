@@ -70,8 +70,14 @@ Three Shorts made from approved scripts; **the user said yes to these days on De
 
 Free places now: Jan 12, 13, 15 (one each) and Jan 14 (two) = 5. Tent Parts 2 to 5 (Jan 5, 6, 7, 8) wait for votes.
 
-`warm-floor` (how floor heating works, asked for by the user on Dec 27, made like `crane-down`): suggested Tue Jan 12, 16:47, waiting for a yes.
+`warm-floor` (how floor heating works, asked for by the user on Dec 27, made like `crane-down`): Tue Jan 12, 16:47, yes on Dec 27, reminder set.
 
 Script drafts (the user did not choose them on Dec 27, asked for the warm floor instead; keep as ideas): `phone-one-percent` (Jan 12), `ship-in-a-bottle` (Jan 13), `last-whistler` and `bus-one-minute-early` (Jan 14), `tall-fence` (Jan 15).
 
 Swaps asked by the user on Dec 27: Toys, Stolen crown, Sleeping giant, Four came out and the Crown answer changed places (the table above is current).
+
+## Made on Dec 27, suggested, waiting for a yes
+- `every-huss-lifts-your-house`: Sun Jan 3, 19:25 (while HUSS is popular); the giant egg would move to Wed Jan 13, 15:33.
+- `how-a-rocket-works`: Thu Jan 14, 17:05.
+- `how-a-fridge-works`: Sat Jan 16, 16:24.
+- Still free then: one place on Jan 14 and one on Jan 15.
