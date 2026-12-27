@@ -118,3 +118,5 @@ Links from scary Shorts to the long films (yes on Dec 27; the user sets them in 
 `phone-one-percent`: the user said yes on Dec 27 to Sun Jan 17, 20:14 (reminder set); still the backup for a tent part on Jan 5 to 8.
 
 Chat style (asked by the user on Dec 27): like Jarvis from Iron Man: calm, polite, a little dry humour, short answers, one question at a time, say what comes next. Still simple English and honest.
+
+Series "Goated person from every country's history" (`goated-persons.md`), asked for on Dec 27: `goated-genghis-khan`, `goated-novak-djokovic`, `goated-luka-doncic`, `goated-lionel-messi`, `goated-cleopatra`. No days yet: every place until Jan 17 is taken, so they wait for the user's yes (suggested: one a day from Mon Jan 18).
