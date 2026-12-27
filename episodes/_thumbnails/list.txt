@@ -37,3 +37,8 @@ fridge|out/How A Fridge Really Works.mp4
 alex|out/User - Alexander Speech.mp4
 earths|out/Two Earths Become A Galaxy.mp4
 phone|out/My Phone Has One Percent.mp4
+gkhan|out/Goated Person - Genghis Khan.mp4
+gnovak|out/Goated Person - Novak Djokovic.mp4
+gluka|out/Goated Person - Luka Doncic.mp4
+gmessi|out/Goated Person - Lionel Messi.mp4
+gcleo|out/Goated Person - Cleopatra.mp4

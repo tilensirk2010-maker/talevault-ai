@@ -24,3 +24,5 @@ For Genghis Khan the last line says "most powerful", not "most goated", because 
 - Only checked facts. Living people: respectful cartoon figures, no invented quotes, no team logos or sponsors, and "has nothing to do with this video" in the description.
 - 55 to 70 seconds. One narrator for the whole series.
 - To add a country: a new figure for the stage (figure + flag), a script, the story scenes.
+
+Code of the series: `goated-persons-video-code/` (`goat.js` = figures, stage and intro; one file per film; `lines.py` = scripts; `mix.py <film> 1.38` = sound).
