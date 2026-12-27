@@ -162,7 +162,9 @@ What we saw on 2026-12-27, about 20:00 (Nova Gorica), from the user's YouTube St
 
 - Mom: average viewed 77%. Channel: 3,493 views in 48 hours, 7 subscribers, 0 comments.
 - Each Short got most of its views in about 3 hours, then almost stopped near 1,000. None has broken out. Only three videos, so this is a first look, not proof. "YouTube tests with about 1,000 people" is our guess.
-- Not known yet: how many people swipe away ("watched vs. swiped away" in Studio), and the second where they leave. Ask the user for a picture of it.
+- **Mom, 4.4 hours after upload: 54.6% stayed to watch, 45.4% swiped away.** Those who stay watch a lot (77.4%), so the weak part is the first second, not the story. Aim for 65% or more staying (our own goal, not a YouTube number).
+- Mom's views came in three jumps (after about 30, 60 and 120 minutes), then slowed near 1,000. 97% came from the Shorts feed, +1 subscriber.
+- Not known yet: the second where people leave ("Ohranjanje občinstva" said not enough data), and the stay number of the other Shorts. In Studio: video > Vpogledi > scroll down to Dejavnost > "Interakcija gledalcev".
 
 For every new Short:
 
