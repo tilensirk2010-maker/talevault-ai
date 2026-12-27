@@ -62,6 +62,14 @@ The user sent five finished videos and asked me to choose day, time and descript
 
 **Jan 9 has one Short (gravity) and the long film, nothing more (the user decided on Dec 27).**
 
-Free places now: Jan 8, 10, 11, 12, 13, 15 (one each) and Jan 14 (two) = 8. Tent Parts 2 to 5 (Jan 5, 6, 7, 8) wait for votes. Script drafts waiting for a yes: brother, cake, elevator.
+Three Shorts made from approved scripts; **the user said yes to these days on Dec 27** (live, by our own reminders):
+
+- `missing-cake`: Jan 8, 16:21
+- `elevator-button`: Jan 10, 20:38
+- `brother-sells-my-things`: Jan 11, 15:46
+
+Free places now: Jan 12, 13, 15 (one each) and Jan 14 (two) = 5. Tent Parts 2 to 5 (Jan 5, 6, 7, 8) wait for votes.
+
+Script drafts for these five, waiting for a yes: `phone-one-percent` (Jan 12), `ship-in-a-bottle` (Jan 13), `last-whistler` and `bus-one-minute-early` (Jan 14), `tall-fence` (Jan 15).
 
 Swaps asked by the user on Dec 27: Toys, Stolen crown, Sleeping giant, Four came out and the Crown answer changed places (the table above is current).
