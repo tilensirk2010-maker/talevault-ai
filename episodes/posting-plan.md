@@ -72,7 +72,9 @@ Free places now: Jan 12, 13, 15 (one each) and Jan 14 (two) = 5. Tent Parts 2 to
 
 `warm-floor` (how floor heating works, asked for by the user on Dec 27, made like `crane-down`): Tue Jan 12, 16:47, yes on Dec 27, reminder set.
 
-Script drafts (the user did not choose them on Dec 27, asked for the warm floor instead; keep as ideas): `phone-one-percent` (Jan 12), `ship-in-a-bottle` (Jan 13), `last-whistler` and `bus-one-minute-early` (Jan 14), `tall-fence` (Jan 15).
+`phone-one-percent`: yes on Dec 27 as the backup Short for a Tent part (Jan 5 to 8), else Jan 17.
+
+Script drafts (ideas): `ship-in-a-bottle` (Jan 13), `last-whistler` and `bus-one-minute-early` (Jan 14), `tall-fence` (Jan 15).
 
 Swaps asked by the user on Dec 27: Toys, Stolen crown, Sleeping giant, Four came out and the Crown answer changed places (the table above is current).
 
