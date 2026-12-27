@@ -18,3 +18,22 @@ The two music videos (`moon-king`) wait until the user has added a song.
 A long video may go between the two Shorts of a day, as a third video (the user said so on Dec 26). The user approved uploading the whole scary film.
 
 Long film 2, `how-many-are-left` (8:20): **Saturday Jan 9 at 18:30**, with its thumbnail, between two Shorts. The user watched it and approved it on Dec 27. The two Shorts for that day are not made yet.
+
+## Jan 4 to Jan 16 (decided by the user on Dec 27)
+
+Stay with exactly 2 Shorts a day, every one a different story, so nothing looks mass produced. That is 26 Shorts. On Jan 16 compare views and watch time, then decide about 3 a day.
+
+Ideas for Jan 4 to 9, shown to the user on Dec 27, NOT approved yet. No two on one day look or sound alike:
+
+1. The elevator has a button nobody pressed (scary)
+2. My little brother sells my things (funny, family)
+3. The last person who knows how to whistle (warm)
+4. How does a ship get into a bottle? (explained)
+5. Four suspects, one missing cake (puzzle, clue really in the picture)
+6. The bus that is always one minute early (strange)
+7. The day the sea went home (big pictures)
+8. My phone has 1 percent and it knows it (quick, funny)
+9. The great emu war, 1932 (true story, check the facts)
+10. The snow globe on the shelf looks like our street (scary)
+11. Two neighbours and one very tall fence (no talking, only sounds)
+12. How do they change the light on top of a tall tower? (explained)
