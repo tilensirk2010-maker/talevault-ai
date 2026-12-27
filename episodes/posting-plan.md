@@ -70,6 +70,8 @@ Three Shorts made from approved scripts; **the user said yes to these days on De
 
 Free places now: Jan 12, 13, 15 (one each) and Jan 14 (two) = 5. Tent Parts 2 to 5 (Jan 5, 6, 7, 8) wait for votes.
 
-Script drafts for these five, waiting for a yes: `phone-one-percent` (Jan 12), `ship-in-a-bottle` (Jan 13), `last-whistler` and `bus-one-minute-early` (Jan 14), `tall-fence` (Jan 15).
+`warm-floor` (how floor heating works, asked for by the user on Dec 27, made like `crane-down`): suggested Tue Jan 12, 16:47, waiting for a yes.
+
+Script drafts (the user did not choose them on Dec 27, asked for the warm floor instead; keep as ideas): `phone-one-percent` (Jan 12), `ship-in-a-bottle` (Jan 13), `last-whistler` and `bus-one-minute-early` (Jan 14), `tall-fence` (Jan 15).
 
 Swaps asked by the user on Dec 27: Toys, Stolen crown, Sleeping giant, Four came out and the Crown answer changed places (the table above is current).
