@@ -94,4 +94,6 @@ Swaps asked by the user on Dec 27: Toys, Stolen crown, Sleeping giant, Four came
 
 `born-in-2010`: Wed Jan 13, 15:37, yes on Dec 27, reminder set. Free after this: Jan 14 (two, rocket suggested at 17:05) and Jan 15 (one).
 
-New on Dec 27, waiting for the user's yes: `monster-on-my-street` (suggested Thu Jan 14, 20:22), `ship-toy` (suggested Fri Jan 15, 21:03), `fridge-v2` (instead of `how-a-fridge-works`, which is NOT uploaded). `two-earths` and `alexander-the-great` have no music in our files: the user adds the sound in the YouTube app and uploads them.
+New on Dec 27, waiting for the user's yes: `monster-on-my-street` (suggested Thu Jan 14, 20:22), `ship-toy` (from Jan 16, no day yet), `fridge-v2` (instead of `how-a-fridge-works`, which is NOT uploaded). `two-earths` and `alexander-the-great` have no music in our files: the user adds the sound in the YouTube app and uploads them.
+
+`alexander-the-great` (speech version): Fri Jan 15, 20:12. The user adds the sound and schedules it alone in the YouTube app. Jan 15 is then full (marathon 17:49).
