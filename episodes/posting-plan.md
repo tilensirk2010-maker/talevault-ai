@@ -98,3 +98,7 @@ New on Dec 27, waiting for the user's yes: `monster-on-my-street` (suggested Thu
 
 `alexander-the-great` (speech version): Fri Jan 15, 20:12. The user adds the sound and schedules it alone in the YouTube app. Jan 15 is then full (marathon 17:49).
 Changed on Dec 27: the user sent the finished edit with the speech (80 s, 720p). We upload it live by our own reminder on Fri Jan 15, 20:12. The voice belongs to @WisdomWithKouji: the user was told about the risk and to ask for permission.
+
+`ship-toy`: Sat Jan 16, 20:47 and `fridge-v2`: Sun Jan 17, 15:38. The user said yes on Dec 27, reminders set. Rocket (Jan 14, 17:05) and monster (Jan 14, 20:22) still wait for a yes.
+
+**Every Short gets a custom thumbnail (the user, Dec 27): see `_thumbnails/README.md`.** The Alexander description does not name the other channel (the user, Dec 27).
