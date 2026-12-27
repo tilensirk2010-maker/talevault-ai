@@ -167,11 +167,11 @@ def huss():
     x=H('l06')[0];add(fx,thud(),x+.03,.5);slide(x+.3,.9,300,2400,.15);add(fx,whoosh(),x+.35,.6)
     go(T('l07'),wd('l07','nobody')-.1,2);windfx(wd('l07','nobody'),T('l08'),.2);[add(mus,pluck(n,.6),wd('l07','nobody')+i*.4,.4) for i,n in enumerate((55,54,53,52))]
     go(T('l08'),wd('l08','because')-.1,0,.25,.34,0);[add(mus,pluck(n,.8),wd('l08','because')+i*.3,.4) for i,n in enumerate((62,59,55,52,50))]
-    r=T('l09');thunder(r+.95,2.0,.5);dark(r,T('l10'));rainfx(r,T('l17'),.13);[add(mus,tabor(1,1),r+i*.45,.35) for i in range(8)]
+    r=T('l09');thunder(r+.95,2.0,.5);dark(r,T('l10'));rainfx(r,T('l15')-.1,.13);rainfx(T('l15')-.1,T('l17'),.05);[add(mus,tabor(1,1),r+i*.45,.35) for i in range(8)]
     n=int((T('l14')-T('l10'))*SR);[up(x,i,.13) for i,x in enumerate(H('l11'))];go(T('l12'),wd('l12','but')-.1,-2,.2,.3)
     dark(wd('l12','but'),T('l14'));[add(mus,pluck(m,.9),t_,.5) for m,t_ in((52,wd('l13','the')),(53,wd('l13','then')),(54,wd('l13','then',1)))];flow(T('l13'),T('l14'),.16);bub_(wd('l13','then',1),.22,8)
     riser(T('l14')+.1,T('l15')-.12,.22);n=int(.9*SR);add(fx,filt(rng.normal(size=n),[600,3200],'band')*np.linspace(0,1,n)**2,wd('l14','deep')-.3,.16)
-    slide(T('l15')+.4,.25,300,350,.10);cheep(T('l15')+.62,.18,.7)
+    slide(T('l15')+.45,.25,300,350,.04);cheep(T('l15')+.62,.18,.7)
     w=T('l17');windfx(w,T('l18'),.13);[add(mus,bell(n,1.6),w+i*.3,.2) for i,n in enumerate((67,71,74,79,83,79,74))];ding(wd('l17','woke')-.03,.3);go(wd('l17','and')-.05,T('l18')-.05,2,.2,.3)
     for i,w_ in enumerate(('three','two','one')):add(mus,kick(),wd('l18',w_),.8);add(mus,brass((55+i*2,59+i*2,62+i*2),.3,.32),wd('l18',w_)+.02)
     [(up(x,i,.15),add(mus,brass((55+i,62+i,67+i),.2,.34),x)) for i,x in enumerate(H('l19'))]
@@ -192,7 +192,7 @@ for l in d['L']:
     if c not in C:
         x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',l['file'],'-f','f32le','-ac','1','-ar',str(SR),'-'],capture_output=True).stdout,np.float32).astype(float)
         a=np.abs(x)>.02*np.abs(x).max();C[c]=x/np.sqrt((x[a]**2).mean())*.13
-    if NM=='huss' and c==15:C[c]=C[c]*.38
+    if NM=='huss' and c==15:C[c]=C[c]*.55
     x=C[c];y=x.copy();f=int(.02*SR);y[:f]*=np.linspace(0,1,f);y[-f*2:]*=np.linspace(1,0,f*2);add(vo,y,l['s'])
 vo=filt(vo,80,'high')
 e=np.sqrt(np.convolve(vo**2,np.ones(4800)/4800,'same'));duck=1-.58*np.clip(e/.05,0,1);duck=np.convolve(duck,np.ones(7200)/7200,'same')
