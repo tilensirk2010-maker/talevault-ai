@@ -130,6 +130,24 @@ YouTube money rules from 2027-02-01 (checked by search, YouTube help page quoted
 
 First pictures of the planned Shorts, looked at on 2026-12-27. Strong: phone 1 percent, two dads, elevator, brother sells, rocket, ship, giant egg, last leaf, Max, Alexander. Weak, the strange thing comes too late or is too small: sleeping giant (normal houses, the giant comes after about 1.5 s), storm (the people come late), crane (tiny crane), snowman (only a door at first), fridge (a normal kitchen), monster (an empty street).
 
+## Lessons from "The RIGHT Way to Upload Shorts" by Money Guy (the user asked on 2026-12-27 to learn from it)
+
+https://youtu.be/a-yeaMDQN8w (video from May 2025, 1.2M views, partly an ad for vidIQ and a Discord group). Read as transcript. It is one creator's experience, not a study; where it disagrees with the 3,098-Shorts study above, trust the study.
+
+Use:
+
+- **Title = an open question** that is only answered at the end of the Short ("What he said at the end is wild"). The end must really answer it.
+- **Thumbnail for every Short** (we do this already): it can bring views from the home page, which keep coming longer than the Shorts feed.
+- **Related video:** in YouTube Studio a Short can link to another video of ours (YouTube Help 14075157). Best use: scary Shorts to the long films, crown puzzle to its answer, tent part to the next part. I have found no way to set it through the API: the user does it in Studio on the computer.
+- Few hashtags. Do not worry about tags.
+
+Do not use, or not proven:
+
+- "One hour off costs tons of views": the study found almost no difference by posting time.
+- "Don't click the sound" titles: a trick, does not fit our stories.
+- "Zero views means the account is not warmed up": no proof given.
+- "Only from the phone": our way of setting thumbnails gets tested on Dec 28; if it fails, a picture has to be chosen on the phone while uploading.
+
 ## TaleVault recipe (the user asked for videos built from all the channels they send)
 
 Use this for every new script, with our own stories:
