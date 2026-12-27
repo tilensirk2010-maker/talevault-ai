@@ -107,6 +107,29 @@
 - "Giant wolf" reel by goopie.yt: 131 s, about 792K plays. "In this town, a giant wolf blows away whole villages." Three little pigs as three towns, each safe in its own way. What works: an old story everybody knows, made huge, with a new ending. Our version: episodes/giant-egg.
 - "Swimming pool" reel by hiddenhome.3d: 50 s. A cut-open picture shows how a pool is built. What works: a chain of "But..." and "So...", one problem per sentence, ends with "Congratulations". Our version: episodes/crane-down.
 
+## Lessons from "Tested for Creators" (the user asked on 2026-12-27 to learn from it for future videos)
+
+Three studies by one creator: https://youtu.be/mq-lTGn-ykM (3,098 Shorts from 47 AI cartoon channels), https://youtu.be/KNHzlTAAAHA (464 new Shorts followed for 2 days), https://youtu.be/Hhx-O7f_N7A (45 channels that got unstuck). Read as transcripts, pictures not seen. They are patterns, not proof: the "77% is the channel" number also contains how big the channel already was, and the creator sells a membership.
+
+Check every new Short against this BEFORE building it:
+
+1. **Idea:** does everybody already know the thing (fridge, school, Florida), and is there a "wait, what?" in it? Both must be yes, else change the idea first.
+2. **First picture, sound off:** the strangest thing of the story is big on screen in frame 1. Not a normal town first and the strange thing 2 seconds later. Check: still at 0.0 s and 0.7 s, small size, no sound: is it clear what is strange?
+3. **Length:** as long as the story needs, nothing extra. No magic length.
+4. **One recipe, new idea each time.** The channels that lost had random topics and a new style every week. Our own characters, ideas and voices, never a copy.
+
+After uploading:
+
+- 6-hour check: views at hour 6 x 2.5 = about the views after one day. Under 300 at hour 6: none of 111 reached 10,000. Small channels: at least 2% of the subscriber count at hour 6 is a good sign.
+- After 1 to 2 days a Short is mostly done. Do not wait for it, do not delete it.
+- Spark = a Short with 3x our normal (normal = middle number of the last 20). Then make about 3 follow-ups: same kind of idea, new twist.
+- Do not judge on the first 10 Shorts. Still flat after 20 to 30: change the recipe.
+- Posting time, day, length, 1 or 3 a day: almost no difference. Hashtags in the title: about +5%.
+
+YouTube money rules from 2027-02-01 (checked by search, YouTube help page quoted there): new channels need 1,000 subscribers and 8,000 watch hours in a year or 20M Shorts views in 90 days; earning from Shorts needs 10M Shorts views in 90 days. Long videos help with the watch hours.
+
+First pictures of the planned Shorts, looked at on 2026-12-27. Strong: phone 1 percent, two dads, elevator, brother sells, rocket, ship, giant egg, last leaf, Max, Alexander. Weak, the strange thing comes too late or is too small: sleeping giant (normal houses, the giant comes after about 1.5 s), storm (the people come late), crane (tiny crane), snowman (only a door at first), fridge (a normal kitchen), monster (an empty street).
+
 ## TaleVault recipe (the user asked for videos built from all the channels they send)
 
 Use this for every new script, with our own stories:
@@ -117,6 +140,7 @@ Use this for every new script, with our own stories:
 4. Plant one small thing early that looks like a joke. It decides the ending (GianGiu, BorkyYT, Crovvle).
 5. Ask what the viewer is thinking, then answer it (GianGiu).
 6. True stories: open on one absurd fact and stay deadpan (Alexfilms).
+0. Before all of it: the four checks in the lessons above (idea, first picture with the sound off, length, recipe).
 7. The last line changes what the story meant, or is a short dry joke. No like or subscribe ask.
 8. 0:55 to 2:20 long, a new picture for each phrase, one-word captions, titles that say the rule.
 9. When it fits, let the last line lead back into the first, so the video loops (StickPsy101).
