@@ -45,6 +45,8 @@ Votes: our connection can only write a normal comment, not make a poll with butt
 
 ## What to do each day (one reminder a day, 5 minutes before the first Reel)
 
+Live uploads only: nothing is ever scheduled on Instagram itself (the user, Dec 27). The daily reminder only wakes us up. Never use "Boost post" (paid advert).
+
 Everything is ready in `instagram-plan.json`: time, file, cover, caption, vote comment. `media_id` is empty until it is posted.
 
 1. First of all: set `send_later` for the day's second Reel (5 minutes before its time), so it can't be forgotten. Look if yesterday's two have a `media_id`; if one is missing, tell the user and ask before posting it late.
