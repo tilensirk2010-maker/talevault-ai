@@ -1,5 +1,5 @@
 # The girl who believed her mother (true story of Wilma Rudolph, about 1:30)
-- Offered on Dec 27, the user said yes. DRAFT, waiting for the user's yes to the script.
+- Offered on Dec 27, the user said yes. 
 - Look and telling: big numbers on the screen (22, 20, 50, 3), warm old-film colours. Different from the Ronaldo story, never on the same day.
 ## Facts (checked with web search on Dec 27; article pages were blocked here, so only search summaries)
 - Born early in Clarksville, Tennessee, 1940, number 20 of 22 children; polio, brace on the left leg (Wikipedia, ESPN, womenshistory.org).
@@ -10,3 +10,6 @@
 - Last quote: from her autobiography "Wilma" (1977), quoted by NBC Sports and Biography.com.
 - Our own short words, not quotes: "Never.", "You will.", "Then I am not coming." Say so in the description.
 - Left out: the sprained ankle (no source found).
+- Little medical care for Black families in Clarksville in the 1940s, so they went to Meharry, a historically Black college (search, several sources).
+- Script approved by the user on Dec 27. Look: a pop-up book of cut paper.
+- Made in three.js (`video-code/`), paper puppets, 1080x1920, 30 fps.
