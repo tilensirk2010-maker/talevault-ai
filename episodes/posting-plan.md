@@ -78,7 +78,16 @@ Swaps asked by the user on Dec 27: Toys, Stolen crown, Sleeping giant, Four came
 
 ## Made on Dec 27, suggested, waiting for a yes
 - `how-a-rocket-works`: Thu Jan 14, 17:05.
-- `how-a-fridge-works`: Sat Jan 16, 16:24.
 - Still free then: one place on Jan 13, one on Jan 14 and one on Jan 15.
 
 **DO NOT UPLOAD `every-huss-lifts-your-house`** (the user on Dec 27: the husses do not sound right). Finished video deleted; only script and code are kept. The giant egg stays on Sun Jan 3, 19:25.
+
+**DO NOT UPLOAD the taxi version of `how-a-fridge-works`** (the user on Dec 27: the taxi looks like it is for 5 year olds). Make it again AFTER the five new ideas: no taxi, no little heat figures, explain better how it really works, same style as `crane-down`.
+
+## New ideas from the user on Dec 27 (make in this order, show each one before upload)
+1. Two Earths crash and become a purple, blue and black galaxy (realistic, reel DhLU4uJqztM)
+2. Born in 2010 (same style as reel DhYvRu8xdqm)
+3. Alexander the Great (same style as the Napoleon reel DhWGhSyAzsj)
+4. Boat, realistic, like the scary house in steps (reel Dhc5PA-h7hV)
+5. A quote with a picture story (reel DhZ-1NAgu0S)
+6. Then the new fridge video
