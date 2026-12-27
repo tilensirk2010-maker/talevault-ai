@@ -7,10 +7,10 @@ Posted live at the time, not scheduled on YouTube (Dec 26-30 were already schedu
 | Dec 27 | 15:40 Mom | 21:50 Dog |
 | Dec 28 | 16:25 Grandma | 20:35 Lie |
 | Dec 29 | 17:10 Pizza | 21:20 Shadow |
-| Dec 30 | 18:45 Toys | 21:05 Scary house in 6 steps |
-| Dec 31 | 15:25 Last words of the year (user video) | 18:10 Who stole the crown |
-| Jan 1 | 16:40 The crown answer | 20:15 Sleeping giant |
-| Jan 2 | 15:50 Fake thunderstorm, **18:30 long film: Who Turns On The Lights** | 21:10 Four came out (approved) |
+| Dec 30 | 18:45 Sleeping giant | 21:05 Scary house in 6 steps |
+| Dec 31 | 15:25 Last words of the year (user video) | 18:10 Toys (scheduled on YouTube) |
+| Jan 1 | 16:40 Four came out | 20:15 Who stole the crown |
+| Jan 2 | 15:50 Fake thunderstorm, **18:30 long film: Who Turns On The Lights** | 21:10 The crown answer |
 | Jan 3 | 13:50 Crane down | 19:25 Giant egg |
 
 The two music videos (`moon-king`) wait until the user has added a song.
@@ -63,3 +63,5 @@ The user sent five finished videos and asked me to choose day, time and descript
 **Jan 9 has one Short (gravity) and the long film, nothing more (the user decided on Dec 27).**
 
 Free places now: Jan 8, 10, 11, 12, 13, 15 (one each) and Jan 14 (two) = 8. Tent Parts 2 to 5 (Jan 5, 6, 7, 8) wait for votes. Script drafts waiting for a yes: brother, cake, elevator.
+
+Swaps asked by the user on Dec 27: Toys, Stolen crown, Sleeping giant, Four came out and the Crown answer changed places (the table above is current).
