@@ -148,6 +148,31 @@ Do not use, or not proven:
 - "Zero views means the account is not warmed up": no proof given.
 - "Only from the phone": our way of setting thumbnails gets tested on Dec 28; if it fails, a picture has to be chosen on the phone while uploading.
 
+## Our own numbers: keep people from scrolling away (the user asked on 2026-12-27 to remember this)
+
+READ THIS BEFORE EVERY NEW SCRIPT. Goal: people stop, stay, and do not swipe away.
+
+What we saw on 2026-12-27, about 20:00 (Nova Gorica), from the user's YouTube Studio picture and public numbers:
+
+| Short | Length | Public for | Views | Likes |
+|---|---|---|---|---|
+| Couldn't Stop Dancing | 2:11 | about 33 h | 1,266 | 19 |
+| Dad NEVER Asleep | 0:48 | 24 h | 1,081 | 17 |
+| Mom Finds Everything | 0:44 | about 4 h | 1,021 to 1,100 | 20 |
+
+- Mom: average viewed 77%. Channel: 3,493 views in 48 hours, 7 subscribers, 0 comments.
+- Each Short got most of its views in about 3 hours, then almost stopped near 1,000. None has broken out. Only three videos, so this is a first look, not proof. "YouTube tests with about 1,000 people" is our guess.
+- Not known yet: how many people swipe away ("watched vs. swiped away" in Studio), and the second where they leave. Ask the user for a picture of it.
+
+For every new Short:
+
+1. The strangest thing is big in the first picture, and the first sentence says it. No hello, no slow start.
+2. A question opens in the first 3 seconds, and the answer comes only at the end.
+3. Something new to see or hear for every phrase. Cut each sentence that does not move the story.
+4. The last line comes fast and leads back to the start when it fits. No long ending.
+5. Measure against Mom: aim for more than 77% average viewed on a Short of about 45 seconds. Longer ones will be lower, so compare only similar lengths.
+6. When Studio shows a second where many people leave, write it here and do not repeat that mistake.
+
 ## TaleVault recipe (the user asked for videos built from all the channels they send)
 
 Use this for every new script, with our own stories:
