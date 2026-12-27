@@ -74,7 +74,7 @@ const hookAt=(C,x,yw,i=0)=>{const t=C.tip(x);const h=HK[i];h.visible=true;h.posi
 const SH=[],sh=(k,f,fn)=>SH.push({k,f,fn});let label=null,shk=0;const mv=(p,a,b,c,d,f=42)=>look(L3(a,b,ez(p)),L3(c,d,ez(p)),f);
 const set=(ss,ao)=>{P.ss=ss;P.ao=ao};const bigOn=(y,x=CX,z=CZ,yaw=.5)=>{B.g.visible=true;B.g.position.set(x,y,z);B.top.rotation.y=yaw;B.g.updateMatrixWorld(true)};const RY=TOP+.5,BY=TOP-30;// big crane stands 30 m deep in the shaft
 const D1=[8.5,RY,7],D2=[-8.6,RY,8.5];// places of the red and the blue crane
-sh('l00',0,(t,p,T_)=>{mood('day',DAY);set(150,4);floors(NF,0);bigOn(BY,CX,CZ,.55+t*.10);const q=ez(p);look([lerp(-26,-34,q),lerp(2.5,150,q),lerp(66,120,q)],[lerp(0,0,q),lerp(170,TOP+12,q),0],lerp(58,50,q));const c=hookAt(B,30,TOP+8)});
+sh('l00',0,(t,p,T_)=>{mood('day',DAY);set(150,4);floors(NF,0);bigOn(BY,CX,CZ,.55+t*.10);look([lerp(34,46,p),TOP+lerp(66,58,p),lerp(44,56,p)],[2,TOP+lerp(8,12,p),0],56);const c=hookAt(B,30,TOP+8)});
 sh('l00',.55,(t,p,T_)=>{mood('day',DAY);set(110,3);floors(NF,0);bigOn(BY,CX,CZ,.75+t*.10);hookAt(B,30,TOP+10);const a=lerp(.55,.15,p);look([Math.sin(a)*96,TOP+46,Math.cos(a)*96],[4,TOP+8,0],46);});
 sh('l01',0,(t,p,T_)=>{mood('day',DAY);set(70,2.4);floors(5,0);bigOn(-12,27,4,Math.PI*.86+.3*ez(p));const y=lerp(9,29,ez(p));const h=hookAt(B,27,y+2);beam.visible=true;beam.position.set(h.x,y-.6,h.z);beam.rotation.y=.4+t*.2;cable(V(h.x,y+1.5,h.z),V(h.x-3,y,h.z),.7);cable(V(h.x,y+1.5,h.z),V(h.x+3,y,h.z),.7);mv(p,[-22,7,92],[-14,14,84],[8,24,0],[8,25,0],48)});
 sh('l02',0,(t,p,T_)=>{mood('day',DAY);set(120,3);const n=lerp(6,24,ez(p*1.05));floors(n,0);bigOn(-12,27,4,-.25);mv(p,[-34,26,128],[-40,60,150],[8,34,0],[6,56,0],48);if(p>.55)label=['oh no',(p-.55)*8,'#fff',760,96,800]});

@@ -90,8 +90,8 @@ const wide=(ss=300,ao=9)=>{P.ss=ss;P.ao=ao;P.hy=-90},near=(ss=34)=>{P.ss=ss;P.ao
 const mv=(p,a,b,c,d,f=42)=>look(L3(a,b,ez(p)),L3(c,d,ez(p)),f);
 const crowd=(T_,face,list=CR,cx=0,cz=-20,ry=0,gap=3.4)=>list.forEach((c,i)=>{const n=5,row=Math.floor(i/n),x=(i%n-(Math.min(n,list.length-row*n)-1)/2)*gap+(row%2?gap*.4:0);c.at(cx+x,cz-row*3.2,ry-x*.03).idle(T_+i);c.face(face,T_+i)});
 const talk=(c,T_,f='happy')=>c.face(Math.sin(T_*19)>-.2?'talk':f,.7);const hand=c=>{c.arm(1,1.95,-.5);c.arm(-1,.1,.1)};// finger on the lips
-sh('a0',0,(t,p,T_)=>{mood('gold',GOLD);wide(150,4);mv(p,[50,44,66],[40,38,62],[0,6,-8],[0,5,-14],44)});
-sh('a0',.48,(t,p,T_)=>{mood('gold',GOLD);wide(330,9);const q=eo(p*1.15);look([lerp(60,150,q),lerp(34,58,q),lerp(150,760,q)],[lerp(0,0,q),lerp(4,-26,q),lerp(-14,60,q)],44)});
+sh('a0',0,(t,p,T_)=>{mood('gold',GOLD);wide(330,9);const q=ez(p);look([lerp(60,130,q),lerp(190,120,q),lerp(500,740,q)],[lerp(-2,0,q),lerp(-12,-22,q),lerp(70,60,q)],44)});
+
 sh('a1',0,(t,p,T_)=>{mood('day',DAY);near();[A1,GR,A3,K1].forEach((c,i)=>{const z=20-i*7-t*1.6;c.at([-2.4,2.6,-2.2,2.4][i],z+0,0);const q=Math.sin(T_*4+i*2);c.leg(-1,.7*Math.max(0,q));c.leg(1,.7*Math.max(0,-q));c.r.position.y=.35;c.arm(-1,.7,.7);c.arm(1,.7,.7);c.body.rotation.x=.12;c.face('worried',T_+i);c.g.rotation.y=0;c.g.position.z=8-i*6+t*1.5});MI.at(0,0,0).g.visible=false;hand(A1);mv(p,[0,5.6,25],[0,5.4,23],[0,3.9,0],[0,3.9,0],44)});
 sh('a2',0,(t,p,T_)=>{mood('day',DAY);P.ss=30;P.ao=.6;P.hy=-9999;P.hk=0;drawCh(Math.min(.44,t/1.76*.42));look([0,2000.5,44.5],[0,2000.5,0],42)});
 sh('a3',0,(t,p,T_)=>{mood('day',DAY);P.ss=30;P.ao=.6;P.hy=-9999;P.hk=0;drawCh(.42+t/2*.6);look([0,2000.5,44.5-t*.6],[0,2000.5,0],42)});

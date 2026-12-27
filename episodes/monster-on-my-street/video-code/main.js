@@ -68,7 +68,7 @@ const c3=document.createElement('canvas');c3.width=W;c3.height=H;const k3=c3.get
 const SC=[];const sc=(a,d)=>SC.push({a,d});
 const B0=E(1)+.28,BT=[B0,B0+.55,B0+1.1];const hit=(t,T_)=>{let v=0;for(const b of T_)if(t>=b)v=Math.max(v,Math.exp(-(t-b)*9));return v};
 const boom=(s,x,y,z,t0,t,r,f=RED)=>{if(t<t0)return;const k=bk((t-t0)/.14),g=(t-t0);TX(s,x+(rnd(BO)-.5)*8,y+(rnd(BO+3)-.5)*8,z,f,{r,k:k*(1+.05*g),pap:1})};
-sc(0,t=>{street(t);girl(mix(-120,430,cl(t/2.3)),1690,1.05,{walk:1,face:'ok',lx:1},t)});
+sc(0,t=>{const k=1-ss(1.75,2.1,t);if(k>0){c.save();c.globalAlpha=k;monster(540,800,mix(430,470,cl(t/1.7)),1.25,1,t);c.restore()}street(t);girl(mix(-120,430,cl(t/2.3)),1690,1.05,{walk:1,face:'ok',lx:1},t)});
 sc(S(1)-.12,t=>{wall(-60,1140,1960,1000);const q=ss(wd(1,'heard')-.05,wd(1,'heard')+.2,t);girl(430,2160,3.1,{face:q>.5?'scared':'ok',lx:1.2,tilt:.05*q},t);for(let i=0;i<4;i++){const u=((t*1.3+i*.25)%1);c.save();c.globalAlpha=q*(1-u);const r=60+u*330,p=[];for(let j=-4;j<=4;j++)p.push([1100-cos(j*.17)*r,1420+sin(j*.17)*r]);ink(p,{w:11,s:RED,sd:600+i,j:8});c.restore()}});
 sc(B0-.13,t=>{const h=hit(t,BT);wall(-60,1140,1720,900);gate(540,1720,2.3,0,h*1.6,t);ground(1726,4);for(let i=0;i<14;i++)for(const b of BT){const u=(t-b)/.5;if(u>0&&u<1){const a=rnd(i*3)*6.28;c.save();c.globalAlpha=1-u;ln(540+cos(a)*(420+u*160),1180+sin(a)*(560+u*160),540+cos(a)*(480+u*240),1180+sin(a)*(620+u*240),{w:9,sd:610+i});c.restore()}}boom('BOOM',300,420,230,BT[0],t,-.12);boom('BOOM',760,660,270,BT[1],t,.10);boom('BOOM',500,1010,360,BT[2],t,-.06)});
 const think=(t,x,y)=>{for(let i=0;i<4;i++)ink(ov(x+20+i*8,y-i*62,10+i*7,9+i*6,9),{f:PAP,c:1,w:5,sd:620+i})};
