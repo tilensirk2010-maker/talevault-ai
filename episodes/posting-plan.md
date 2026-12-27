@@ -114,3 +114,7 @@ New first seconds for giant, storm, crane, snowman, monster and fridge: yes on D
 Upload times (Dec 27): keep them until Jan 16. On Jan 16 at 10:25 a reminder asks the user for a screenshot of "When your viewers are on YouTube"; then upload about 1 hour before the busiest time, a different minute each day.
 
 Links from scary Shorts to the long films (yes on Dec 27; the user sets them in YouTube Studio, reminders are set): Scary house, Four came out and Ship -> Who Turns On The Lights (Jan 2 18:50; ship Jan 16 21:00). Snow globe, Elevator, Statues -> How Many People Are Left (Jan 9 18:50; Jan 12 20:45).
+
+`phone-one-percent`: the user said yes on Dec 27 to Sun Jan 17, 20:14 (reminder set); still the backup for a tent part on Jan 5 to 8.
+
+Chat style (asked by the user on Dec 27): like Jarvis from Iron Man: calm, polite, a little dry humour, short answers, one question at a time, say what comes next. Still simple English and honest.
