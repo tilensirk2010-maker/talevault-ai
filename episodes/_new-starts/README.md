@@ -11,4 +11,4 @@ The user asked for new first seconds for six Shorts, because the strange thing c
 | Monster | the red monster behind the houses; it fades before "I never saw it" |
 | Fridge | cut open, blue inside, red at the back |
 
-Videos: scratchpad `out/New start/` with the same names as the old ones in `out/`. **Waiting for the user's yes.** After the yes, copy them over the old files in `out/` (keep the old ones in `out/Old start/`); the reminders then use the new ones by themselves.
+**The user said yes on Dec 27.** The new videos now have the normal names in the scratchpad `out/`, so the reminders use them. The old ones are in `out/Old start/`. If a film has to be drawn again, use the code in this folder in place of the same file in the episode's `video-code`.
