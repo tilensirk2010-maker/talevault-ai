@@ -16,3 +16,5 @@ The body shapes, hair and clothes come from MakeHuman data, which is free for ev
 ## Small details to look for
 The bite in the bread, the snowman's scarf, the ten rings of Mister Finn, the black stones, and the cat that does not count.
 The clue: from the moment Mara smiles back, the number is one too low. It never comes back, not even in the morning.
+
+`sound.m4a` is the finished sound of the film (voices, music, effects), kept so that the film can be put together again.

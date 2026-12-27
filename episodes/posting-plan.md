@@ -17,4 +17,4 @@ The two music videos (`moon-king`) wait until the user has added a song.
 
 A long video may go between the two Shorts of a day, as a third video (the user said so on Dec 26). The user approved uploading the whole scary film.
 
-Long film 2, `how-many-are-left` (8:20), was finished on Dec 27 and sent to the user. Suggested: Saturday Jan 9 at 18:30, between two Shorts. NOT approved yet: post only after the user says yes.
+Long film 2, `how-many-are-left` (8:20): **Saturday Jan 9 at 18:30**, with its thumbnail, between two Shorts. The user watched it and approved it on Dec 27. The two Shorts for that day are not made yet.
