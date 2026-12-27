@@ -129,6 +129,7 @@ Use this for every new script, with our own stories:
 ## Rules from the user (Dec 26, 2026)
 
 - NEVER write in any video description that the voices are made with AI, on any video, old or new (the user said it twice, Dec 26 and 27).
+- Also leave out "The pictures were made with code, with the help of Claude (AI)" (Dec 27). Only the scary house video says it was made with Claude, because the user asked for that.
 - Exactly 2 Shorts a day. A long video may go between them as a third. Post them live at the time, never schedule them on YouTube.
 - Show every new video to the user before it goes public.
 - New videos end with one short spoken line that asks for a one-word comment.

@@ -3,7 +3,6 @@ Over the gate of Evergate there is a board. It shows how many people are in the 
 If somebody smiles at you tonight, do not smile back.
 
 This story is invented. The city, the people and everything that happens are made up.
-The pictures were made with code, with the help of Claude (AI).
 
 0:00 The number goes down
 0:20 The city with one door
