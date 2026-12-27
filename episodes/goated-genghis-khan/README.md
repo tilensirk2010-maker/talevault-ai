@@ -1,6 +1,6 @@
 # Goated person: Genghis Khan (Mongolia)
 
-Series "Goated person from every country's history", see `../goated-persons.md`. Length 68 s, 1080 x 1920, 30 pictures a second. Not uploaded yet: date only after the user's yes. Not made for kids.
+Series "Goated person from every country's history", see `../goated-persons.md`. Length 68 s, 1080 x 1920, 30 pictures a second. Upload: Wed Jan 20, 15:43 (yes on Dec 27). Not made for kids.
 
 ## True facts
 
