@@ -17,7 +17,7 @@ The two music videos (`moon-king`) wait until the user has added a song.
 
 A long video may go between the two Shorts of a day, as a third video (the user said so on Dec 26). The user approved uploading the whole scary film.
 
-Long film 2, `how-many-are-left` (8:20): **Saturday Jan 9 at 18:30**, with its thumbnail, between two Shorts. The user watched it and approved it on Dec 27. The two Shorts for that day are not made yet.
+Long film 2, `how-many-are-left` (8:20): **Saturday Jan 9 at 18:30**, with its thumbnail. The user watched it and approved it on Dec 27. That day has only one Short, `gravity-off-at-noon` at 14:37 (the user decided on Dec 27).
 
 ## Jan 4 to Jan 16 (decided by the user on Dec 27)
 
@@ -60,4 +60,6 @@ The user sent five finished videos and asked me to choose day, time and descript
 - `six-statues`: Jan 12, 20:26
 - `marathon-1904`: Jan 15, 17:49 (true sports story, so away from Wilma, Ronaldo and Max)
 
-Free places now: Jan 8, 9, 10, 11, 12, 13, 15 (one each) and Jan 14 (two) = 9. Tent Parts 2 to 5 (Jan 5, 6, 7, 8) wait for votes. Script drafts waiting for a yes: brother, cake, elevator.
+**Jan 9 has one Short (gravity) and the long film, nothing more (the user decided on Dec 27).**
+
+Free places now: Jan 8, 10, 11, 12, 13, 15 (one each) and Jan 14 (two) = 8. Tent Parts 2 to 5 (Jan 5, 6, 7, 8) wait for votes. Script drafts waiting for a yes: brother, cake, elevator.
