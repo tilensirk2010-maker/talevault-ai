@@ -110,3 +110,5 @@ Changed on Dec 27: the user sent the finished edit with the speech (80 s, 720p).
 Alexander with subtitles (test, Dec 27): `out/Alexander Speech - Subtitles Lower.mp4`, 1080p, subtitles low on the screen as the user asked, code in `alexander-the-great/speech/video-code/subtitles`. The user said yes to this version on Dec 27: Fri Jan 15, 20:12, reminder updated.
 
 New first seconds for giant, storm, crane, snowman, monster and fridge: yes on Dec 27, same days and times (`_new-starts/`).
+
+Upload times (Dec 27): keep them until Jan 16. On Jan 16 at 10:25 a reminder asks the user for a screenshot of "When your viewers are on YouTube"; then upload about 1 hour before the busiest time, a different minute each day.
