@@ -8,7 +8,7 @@ Posted live at the time, not scheduled on YouTube (Dec 26-30 were already schedu
 | Dec 28 | 16:25 Grandma | 20:35 Lie |
 | Dec 29 | 17:10 Pizza | 21:20 Shadow |
 | Dec 30 | 18:45 Toys | 21:05 Scary house in 6 steps |
-| Dec 31 | 15:25 Inside the snowman | 18:10 Who stole the crown |
+| Dec 31 | 15:25 Last words of the year (user video) | 18:10 Who stole the crown |
 | Jan 1 | 16:40 The crown answer | 20:15 Sleeping giant |
 | Jan 2 | 15:50 Fake thunderstorm, **18:30 long film: Who Turns On The Lights** | 21:10 Four came out (approved) |
 | Jan 3 | 13:50 Crane down | 19:25 Giant egg |
@@ -49,3 +49,15 @@ Snow globe loop: January 4 at 14:33 (user said yes on Dec 27).
 About 5 parts, one part a day plus one other video, so still exactly 2 a day. Viewers vote in the comments (TENT or OUTSIDE), I count the votes the next day and only then write the next part. YouTube has no poll in the comments like Instagram; the poll sticker is only in the app. After an upload: write a comment with the question, the user pins it. Part 1: January 4 at 20:41 (user said yes on Dec 27).
 
 True sports stories (Dec 27): `wilma-rudolph` (1:28) and `boy-who-cried` (1:15) are finished. **The user said yes: Wilma Jan 7 at 17:26, Ronaldo Jan 11 at 19:47** (live, by our own reminders). `too-young-to-drive` (Max Verstappen): finished; **the user said yes to Wednesday Jan 13, 18:34** (live, by our own reminder). Keep days between the three so they don't look alike.
+
+## Five videos from the user (Dec 27)
+
+The user sent five finished videos and asked me to choose day, time and description. Live, by our own reminders:
+
+- `last-words-of-the-year`: Dec 31, 15:25 (a New Year story, only fits that day). **The snowman moved from Dec 31 to Jan 6, 15:08** to keep 2 a day.
+- `gravity-off-at-noon`: Jan 9, 14:37
+- `quack-in-court`: Jan 10, 16:52
+- `six-statues`: Jan 12, 20:26
+- `marathon-1904`: Jan 15, 17:49 (true sports story, so away from Wilma, Ronaldo and Max)
+
+Free places now: Jan 8, 9, 10, 11, 12, 13, 15 (one each) and Jan 14 (two) = 9. Tent Parts 2 to 5 (Jan 5, 6, 7, 8) wait for votes. Script drafts waiting for a yes: brother, cake, elevator.

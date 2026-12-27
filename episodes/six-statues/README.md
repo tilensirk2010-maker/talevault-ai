@@ -1,0 +1,1 @@
+Finished video sent by the user on Dec 27, 2026 (720x1280, about -23 LUFS, quieter than our own at about -14). The user asked us to choose date, time and description. The mp4 is not in this repo; the user has the original.
