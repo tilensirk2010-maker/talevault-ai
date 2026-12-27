@@ -103,4 +103,4 @@ Changed on Dec 27: the user sent the finished edit with the speech (80 s, 720p).
 
 **Every Short gets a custom thumbnail (the user, Dec 27): see `_thumbnails/README.md`.** The Alexander description does not name the other channel (the user, Dec 27).
 
-`shadows-tell-the-truth`: moved by the user from Dec 29 to the next free place, Sat Jan 16, 14:52. Jan 16 is full (ship 20:47). Taken off the YouTube schedule on Dec 28 at 9:12. `two-earths`: the user adds the song and schedules it in YouTube for Dec 29, 21:15.
+`shadows-tell-the-truth`: moved by the user from Dec 29 to the next free place, Sat Jan 16, 14:52. Jan 16 is full (ship 20:47). Taken off the YouTube schedule on Dec 28 at 9:12. `two-earths`: saved as a draft in the YouTube app on the user's phone; the user posts it alone on Dec 29 at 21:15, reminder set.
