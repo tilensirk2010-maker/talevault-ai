@@ -11,3 +11,4 @@
 - Checked again: nickname "crybaby" (his childhood teammate Ricardo Santos, Goal and 90min), first ever major title for Portugal (UEFA).
 - Script approved by the user on Dec 27. Look: blocky Roblox style, like the reel the user sent.
 - Made in three.js (`video-code/`), 75 s, 1080x1920, 30 fps. Plain kits, no badges. "That is almost all he has" is our way of saying the family had little money.
+- Dec 27: the user asked for "Guess the player" in the description. So his name is not in the title or description; the video says it near the end.
