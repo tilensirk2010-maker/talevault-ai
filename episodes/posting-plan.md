@@ -23,7 +23,7 @@ Long film 2, `how-many-are-left` (8:20): **Saturday Jan 9 at 18:30**, with its t
 
 Stay with exactly 2 Shorts a day, every one a different story, so nothing looks mass produced. That is 26 Shorts. On Jan 16 compare views and watch time, then decide about 3 a day.
 
-Ideas for Jan 4 to 9, shown to the user on Dec 27, NOT approved yet. No two on one day look or sound alike:
+Ideas for Jan 4 to 9, approved by the user on Dec 27 ("yeah this are good"). Scripts and finished videos still get shown first. No two on one day look or sound alike:
 
 1. The elevator has a button nobody pressed (scary)
 2. My little brother sells my things (funny, family)
@@ -34,6 +34,6 @@ Ideas for Jan 4 to 9, shown to the user on Dec 27, NOT approved yet. No two on o
 7. The day the sea went home (big pictures)
 8. My phone has 1 percent and it knows it (quick, funny)
 9. The great emu war, 1932 (true story, check the facts)
-10. The snow globe on the shelf looks like our street (scary)
+10. The snow globe that looks like our street (scary), made as an endless loop: `snow-globe-loop`
 11. Two neighbours and one very tall fence (no talking, only sounds)
 12. How do they change the light on top of a tall tower? (explained)

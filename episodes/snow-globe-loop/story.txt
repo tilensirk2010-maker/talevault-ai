@@ -1,0 +1,15 @@
+[LOOP START]
+There is one window on this street that never goes dark.
+Behind it sits a boy, and he is looking into a snow globe.
+[YOU SEE]
+In the globe there is a tiny street, and it is snowing.
+He shakes it. Just a little.
+[TURN]
+And his own house starts to shake.
+He stops. The house stops.
+[TWIST]
+So he looks up at the sky, very slowly.
+And in the sky, there is a giant eye.
+It is his own eye.
+[LOOP END]
+So he leans closer to the glass, to see who is in there. And...
