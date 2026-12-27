@@ -119,4 +119,4 @@ Links from scary Shorts to the long films (yes on Dec 27; the user sets them in 
 
 Chat style (asked by the user on Dec 27): like Jarvis from Iron Man: calm, polite, a little dry humour, short answers, one question at a time, say what comes next. Still simple English and honest.
 
-Series "Goated person from every country's history" (`goated-persons.md`), asked for on Dec 27: `goated-genghis-khan`, `goated-novak-djokovic`, `goated-luka-doncic`, `goated-lionel-messi`, `goated-cleopatra`. No days yet: every place until Jan 17 is taken, so they wait for the user's yes (suggested: one a day from Mon Jan 18).
+Series "Goated person from every country's history" (`goated-persons.md`), asked for on Dec 27: `goated-genghis-khan`, `goated-novak-djokovic`, `goated-luka-doncic`, `goated-lionel-messi`, `goated-cleopatra`. No days yet: every place until Jan 17 is taken, so they wait for the user's yes (suggested: every second day, Jan 18, 20, 22, 24, 26: Dončić, Khan, Messi, Cleopatra, Djokovic). All five finished and sent on Dec 27; the user said the intro is good.
