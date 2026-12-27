@@ -3,3 +3,5 @@
 - What we use: no narrator, seen through your eyes, two voices that sound the same, a coloured caption for each, no answer, a vote at the end. Our own: tent, sleeping bag, boots and shadow clues. No mom, phone, stairs or bedroom door.
 - Both sides get one real clue, so people can argue in the comments. Never say the answer.
 - Scary but no blood, nobody gets hurt. All invented. Script approved by the user on Dec 27 ("both are good").
+- Two lines changed a little when the voices were made: "Look for my boots" and "There is no moon tonight. So how can you see his shadow?"
+- Made in three.js (`video-code/`), 47 s, 1080x1920, 30 fps. Outside voice = through the canvas, sleeping bag voice = half whispered. Same voice for both on purpose.

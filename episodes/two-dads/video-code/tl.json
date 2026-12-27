@@ -1,0 +1,238 @@
+{
+"dur": 47.0,
+"L": [
+{
+"i": 0,
+"k": "O",
+"f": "v/am_michael/00_O.wav",
+"s": 0.4,
+"e": 2.91,
+"p": [
+[
+"Hey, buddy?",
+0.4
+],
+[
+"Wake up.",
+1.28
+],
+[
+"We have to go.",
+1.82
+]
+]
+},
+{
+"i": 1,
+"k": "S",
+"f": "v/am_michael/01_S.wav",
+"s": 4.7,
+"e": 6.06,
+"p": [
+[
+"Do not",
+4.7
+],
+[
+"answer him.",
+5.18
+]
+]
+},
+{
+"i": 2,
+"k": "K",
+"f": "v/am_michael/02_K.wav",
+"s": 6.75,
+"e": 7.44,
+"p": [
+[
+"Dad?",
+6.75
+]
+]
+},
+{
+"i": 3,
+"k": "S",
+"f": "v/am_michael/03_S.wav",
+"s": 7.95,
+"e": 9.48,
+"p": [
+[
+"Quiet!",
+7.95
+],
+[
+"That is not me.",
+8.43
+]
+]
+},
+{
+"i": 4,
+"k": "O",
+"f": "v/am_michael/04_O.wav",
+"s": 10.55,
+"e": 12.01,
+"p": [
+[
+"Who are you",
+10.55
+],
+[
+"talking to?",
+11.39
+]
+]
+},
+{
+"i": 5,
+"k": "S",
+"f": "v/am_michael/05_S.wav",
+"s": 12.75,
+"e": 14.73,
+"p": [
+[
+"Turn off the light.",
+12.75
+],
+[
+"He can see you.",
+13.65
+]
+]
+},
+{
+"i": 6,
+"k": "O",
+"f": "v/am_michael/06_O.wav",
+"s": 15.75,
+"e": 19.74,
+"p": [
+[
+"Buddy?",
+15.75
+],
+[
+"I have been at the car",
+16.19
+],
+[
+"for one hour.",
+17.89
+],
+[
+"Who is in there",
+18.11
+],
+[
+"with you?",
+19.43
+]
+]
+},
+{
+"i": 7,
+"k": "K",
+"f": "v/am_michael/07_K.wav",
+"s": 20.7,
+"e": 21.92,
+"p": [
+[
+"Dad?",
+20.7
+],
+[
+"Look at me.",
+21.34
+]
+]
+},
+{
+"i": 8,
+"k": "S",
+"f": "v/am_michael/08_S.wav",
+"s": 22.65,
+"e": 24.53,
+"p": [
+[
+"I can't.",
+22.65
+],
+[
+"Not while he is here.",
+23.41
+]
+]
+},
+{
+"i": 9,
+"k": "O",
+"f": "v/am_michael/09_O.wav",
+"s": 25.4,
+"e": 28.26,
+"p": [
+[
+"Look for my boots.",
+25.4
+],
+[
+"Are my boots",
+26.62
+],
+[
+"in the tent?",
+27.7
+]
+]
+},
+{
+"i": 10,
+"k": "S",
+"f": "v/am_michael/10_S.wav",
+"s": 31.3,
+"e": 34.7,
+"p": [
+[
+"There is no moon tonight.",
+31.3
+],
+[
+"So how can you see",
+32.7
+],
+[
+"his shadow?",
+33.82
+]
+]
+},
+{
+"i": 11,
+"k": "O",
+"f": "v/am_michael/11_O.wav",
+"s": 41.0,
+"e": 41.98,
+"p": [
+[
+"Come here, buddy.",
+41.0
+]
+]
+},
+{
+"i": 12,
+"k": "S",
+"f": "v/am_michael/12_S.wav",
+"s": 41.0,
+"e": 42.04,
+"p": [
+[
+"Come here, buddy.",
+41.0
+]
+]
+}
+]
+}
