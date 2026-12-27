@@ -1,0 +1,62 @@
+// the ship: x forward, y up, z starboard, metres. everything is built here from numbers.
+import * as T from 'three';import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js';
+export const V=(x,y,z)=>new T.Vector3(x,y,z);let sd=11;export const R=()=>{sd=(sd*16807)%2147483647;return sd/2147483647};const rr=(a,b)=>a+R()*(b-a);
+const mix=(a,b,t)=>a+(b-a)*t,cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ss=(a,b,x)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x)};
+export const parts={};const add=(k,g)=>{g=g.index?g.toNonIndexed():g;for(const n of Object.keys(g.attributes))if(!['position','normal','uv'].includes(n))g.deleteAttribute(n);(parts[k]??=[]).push(g)};
+const M=(x=0,y=0,z=0,rx=0,ry=0,rz=0)=>new T.Matrix4().compose(V(x,y,z),new T.Quaternion().setFromEuler(new T.Euler(rx,ry,rz)),V(1,1,1));
+const box=(k,w,h,d,x,y,z,rx=0,ry=0,rz=0)=>{const g=new T.BoxGeometry(w,h,d),u=g.attributes.uv,L=Math.max(w,h,d),o=R()*7;for(let i=0;i<u.count;i++)u.setXY(i,o+u.getX(i)*.4,o+u.getY(i)*L*.5);add(k,g.applyMatrix4(M(x,y,z,rx,ry,rz)))};
+const rod=(k,a,b,r0,r1=r0,seg=6)=>{const d=b.clone().sub(a),L=d.length(),g=new T.CylinderGeometry(r1,r0,L,seg),u=g.attributes.uv,o=R()*5;for(let i=0;i<u.count;i++)u.setXY(i,u.getX(i)*Math.max(.3,6.28*r0),u.getY(i)*L*.5+o);add(k,g.applyMatrix4(new T.Matrix4().compose(a.clone().add(b).multiplyScalar(.5),new T.Quaternion().setFromUnitVectors(V(0,1,0),d.normalize()),V(1,1,1))))};
+const rope=(a,b,r=.035,sag=0,k='rope')=>{if(!sag)return rod(k,a,b,r,r,4);let p=a;for(let i=1;i<=6;i++){const t=i/6,q=a.clone().lerp(b,t);q.y-=sag*4*t*(1-t);rod(k,p,q,r,r,4);p=q}};
+// hull : t 0 stern .. 1 bow, h 0 keel .. 1 rail
+const X=t=>mix(-15,15.5,t);
+export const rail=t=>3.5+2.7*(1-ss(.20,.27,t))+.9*(1-t)*(1-t)+1.5*ss(.78,.84,t)+1.6*Math.pow(cl((t-.45)/.55),2);
+const keel=t=>-3+2.0*Math.pow(1-cl(t/.12),2)+4.6*Math.pow(cl((t-.86)/.14),2.6);
+const beam=t=>4.5*Math.pow(1-Math.pow(cl((t-.42)/.58),2.7),.72)*(1-.30*Math.pow(1-cl(t/.42),2.2));
+export const hull=(t,h,s)=>{const y=mix(keel(t),rail(t),h),fl=Math.pow(cl(h/.62),.42+.55*Math.pow(cl((t-.55)/.45),1.5)+.35*Math.pow(1-cl(t/.3),2)),tum=1-.17*Math.pow(cl((h-.55)/.45),1.5)*(1-ss(.6,1,t));return V(X(t)+(h-.5)*2.6*Math.pow(cl((t-.8)/.2),2)-1.3*h*Math.pow(1-cl(t/.1),2),y,s*Math.max(.09,beam(t)*fl*tum))};
+const quad=(k,f,nu,nv,uv,flip)=>{const p=[],u=[],ix=[];for(let i=0;i<=nu;i++)for(let j=0;j<=nv;j++){const q=f(i/nu,j/nv);p.push(q.x,q.y,q.z);u.push(...uv(i/nu,j/nv,q))}for(let i=0;i<nu;i++)for(let j=0;j<nv;j++){const a=i*(nv+1)+j,b=a+nv+1;flip?ix.push(a,b,a+1,b,b+1,a+1):ix.push(a,a+1,b,b,a+1,b+1)}const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(p,3));g.setAttribute('uv',new T.Float32BufferAttribute(u,2));g.setIndex(ix);g.computeVertexNormals();add(k,g)};
+const strake=(k,h0,dy,out,t0=0,t1=1)=>{for(const s of[-1,1])for(const [a,b,oa,ob] of[[-dy,-dy,0,out],[-dy,dy,out,out],[dy,dy,out,0]])quad(k,(u,v)=>{const t=mix(t0,t1,u),h=typeof h0=='function'?h0(t):h0;const q=hull(t,h,s),n=V(.0,.06,s);q.addScaledVector(n,mix(oa,ob,v));q.y+=mix(a,b,v);if(t>.94)q.x+=mix(oa,ob,v)*(t-.94)*12;return q},70,1,(u,v)=>[v*.3+h0*3%1||v*.3,u*15],s>0)};
+export const masts=[{x:8.6,h:25,r:.36,k:.93,rake:.0},{x:-1.2,h:29,r:.42,k:1.06,rake:-.03},{x:-10.2,h:22,r:.3,k:.76,rake:-.06}];export const lamps=[],sails=[];
+const deckY=t=>rail(t)-1.15;const T_=x=>(x+15)/30.5;
+export function build(){
+ const Hs=[[0,.40,'low'],[.40,.60,'side'],[.60,.80,'band'],[.80,1,'side']];for(const [a,b,k] of Hs)for(const s of[-1,1])quad(k,(u,v)=>hull(u,mix(a,b,v),s),120,10,(u,v,q)=>[(mix(a,b,v)*7.2),u*15],s>0);
+ for(const s of[-1,1])quad('side',(u,v)=>{const q=hull(u,1-v*.14,s);q.z-=s*.2;return q},100,2,(u,v)=>[v*.6,u*15],s<0);
+ strake('trim',.40,.13,.20);strake('gold',.60,.075,.17);strake('gold',.80,.075,.17);strake('trim',1,.10,.24);strake('trim',.52,.08,.12);strake('trim',.30,.10,.14);
+ // decks
+ quad('deck',(u,v)=>{const t=mix(.015,.97,u),q=hull(t,.86,1);return V(X(t),deckY(t),mix(-1,1,v)*q.z*.97)},90,8,(u,v)=>[v*7,u*15],true);
+ for(let i=0;i<14;i++){const p=hull(1,i/14,1).setZ(0),q=hull(1,(i+1)/14,1).setZ(0);p.x+=.05;q.x+=.05;rod('trim',p,q,.24,.24,8)}
+ // stern board with windows
+ quad('band',(u,v)=>{const h=mix(.42,1,v),a=hull(0,h,1);const q=V(a.x-.02,a.y,mix(-1,1,u)*a.z);q.y+=v>.9?1.1*Math.cos((u-.5)*3.1)*(v-.9)*10:0;return q},18,14,(u,v)=>[u*5,v*3],false);
+ for(let j=0;j<2;j++)for(let i=-2;i<3;i++){const h=.56+j*.19,a=hull(0,h,1);box('win',.05,.95,.75,a.x-.08,a.y,i*1.02);for(const d of[-.45,.45])box('gold',.16,1.1,.09,a.x-.12,a.y,i*1.02+d);for(const d of[-.55,.55])box('gold',.18,.1,1.02,a.x-.12,a.y+d,i*1.02);box('gold',.1,.95,.04,a.x-.12,a.y,i*1.02);box('gold',.1,.04,.75,a.x-.12,a.y,i*1.02)}
+ // small square windows in the painted band, lit at night
+ for(let i=0;i<11;i++)for(const s of[-1,1]){const t=.13+i*.067,q=hull(t,.70,s),e=hull(t+.01,.70,s),y=Math.atan2(-(e.z-q.z),e.x-q.x),tl=s*-.05;box('win',.62,.62,.05,q.x,q.y,q.z+s*.05,tl,y);for(const [w,h,dx,dy] of[[.82,.1,0,.36],[.82,.1,0,-.36],[.1,.8,.36,0],[.1,.8,-.36,0],[.045,.62,0,0],[.62,.045,0,0]]){const c=Math.cos(y),n=Math.sin(y);box('gold',w,h,.12,q.x+dx*c,q.y+dy,q.z+s*.08-dx*n,tl,y)}}
+ // rails on the high decks
+ for(const [a,b] of[[.005,.21],[.83,.97]])for(const s of[-1,1]){let p=null;for(let i=0;i<=16;i++){const t=mix(a,b,i/16),q=hull(t,1,s);rod('trim',q,q.clone().add(V(0,.85,0)),.055,.055,6);const e=q.clone().add(V(0,.9,0));if(p)rod('trim',p,e,.08,.08,6);p=e}}
+ box('band',.25,2.6,6.1,-8.4,rail(.23)+.1,0);for(const s of[-1,1]){box('win',.06,1,.7,-8.24,rail(.24)+.3,s*2.1);box('deck',.1,1.9,.95,-8.24,rail(.24)-.1,0)}
+ // steering wheel, hatches, capstan, boat on deck, barrels
+ {const c=V(-10.9,deckY(.12)+1.25,0);add('trim',new T.TorusGeometry(.62,.06,8,28).applyMatrix4(M(c.x,c.y,0,0,Math.PI/2)));for(let i=0;i<8;i++){const a=i*Math.PI/4;rod('trim',c,c.clone().add(V(0,Math.cos(a)*.86,Math.sin(a)*.86)),.035)}box('trim',.3,1.2,.4,c.x+.2,c.y-.6,0)}
+ box('trim',2.4,.5,2.4,3.4,deckY(.6)+.2,0);box('trim',2,.5,2,-5,deckY(.33)+.2,0);for(let i=0;i<9;i++){const x=rr(-7,6),s=R()<.5?-1:1,g=new T.CylinderGeometry(.33,.33,.85,14);add('deck',g.applyMatrix4(M(x,deckY(T_(x))+.42,s*rr(2,2.8))))}
+ // bow : bowsprit, beak, figurehead (a golden bird)
+ const B0=V(12.6,rail(.92)-.3,0),B1=V(24.6,rail(1)+4.6,0);rod('mast',B0,B1,.34,.13,12);
+ {const c=V(18.0,rail(1)-1.5,0);const s=new T.SphereGeometry(.5,18,14).scale(1.7,.95,.75);add('gold',s.clone().applyMatrix4(M(c.x,c.y,0,0,0,.5)));add('gold',new T.SphereGeometry(.33,16,12).applyMatrix4(M(c.x+.95,c.y+.75,0)));add('gold',new T.ConeGeometry(.12,.5,10).applyMatrix4(M(c.x+1.38,c.y+.74,0,0,0,-1.6)));for(const s of[-1,1])for(let i=0;i<6;i++)add('gold',new T.SphereGeometry(.5,10,8).scale(1.5-i*.12,.13,.2).applyMatrix4(M(c.x-.7-i*.13,c.y+.1+i*.17,s*(.42+i*.07),0,s*.25,.65+i*.14)));for(const s of[-1,1]){rod('trim',V(c.x-.7,c.y-.35,s*.12),hull(.95,.62,s),.16,.2,8);rod('trim',V(c.x-.8,c.y-.05,s*.12),hull(.94,.80,s),.12,.15,8)}}
+ for(const s of[-1,1]){const q=hull(.905,.86,s);rod('trim',q,q.clone().add(V(.9,.3,s*1.2)),.14,.14,8);const a=q.clone().add(V(.7,-1.4,s*1.0));rod('iron',a.clone().add(V(0,1.7,0)),a.clone().add(V(0,-.9,0)),.09,.11,8);add('iron',new T.TorusGeometry(.75,.09,8,18,Math.PI).applyMatrix4(M(a.x,a.y-.25,a.z,0,0,Math.PI)));rod('trim',a.clone().add(V(-.8,1.5,0)),a.clone().add(V(.8,1.5,0)),.1,.1,8)}
+ // masts, yards, sails, ropes
+ masts.forEach((m,mi)=>{const y0=deckY(T_(m.x))-1,at=y=>V(m.x+(y-y0)*m.rake,y,0),top=y0+m.h;m.top=at(top);rod('mast',at(y0),at(y0+m.h*.5),m.r,m.r*.85,12);rod('mast',at(y0+m.h*.46),at(y0+m.h*.8),m.r*.7,m.r*.5,10);rod('mast',at(y0+m.h*.77),at(top),m.r*.42,m.r*.18,8);
+  for(const f of[.46,.77]){const p=at(y0+m.h*f);const w=f<.5?1.25:.75;add('trim',new T.CylinderGeometry(w*m.k,w*.62*m.k,.28,18).applyMatrix4(M(p.x,p.y,0)));if(f<.5)for(let i=0;i<14;i++){const a=i/14*6.283;rod('trim',V(p.x+Math.cos(a)*1.15*m.k,p.y,Math.sin(a)*1.15*m.k),V(p.x+Math.cos(a)*1.2*m.k,p.y+.75,Math.sin(a)*1.2*m.k),.03,.03,4)}}
+  const yd=[[.43,8.1],[.72,6.3],[.92,4.4]].map(([f,w])=>({y:y0+m.h*f,w:w*m.k}));m.yd=yd;const rot=.16;
+  const ye=(y,w,s,dx=0)=>{const c=at(y);return V(c.x+.45+Math.sin(rot)*s*w*-1+dx,y,Math.cos(rot)*s*w)};
+  yd.forEach((q,i)=>{for(const s of[-1,1]){rod('mast',ye(q.y,0,1),ye(q.y,q.w,s),.21*m.k,.09,8);rope(ye(q.y,q.w*.97,s),at(Math.min(top-.2,q.y+q.w*.52)),.028);const nx=yd[i-1];if(nx)rope(ye(q.y,q.w*.97,s),ye(nx.y,nx.w*.97,s),.028,0);rope(ye(q.y,q.w*.97,s),V(m.x-7.5,rail(.3)+4+i*3,s*1.5),.022,.5)}
+   const y1=i?yd[i-1].y+.55:deckY(T_(m.x))+3.0+(mi==2?1.6:0);const wb=i?yd[i-1].w*.93:q.w*.98;sails.push({a:q.y-.15,b:y1,wa:q.w*.93,wb,x:y=>at(y).x+.55,rot,bel:(q.y-y1)*.36,id:mi*3+i});if(i==0)for(const s of[-1,1])rope(ye(y1,wb,s),hull(cl(T_(m.x)-.10),1,s),.03,.2)});
+  // shrouds with ladder steps
+  for(const s of[-1,1]){const n=6,a=[],p1=at(y0+m.h*.46),b=[];for(let i=0;i<n;i++){const t=T_(m.x)-.012-i*.026,q=hull(t,1,s);q.z+=s*.12;const e=V(p1.x-.2-i*.12,p1.y,s*.85*m.k);rope(q,e,.036);a.push(q);b.push(e);add('iron',new T.SphereGeometry(.11,6,5).applyMatrix4(M(q.x,q.y+.25,q.z)))}for(let j=1;j<22;j++){const v=j/22.5;for(let i=0;i<n-1;i++)rope(a[i].clone().lerp(b[i],v),a[i+1].clone().lerp(b[i+1],v),.019)}
+   const p2=at(y0+m.h*.77);for(let i=0;i<4;i++){const q=V(p1.x-.3-i*.3,p1.y+.1,s*1.15*m.k),e=V(p2.x-.1-i*.08,p2.y,s*.3);rope(q,e,.026);if(i<3)for(let j=1;j<14;j++){const v=j/14.5,q2=V(p1.x-.6-i*.3,p1.y+.1,s*1.15*m.k),e2=V(p2.x-.18-i*.08,p2.y,s*.3);rope(q.clone().lerp(e,v),q2.lerp(e2,v),.015)}}rope(at(top-.5),hull(cl(T_(m.x)-.2),1,s),.026)}
+ });
+ const [f,mm,z]=masts;const bs=k=>B0.clone().lerp(B1,k);rope(f.top,bs(.97),.035);rope(V(f.top.x,f.top.y-6,0),bs(.72),.035);rope(V(f.top.x,f.top.y-12.5,0),bs(.38),.04);rope(mm.top,V(f.top.x,f.top.y-6.5,0),.035);rope(V(mm.top.x,mm.top.y-9,0),V(f.x,f.top.y-15,0),.035);rope(z.top,V(mm.top.x,mm.top.y-12,0),.03);rope(z.top,hull(.0,1,1).setZ(0),.035);rope(bs(.95),hull(.97,.45,1).setZ(0),.045);rope(bs(.6),hull(.97,.4,1).setZ(0),.045);
+ for(const [a,b,c] of[[V(f.top.x,f.top.y-1.5,0),.95,.56],[V(f.top.x,f.top.y-7.2,0),.70,.30]]){const tk=bs(b),cw=bs(c).add(V(-1.4,.7,1.9));sails.push({jib:1,a,tk,cw,id:20+b*10})}
+ // lamps on hooks
+ for(const [p,q] of[[V(-16.6,rail(0)+2.6,0),0],[V(4.0,rail(.6)+3.4,1.2),1],[V(20.4,rail(1)+1.4,.0),2]]){lamps.push(p);const m=M(p.x,p.y,p.z);const c=(k,r0,r1,h,y)=>add(k,new T.CylinderGeometry(r1,r0,h,8).applyMatrix4(M(p.x,p.y+y,p.z)));c('lampg',.24,.3,.7,0);c('iron',.34,.34,.08,-.38);c('iron',.38,.06,.3,.5);c('iron',.05,.05,.3,.75);for(let i=0;i<6;i++){const a=i*1.047;rod('iron',V(p.x+Math.cos(a)*.27,p.y-.36,p.z+Math.sin(a)*.27),V(p.x+Math.cos(a)*.33,p.y+.36,p.z+Math.sin(a)*.33),.02,.02,4)}}
+ rod('iron',V(-15.6,rail(0)+.4,0),V(-16.6,rail(0)+3.4,0),.06);rod('iron',V(4,rail(.6)+4.2,1.2),V(-.9,rail(.6)+4.6,.2),.03);
+ // three sailors
+ for(const [x,z,h,ar] of[[-11.8,0,1.8,1],[12.2,1.7,1.75,2],[5.4,3.0,1.7,0]]){const y=deckY(T_(x));const p=(k,g,dx,dy,dz,rx=0,rz=0)=>add(k,g.applyMatrix4(M(x+dx,y+dy,z+dz,rx,0,rz)));p('coat',new T.CylinderGeometry(.2,.33,.95,10),0,1.0,0);for(const s of[-1,1]){p('boot',new T.CylinderGeometry(.1,.1,.6,8),0,.3,s*.13);p('coat',new T.CylinderGeometry(.075,.075,.62,8),ar?.28:0,ar==2&&s>0?1.62:1.2,s*.27,0,ar==2&&s>0?-.5:ar?1.3:0)}p('skin',new T.SphereGeometry(.17,14,12),0,1.68,0);p('boot',new T.CylinderGeometry(.18,.2,.16,12),0,1.84,0);p('boot',new T.CylinderGeometry(.32,.32,.03,14),0,1.78,0)}
+ // sails are their own mesh, so the wind can move them
+ const S=[];for(const q of sails){const n=26;const g=new T.PlaneGeometry(1,1,n,n),p=g.attributes.position,u=g.attributes.uv,aw=new Float32Array(p.count*2);for(let i=0;i<p.count;i++){const a=u.getX(i)*2-1,v=1-u.getY(i);let P;if(q.jib){const s=(a+1)/2;const e=q.a.clone().lerp(q.tk,v),l=q.a.clone().lerp(q.cw,v);P=e.lerp(l,s);const b=Math.sin(s*Math.PI)*v*1.1;P.z+=b;aw[i*2]=b*.12;u.setXY(i,.1+s*.5*v,1-v)}else{const y=mix(q.a,q.b,v),w=mix(q.wa,q.wb,v)*(1-.05*Math.sin(v*Math.PI)),arch=.11*(q.a-q.b)*(1-a*a)*Math.pow(v,6);const b=q.bel*Math.pow(Math.sin(cl(v*.86+.02)*Math.PI),.75)*(1-Math.pow(Math.abs(a),2.6))*(.55+.45*v)+.22*v*Math.sin(a*9)*(1-a*a);P=V(q.x(y)+b-Math.sin(q.rot)*a*w,y+arch,Math.cos(q.rot)*a*w);aw[i*2]=(1-a*a)*v*.16}aw[i*2+1]=q.id;p.setXYZ(i,P.x,P.y,P.z)}g.setAttribute('aw',new T.BufferAttribute(aw,2));g.computeVertexNormals();S.push(g.toNonIndexed())}
+ return{geo:Object.fromEntries(Object.entries(parts).map(([k,a])=>[k,mergeGeometries(a)])),sail:mergeGeometries(S)}}
