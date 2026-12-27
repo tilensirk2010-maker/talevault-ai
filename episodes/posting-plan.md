@@ -37,3 +37,7 @@ Ideas for Jan 4 to 9, approved by the user on Dec 27 ("yeah this are good"). Scr
 10. The snow globe that looks like our street (scary), made as an endless loop: `snow-globe-loop`
 11. Two neighbours and one very tall fence (no talking, only sounds)
 12. How do they change the light on top of a tall tower? (explained)
+13. In this town, every leaf pays one dollar: `last-leaf` (funny, warm; asked Dec 27, script not approved yet)
+14. Two dads, TENT or OUTSIDE: `two-dads` (scary vote; asked Dec 27, script not approved yet)
+
+Snow globe loop: finished and sent to the user on Dec 27, waiting for their yes and a day.
