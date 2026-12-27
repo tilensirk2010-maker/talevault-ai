@@ -9,3 +9,36 @@ Connected through Composio (toolkit `instagram`) since Dec 27. Post only what th
 How it worked: put the mp4 and the cover JPG on temporary Composio storage (`upload_local_file` or an upload address from the workbench), then `POST /me/media` through `proxy_execute` with `media_type REELS`, `video_url`, `cover_url`, `caption`, `share_to_feed true`; wait until `status_code` is FINISHED (keep each call under 60 s); then `INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH`. Never send the publish step twice.
 
 Caption: the YouTube description with `#reels` in place of `#shorts`, a question at the end, what is invented, no line about AI voices. The caption can't be changed by us afterwards; the user can in the app.
+
+## Plan: two Reels a day from Dec 28 (asked for on Dec 27; list sent, WAITING for the user's yes)
+
+Each video goes on YouTube first, on Instagram the same day later or a day after. [P] = vote comment under the Reel.
+
+| Day | First | Second |
+|---|---|---|
+| Dec 28 | 15:20 Dad | 19:10 Mom |
+| Dec 29 | 16:05 Dog | 19:45 Grandma |
+| Dec 30 | 14:50 Nobody can lie | 19:20 Pizza |
+| Dec 31 | 16:30 Last words | 19:40 Toys |
+| Jan 1 | 15:10 Sleeping giant | 21:20 Scary house |
+| Jan 2 | 14:35 Four came out | 19:50 Stolen crown [P: colour] |
+| Jan 3 | 16:15 Crown answer | 20:25 Crane [P: YES or NO] |
+| Jan 4 | 15:55 Storm | 21:10 Tent 1 [P: TENT or OUTSIDE] |
+| Jan 5 | 15:05 Giant egg | evening Tent 2 [P] |
+| Jan 6 | 16:40 Snow globe | evening Tent 3 [P] |
+| Jan 7 | 15:35 Last leaf [P: LEAF or SOUP] | evening Tent 4 [P] |
+| Jan 8 | 14:45 Snowman | evening Tent 5 |
+| Jan 9 | 13:25 Wilma | 19:15 Cake [P: DOG, DAD, SISTER or GRANDMA] |
+| Jan 10 | 14:10 Gravity | 19:30 Duck |
+| Jan 11 | 15:25 Elevator [P: STAY or RUN] | 19:05 Brother |
+| Jan 12 | 16:20 Ronaldo [P: STOP or STAY] | 19:25 Warm floor [P: WARM or COLD] |
+| Jan 13 | 15:00 Statues | 19:15 Born in 2010 |
+| Jan 14 | 16:25 Max [P: YES or NO] | 19:20 Rocket [P: SPACE or SOFA] |
+| Jan 15 | 15:15 Monster | 19:35 Marathon |
+| Jan 16 | 14:20 Alexander [P: GREAT or GREEDY] | 19:05 Shadow |
+| Jan 17 | 13:55 Ship [P: YES or NO] | 19:20 Fridge [P: YES or NO] |
+| Jan 18 | 15:50 Phone | 20:05 Dončić |
+
+After that: the other goated persons, each a little after YouTube. Not in the list: Two Earths (the user's own version with the song is only on their phone) and the two long films.
+
+Votes: our connection can only write a normal comment, not make a poll with buttons, and can't pin it. Tent: count the votes from YouTube and Instagram together.
