@@ -10,7 +10,7 @@ How it worked: put the mp4 and the cover JPG on temporary Composio storage (`upl
 
 Caption: the YouTube description with `#reels` in place of `#shorts`, a question at the end, what is invented, no line about AI voices. The caption can't be changed by us afterwards; the user can in the app.
 
-## Plan: two Reels a day from Dec 28 (asked for on Dec 27; list sent, WAITING for the user's yes)
+## Plan: two Reels a day from Dec 28 (**the user said yes on Dec 27** to these times and to the vote comments)
 
 Each video goes on YouTube first, on Instagram the same day later or a day after. [P] = vote comment under the Reel.
 
@@ -29,10 +29,10 @@ Each video goes on YouTube first, on Instagram the same day later or a day after
 | Jan 7 | 15:35 Last leaf [P: LEAF or SOUP] | evening Tent 4 [P] |
 | Jan 8 | 14:45 Snowman | evening Tent 5 |
 | Jan 9 | 13:25 Wilma | 19:15 Cake [P: DOG, DAD, SISTER or GRANDMA] |
-| Jan 10 | 14:10 Gravity | 19:30 Duck |
+| Jan 10 | 14:10 Gravity [P: HOLD or FLY] | 19:30 Duck |
 | Jan 11 | 15:25 Elevator [P: STAY or RUN] | 19:05 Brother |
 | Jan 12 | 16:20 Ronaldo [P: STOP or STAY] | 19:25 Warm floor [P: WARM or COLD] |
-| Jan 13 | 15:00 Statues | 19:15 Born in 2010 |
+| Jan 13 | 15:00 Statues [P: YES or NO] | 19:15 Born in 2010 |
 | Jan 14 | 16:25 Max [P: YES or NO] | 19:20 Rocket [P: SPACE or SOFA] |
 | Jan 15 | 15:15 Monster | 19:35 Marathon |
 | Jan 16 | 14:20 Alexander [P: GREAT or GREEDY] | 19:05 Shadow |
@@ -42,3 +42,17 @@ Each video goes on YouTube first, on Instagram the same day later or a day after
 After that: the other goated persons, each a little after YouTube. Not in the list: Two Earths (the user's own version with the song is only on their phone) and the two long films.
 
 Votes: our connection can only write a normal comment, not make a poll with buttons, and can't pin it. Tent: count the votes from YouTube and Instagram together.
+
+## What to do each day (one reminder a day, 5 minutes before the first Reel)
+
+Everything is ready in `instagram-plan.json`: time, file, cover, caption, vote comment. `media_id` is empty until it is posted.
+
+1. First of all: set `send_later` for the day's second Reel (5 minutes before its time), so it can't be forgotten. Look if yesterday's two have a `media_id`; if one is missing, tell the user and ask before posting it late.
+2. Check: the user has not changed the plan; the Reel is not on Instagram already (`INSTAGRAM_GET_IG_USER_MEDIA`, ig_user_id `me`); the same video is out on YouTube (if not, tell the user and wait). The quota on Instagram is separate from YouTube.
+3. Upload the mp4 and the cover JPG to temporary Composio storage, make the container (`caption` exactly from the plan), wait for FINISHED in short calls, publish ONCE at the time in the plan. If the publish call times out, look at the media list before doing anything again.
+4. If there is a `vote` text: write it as a comment with `INSTAGRAM_POST_IG_MEDIA_COMMENTS` right after posting. One time only.
+5. Write the `media_id` in the plan, commit, push. Send the user the link in one or two sentences.
+6. If it fails: send the user the video file, cover and caption right away, ready to copy; the user posts it. Do not post it later unless the user asks.
+
+Tent parts 2 to 5 (Jan 5 to 8, evening): add them to the plan when a part is finished and the user has said yes to it. Vote comment under parts 2 to 4.
+If the mp4 is gone: take it from the chat or rebuild it from the episode folder.
