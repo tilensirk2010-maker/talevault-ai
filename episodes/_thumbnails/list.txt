@@ -45,3 +45,5 @@ gcleo|out/Goated Person - Cleopatra.mp4
 dad|dad/TaleVault - My Dad Has Never Been Asleep.mp4
 robot|out/TaleVault - I Told My Robot
 sock|out/TaleVault - Your Socks
+train|out/TaleVault - This Train Never
+plane|out/TaleVault - This Pilot
