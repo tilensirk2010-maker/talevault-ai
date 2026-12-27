@@ -97,3 +97,4 @@ Swaps asked by the user on Dec 27: Toys, Stolen crown, Sleeping giant, Four came
 New on Dec 27, waiting for the user's yes: `monster-on-my-street` (suggested Thu Jan 14, 20:22), `ship-toy` (from Jan 16, no day yet), `fridge-v2` (instead of `how-a-fridge-works`, which is NOT uploaded). `two-earths` and `alexander-the-great` have no music in our files: the user adds the sound in the YouTube app and uploads them.
 
 `alexander-the-great` (speech version): Fri Jan 15, 20:12. The user adds the sound and schedules it alone in the YouTube app. Jan 15 is then full (marathon 17:49).
+Changed on Dec 27: the user sent the finished edit with the speech (80 s, 720p). We upload it live by our own reminder on Fri Jan 15, 20:12. The voice belongs to @WisdomWithKouji: the user was told about the risk and to ask for permission.
