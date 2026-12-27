@@ -77,7 +77,8 @@ Script drafts (the user did not choose them on Dec 27, asked for the warm floor 
 Swaps asked by the user on Dec 27: Toys, Stolen crown, Sleeping giant, Four came out and the Crown answer changed places (the table above is current).
 
 ## Made on Dec 27, suggested, waiting for a yes
-- `every-huss-lifts-your-house`: Sun Jan 3, 19:25 (while HUSS is popular); the giant egg would move to Wed Jan 13, 15:33.
 - `how-a-rocket-works`: Thu Jan 14, 17:05.
 - `how-a-fridge-works`: Sat Jan 16, 16:24.
-- Still free then: one place on Jan 14 and one on Jan 15.
+- Still free then: one place on Jan 13, one on Jan 14 and one on Jan 15.
+
+**DO NOT UPLOAD `every-huss-lifts-your-house`** (the user on Dec 27: the husses do not sound right). Finished video deleted; only script and code are kept. The giant egg stays on Sun Jan 3, 19:25.
