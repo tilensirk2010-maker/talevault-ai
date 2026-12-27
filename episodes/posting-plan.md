@@ -112,3 +112,5 @@ Alexander with subtitles (test, Dec 27): `out/Alexander Speech - Subtitles Lower
 New first seconds for giant, storm, crane, snowman, monster and fridge: yes on Dec 27, same days and times (`_new-starts/`).
 
 Upload times (Dec 27): keep them until Jan 16. On Jan 16 at 10:25 a reminder asks the user for a screenshot of "When your viewers are on YouTube"; then upload about 1 hour before the busiest time, a different minute each day.
+
+Links from scary Shorts to the long films (yes on Dec 27; the user sets them in YouTube Studio, reminders are set): Scary house, Four came out and Ship -> Who Turns On The Lights (Jan 2 18:50; ship Jan 16 21:00). Snow globe, Elevator, Statues -> How Many People Are Left (Jan 9 18:50; Jan 12 20:45).
