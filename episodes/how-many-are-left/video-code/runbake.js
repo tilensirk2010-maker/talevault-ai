@@ -1,0 +1,5 @@
+// node run.js sheet out.jpg | node run.js frames dir start end worker
+const {chromium}=require('playwright');const http=require('http'),fs=require('fs'),path=require('path');
+const sv=http.createServer((q,r)=>{const f=path.join(__dirname,decodeURI(q.url.split('?')[0]));if(!fs.existsSync(f)||fs.statSync(f).isDirectory()){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':f.endsWith('.js')?'text/javascript':f.endsWith('.html')?'text/html':'application/octet-stream'});r.end(fs.readFileSync(f))}).listen(0);
+(async()=>{const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});const p=await b.newPage();p.on('console',m=>{if(!/ReadPixels/.test(m.text()))console.log(m.text())});p.on('pageerror',e=>console.log('ERR',e.message));
+await p.goto(`http://localhost:${sv.address().port}/bake.html`);await p.waitForFunction('window.ready',null,{timeout:100000});const u=await p.evaluate('frame()');fs.writeFileSync('crowd.json',Buffer.from(u.split(',')[1],'base64'));await b.close();sv.close()})().catch(e=>{console.log(e);process.exit(1)})
