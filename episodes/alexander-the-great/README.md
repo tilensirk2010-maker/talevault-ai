@@ -9,3 +9,5 @@
 - Not confirmed by a source: Pharaoh, never saw home again.
 ## Made up
 - His words in the first version (except the saying about victory), "their mothers", all faces.
+
+Short version for the 60 second sound limit: `Alexander The Great - Speech 54s.mp4` (frames 0-1535, then 2300-2377 of the 80 s film; `s60.sh`). The speech stops after "Persian Gulf".
