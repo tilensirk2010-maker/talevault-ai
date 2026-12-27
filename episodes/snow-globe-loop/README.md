@@ -5,3 +5,4 @@
 - How ours loops: the camera only ever flies forward. Street, window, boy, globe, street inside the globe, which is the first picture. The last word "And..." runs into the first line. Last picture = first picture, and wind and music must also join without a cut or a fade.
 - No spoken comment line at the end, because that would break the loop. The question goes in the description: how many times did you watch before you noticed?
 - Script status: shown to the user on Dec 27, not approved yet.
+- Look (the user, Dec 27): cartoon / Roblox style, NOT realistic.
