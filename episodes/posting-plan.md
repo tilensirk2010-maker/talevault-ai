@@ -48,4 +48,4 @@ Snow globe loop: January 4 at 14:33 (user said yes on Dec 27).
 
 About 5 parts, one part a day plus one other video, so still exactly 2 a day. Viewers vote in the comments (TENT or OUTSIDE), I count the votes the next day and only then write the next part. YouTube has no poll in the comments like Instagram; the poll sticker is only in the app. After an upload: write a comment with the question, the user pins it. Part 1: January 4 at 20:41 (user said yes on Dec 27).
 
-True sports stories (Dec 27): `wilma-rudolph` (1:28) and `boy-who-cried` (1:15) are finished and sent to the user; no upload yes yet. Suggested: Wilma Jan 7, Ronaldo Jan 11. `too-young-to-drive` (Max Verstappen): script shown, waiting for a yes; suggested Jan 15. Keep days between the three so they don't look alike.
+True sports stories (Dec 27): `wilma-rudolph` (1:28) and `boy-who-cried` (1:15) are finished. **The user said yes: Wilma Jan 7 at 17:26, Ronaldo Jan 11 at 19:47** (live, by our own reminders). `too-young-to-drive` (Max Verstappen): script approved, video being made; suggested Jan 15, no upload yes yet. Keep days between the three so they don't look alike.
