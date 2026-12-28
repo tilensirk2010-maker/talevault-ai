@@ -2,7 +2,7 @@
 
 Asked for on Dec 28, after a reel with a time travel POV. You see everything through your own eyes: Livia wakes you, pulls you through the street, the mountain breaks open, you run.
 Realistic people, free kokoro voices (Livia bf_emma, you am_michael, Marcus bm_george), own music and sounds, own pictures (three.js), cost 0.
-Status: no upload date yet. Upload only after the user's yes.
+Status: shown to the user on Dec 28, no upload date yet. Upload only after the user's yes.
 
 ## True
 - Vesuvius erupted in AD 79 and buried Pompeii. It started around midday. The exact date (August 24 or autumn) is not certain, so the video names none.
