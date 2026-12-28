@@ -1,5 +1,10 @@
 # TikTok
 Connected through Composio (toolkit `tiktok`) on Dec 28, checked the same evening: account "Tale Vault", @talevault141, https://vm.tiktok.com/ZN8q3HoDA/, 0 videos and 0 followers.
 
-- Read works (`TIKTOK_GET_USER_STATS`, `TIKTOK_LIST_VIDEOS`). Posting is not tested yet. `TIKTOK_UPLOAD_VIDEO`: `publish: false` puts the video in the TikTok inbox, the user finishes it in the app; `publish: true` can fail with `unaudited_client_can_only_post_to_private_accounts`.
-- No upload plan yet: nothing goes up before the user says yes.
+- Read works (`TIKTOK_GET_USER_STATS`, `TIKTOK_LIST_VIDEOS`). **Public posting does not work**: tested Dec 28 with the dancing video, `TIKTOK_UPLOAD_VIDEO` with `publish: true` gave 403 `unaudited_client_can_only_post_to_private_accounts` (rule of TikTok for the connected app, nothing we can change).
+- The user does not want the TikTok inbox: **send the video, the thumbnail and the caption here in the chat**; the user posts it (Dec 28).
+
+## Plan: one a day (`tiktok-plan.json`)
+
+A daily reminder at 17:35 (Dec 29 to Jan 18) sends today's video + cover with SendUserFile and the caption in the chat in a code block. Send only a video that is already public on YouTube. Then set `sent` in the plan and commit. Look with `TIKTOK_LIST_VIDEOS` which ones the user has posted and set `posted`. If the user is behind, do not pile up: say so kindly and ask.
+Not in the plan: scary house (people write HOUSE, and we cannot answer on TikTok), the tent parts (the vote is over by then).
