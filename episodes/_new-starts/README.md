@@ -24,4 +24,4 @@ After the first-picture test (`channel/channel.md`) four more Shorts got a new f
 | Six Statues (user's film, only cut again) | the boy between the statues, "6 STATUES. WHY DO I SEE 7?!" |
 | Marathon 1904 (user's film, only cut again) | Fred at the smoking car, "HE TOOK A CAR IN A MARATHON?!" |
 
-New files wait in the scratchpad `out/New start/`. **Not approved yet:** after the user's yes, move the old ones to `out/Old start/` and put the new ones in `out/` under the same names, so the reminders use them. Code of the two Crown films: `dec28/`.
+**The user said yes on Dec 28.** The new videos have the normal names in the scratchpad `out/`, so the reminders use them. The old ones are in `out/Old start/`. Code of the two Crown films: `dec28/`.
