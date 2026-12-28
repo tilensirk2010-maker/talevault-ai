@@ -5,3 +5,4 @@ Private planner page for the user (dark, glowing, yellow by default, any colour)
 - `videos.json`: the upload plan. It is a copy of `planner/videos.json`: when the plan changes, change both and publish both pages again.
 
 Artifact "Glow planner 2027": https://claude.ai/artifact/K1VKerC3DryL2fEpGiRKsG (slug `91d5f31e-7269-4470-a62d-65cf9b40d1db`). Read the live version with `get_artifact` before publishing again.
+- Reading (Dec 28): the card counts the pages of the whole book over all days (`bookN`, `bookP` in `app.js`); the user's book has 207 pages. Name, pages and "Start a new book" are on the page "Me". The daily aim there only counts for the day's percent.
