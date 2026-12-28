@@ -1,0 +1,4 @@
+import{make}from'./keys.mjs';import fs from'fs';
+const near=(g,st)=>{let mn=9,mt=0;for(let t=0;t<g.end+1;t+=st){const p=[...Array(16)].map((_,i)=>g.pos(i,t));for(let i=0;i<16;i++)for(let j=0;j<i;j++){const d=Math.max(Math.abs(p[i][0]-p[j][0])/1.17,Math.abs(p[i][1]-p[j][1])/.9);if(d<mn){mn=d;mt=t}}}return[mn,mt]};
+const L=[];for(let s=1;s<3000;s++){const g=make(s,6),v=new Set(g.ev.map(e=>e.to[6]));if([1,4,7,13,16].includes(g.ans)||v.size<13)continue;L.push([v.size,s])}L.sort((a,b)=>b[0]-a[0]);
+for(const[v,s]of L.slice(0,60)){const g=make(s,6),n=near(g,1/40);if(n[0]<.975)continue;const m=near(g,1/120);const e=g.pos(6,g.end+1);console.log('seed',s,'places',v,'nearest',m[0].toFixed(3),'end',Math.round(e[0]/2.12+1.5)+Math.round(e[1]/2.12+1.5)*4+1,'answer',g.ans,'end',g.end,g.dur);fs.writeFileSync('key.json',JSON.stringify({seed:s,dur:g.dur,end:g.end,ans:g.ans,ev:g.ev.map(({ty,t,d,pr,key})=>({ty,t,d,n:pr?pr.length:16,key}))}));break}
