@@ -5,7 +5,7 @@ YouTube Shorts channel Tale Vault, @TaleVault-newstorieseveryweek (since 2026-12
 - `channel/channel.md` and `channel/voice.md` hold the channel and voice notes. Wherever a `yt-*` skill reads `~/.claude/youtube/channel.md` or `voice.md` and it is missing, use these. Save changes back here.
 - `episodes/<name>/` holds one folder per video: `story.txt` (narration with beat markers), titles, description and fact notes.
 - True stories: keep facts and invented parts listed separately, and say in the description what is invented.
-- The user has a private planner page that shows the upload plan: when the plan changes, update it too (`planner/README.md`).
+- The user has two private planner pages that show the upload plan: when the plan changes, update both (`planner/README.md`, `glow-planner/README.md`; the same `videos.json`).
 - After every Short upload, set its custom thumbnail: `episodes/_thumbnails/README.md` (pictures and how). This also counts for reminders that do not mention it.
 - If an upload fails at its planned time (for example quotaExceeded): tell the user right away and send the video file, title, description and thumbnail, ready to copy. The user uploads it and says so (decided Dec 27). Do not upload it later yourself unless the user asks, so it never goes up twice. Counts for every upload reminder.
 - Instagram @talevault.stories: two Reels a day from Dec 28 to Jan 18 (the user said yes on Dec 27). Plan and steps: `channel/instagram.md`, `channel/instagram-plan.json`.
