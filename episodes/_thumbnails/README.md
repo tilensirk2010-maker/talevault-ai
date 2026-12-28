@@ -20,3 +20,7 @@ Right after an upload: POST `https://www.googleapis.com/upload/youtube/v3/thumbn
 | alex, boat, fridge, earths, phone | alexander-the-great (speech), ship-toy, fridge-v2, two-earths, phone-one-percent |
 | gkhan, gnovak, gluka, gmessi, gcleo | goated-genghis-khan, goated-novak-djokovic, goated-luka-doncic, goated-lionel-messi, goated-cleopatra |
 | galex, ghaal, gryu, gcr, gfed | goated-alexander-the-great, goated-erling-haaland, goated-charles-ryu, goated-cristiano-ronaldo, goated-roger-federer |
+
+## TikTok size (the user, Dec 28)
+
+TikTok cuts a 9:16 cover to **3:4**, so TikTok gets its own pictures: `tiktok/<name>.jpg`, 1080 x 1440, made with `mk_tiktok.js` (add the name and the shift to `D`). Always send the TikTok one for TikTok.
