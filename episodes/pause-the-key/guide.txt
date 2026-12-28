@@ -1,0 +1,12 @@
+YOU DID IT! 🔑 Here is how to make a pause game video:
+
+1. Pick one thing that moves and one place where it fits. Key and lock, ball and goal, rocket and landing spot.
+2. Draw the outline of the thing in the middle of the screen. Red is easy to see.
+3. Let the thing fly across the outline. Fast, but not too fast: about half a second.
+4. The moment it fits, show your winning picture for only 2 frames (30 frames are one second). Make it bright, with a big "YOU DID IT!".
+5. Put funny words on the pictures before and after: "TOO EARLY", "SO CLOSE", "TOO LATE". That makes people try again.
+6. Write the task at the top the whole time: "Can you pause when the key fits?"
+7. Keep it short, 5 seconds or less, and make the end look like the start, so it loops.
+
+You can do all this in a free video editor. We draw ours with computer code and Claude.
+Have fun, and show us your video! Tale Vault
