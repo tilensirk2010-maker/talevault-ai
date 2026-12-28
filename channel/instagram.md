@@ -44,11 +44,11 @@ After that: the other goated persons, each a little after YouTube. Not in the li
 
 Votes: our connection can only write a normal comment, not make a poll with buttons, and can't pin it. Tent: count the votes from YouTube and Instagram together.
 
-## A third Reel at 11:30 from January 4 (the user, Dec 28)
+## A third Reel at 11:30 every day from December 29 (the user, evening of Dec 28)
 
-One week with two a day first (Dec 28 to Jan 3) to gather numbers. From Mon Jan 4 three a day: the normal two and one at 11:30.
-11:30: Jan 4 Robot, Jan 5 Socks, Jan 6 Train [P], Jan 7 Plane [P], Jan 8 Roof fight [P], Jan 9 Pompeii [P]. These six go on Instagram before YouTube, on purpose. Jan 10 Golden key, Jan 11 60 windows (answer B7 as a comment on Jan 12), Jan 12 Golden star without voice (yes on Dec 28; own reminders at 11:25). From Jan 13 the 11:30 slot is empty.
-Jan 4, 10:00: show the numbers of the first week. The entries are in `instagram-plan.json` (note "third Reel").
+Three Reels a day from Dec 29 **until the user says to go back to two a day** (this replaces "third Reel from Jan 4"). The normal two stay as they are.
+11:30: Dec 29 Robot, Dec 30 Socks, Dec 31 Train [P], Jan 1 Plane [P], Jan 2 Roof fight [P], Jan 3 Pompeii [P], Jan 4 Golden key, Jan 5 60 windows, Jan 6 Golden star without voice (+ answer B7 as a comment under 60 windows). All nine go on Instagram before YouTube, on purpose. From Jan 7 the 11:30 slot is empty: the user must choose.
+One daily reminder at 11:25 does this slot (own reminder, not the one of the normal two). Jan 4, 10:00: numbers of the first week.
 
 ## What to do each day (one reminder a day, 5 minutes before the first Reel)
 
