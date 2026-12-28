@@ -9,6 +9,11 @@ Wish of the user (Dec 27), after the reel DhbM6imjCTL (AINO, Rafael Nadal). One 
 | Slovenia | Luka Dončić (user) | `goated-luka-doncic` |
 | Argentina | Lionel Messi (our pick) | `goated-lionel-messi` |
 | Egypt | Cleopatra (our pick) | `goated-cleopatra` |
+| Greece | Alexander the Great (user) | `goated-alexander-the-great` |
+| Norway | Erling Haaland (user) | `goated-erling-haaland` |
+| North Korea | Charles Ryu (user) | `goated-charles-ryu` |
+| Portugal | Cristiano Ronaldo (user) | `goated-cristiano-ronaldo` |
+| Switzerland | Roger Federer (user) | `goated-roger-federer` |
 
 ## The same in every video
 
@@ -17,7 +22,7 @@ Wish of the user (Dec 27), after the reel DhbM6imjCTL (AINO, Rafael Nadal). One 
 3. Six to ten short facts, a new picture for every phrase, big numbers, year and place on a small sign.
 4. "One of the most goated people who ever lived. Which country next? Comment below." The stage spins again and ends on a black figure, so it loops into the start.
 
-For Genghis Khan the last line says "most powerful", not "most goated", because his wars killed so many people.
+For Genghis Khan and Alexander the last line says "most powerful", not "most goated", because their wars killed so many people.
 
 ## Rules
 
@@ -25,4 +30,4 @@ For Genghis Khan the last line says "most powerful", not "most goated", because 
 - 55 to 70 seconds. One narrator for the whole series.
 - To add a country: a new figure for the stage (figure + flag), a script, the story scenes.
 
-Code of the series: `goated-persons-video-code/` (`goat.js` = figures, stage and intro; one file per film; `lines.py` = scripts; `mix.py <film> 1.38` = sound).
+Code of the series: `goated-persons-video-code/` (`goat.js` = figures, stage and intro; one file per film; `lines.py` = scripts; `mix.py <film> 1.38` = sound). Films 6 to 10 (Greece, Norway, North Korea, Portugal, Switzerland): `goated-persons-video-code/part2/` with a longer `goat.js`.
