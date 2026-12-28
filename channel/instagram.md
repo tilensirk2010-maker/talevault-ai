@@ -65,3 +65,7 @@ Everything is ready in `instagram-plan.json`: time, file, cover, caption, vote c
 
 Tent parts 2 to 5 (Jan 5 to 8, evening): add them to the plan when a part is finished and the user has said yes to it. Vote comment under parts 2 to 4.
 If the mp4 is gone: take it from the chat or rebuild it from the episode folder.
+
+## Stories (tested Dec 28, works on this account)
+
+`POST /me/media` with `media_type STORIES` and `video_url` (no caption, no cover; at most 60 s), wait for FINISHED, publish once. Look with `GET /me/stories`. It is the video itself, not the "shared Reel" card, so tapping it does not open the Reel; the user can make that card in the app (Reel, paper plane, "Add to story"). A Story is gone after 24 hours. The user asked for it for Mom on Dec 28; for others ask first.
