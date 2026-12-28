@@ -15,6 +15,7 @@ Right after an upload: POST `https://www.googleapis.com/upload/youtube/v3/thumbn
 | cried, floor, statues, born | boy-who-cried, warm-floor, six-statues, born-in-2010 |
 | max, marathon, rocket, quote | too-young-to-drive, marathon-1904, how-a-rocket-works, monster-on-my-street |
 | whis | last-whistler |
+| key, win, star | puzzle-golden-key, puzzle-sixty-windows, soft-golden-star (Instagram covers) |
 | robot, sock, train, plane, roof, pov | robot-make-me-rich, who-takes-your-socks, train-toy, plane-toy, train-roof, pov-pompeii |
 | alex, boat, fridge, earths, phone | alexander-the-great (speech), ship-toy, fridge-v2, two-earths, phone-one-percent |
 | gkhan, gnovak, gluka, gmessi, gcleo | goated-genghis-khan, goated-novak-djokovic, goated-luka-doncic, goated-lionel-messi, goated-cleopatra |
