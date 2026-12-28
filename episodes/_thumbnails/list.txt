@@ -53,3 +53,8 @@ whis|out/TaleVault - The Last Whistler
 key|out/TaleVault - One Golden Key
 win|out/TaleVault - 60 Windows
 star|out/TaleVault - The Soft Golden Star
+galex|out/Goated Person - Alexander the Great.mp4
+ghaal|out/Goated Person - Erling Haaland.mp4
+gryu|out/Goated Person - Charles Ryu.mp4
+gcr|out/Goated Person - Cristiano Ronaldo.mp4
+gfed|out/Goated Person - Roger Federer.mp4

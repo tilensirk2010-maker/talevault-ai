@@ -196,7 +196,7 @@ if F=='ryu':
     siren(S(6)-.1,ch(6,'and')-S(6),.05);thud(ch(6,'catch'),.8);q=q_(S(7)-ch(6,'and'));add(FX,lp(rng.standard_normal(len(q)),160)*np.minimum(1,q/.2),ch(6,'and'),.5);thud(ch(6,'back'),.8);add(FX,nz(.3,1500,6000,3)*np.exp(-q_(.3)*12),ch(6,'back'),.25)
     wind(S(7)-.1,ch(7,'this'),.12);steps(S(7),ch(7,'this'),.5,.15);a,b=ch(7,'food'),ch(7,'one',1)+1.2;[add(FX,tick(2300+(i*37)%900,140),t,.10,rng.uniform(-.3,.3)) for i,t in enumerate(np.linspace(a,b,75))];thud(b,.6)
     for t in np.arange(S(8)-.1+.55,S(9)-.2,.909):add(FX,knock(int(t*7)%50,2600),t,.9);add(FX,bell(91,.4),t,.05)
-    steps(S(9)-.1,ch(9,'he'),.2,.35);[(add(FX,knock(3,500),t,.6),add(FX,knock(4,500),t+.12,.5)) for t in np.arange(ch(9,'he'),S(10)-.2,.62)];q=q_(S(10)-ch(9,'he'));add(FX,lp(rng.standard_normal(len(q)),220)*np.minimum(1,q/.3),ch(9,'he'),.4);t=ch(9,'and');[add(FX,clar(m,.8),t,.05) for m in(69,73,76)]
+    steps(S(9)-.1,ch(9,'he',1),.2,.35);[(add(FX,knock(3,500),t,.6),add(FX,knock(4,500),t+.12,.5)) for t in np.arange(ch(9,'he',1),S(10)-.2,.62)];q=q_(S(10)-ch(9,'he',1));add(FX,lp(rng.standard_normal(len(q)),220)*np.minimum(1,q/.3),ch(9,'he',1),.4);t=ch(9,'and');[add(FX,clar(m,.8),t,.05) for m in(69,73,76)]
     beats(S(10)-.1,S(11)-.1,.3);thud(ch(10,'but'),.35);thud(ch(10,'shoot'),.45);beats(S(11)-.1,ch(11,'he'),.38,.6);q=q_(1.8);add(FX,(np.sin(2*pi*110*q)+.6*np.sin(2*pi*165.5*q))*bump(len(q))**2,S(11)-.1,.10);sw(S(11)+.9,.2,0,1.6);water(ch(11,'he'),S(12)-.1,.25)
     sw(S(12)+.3,.3,.2,.9);sea(ch(12,'all'),S(13)-.1,.12);hit(ch(12,'america'),.5);ding(ch(12,'america')+.1,.14);[add(FX,tick(2600+(i*53)%700,120),t,.12) for i,t in enumerate(np.arange(S(13),ch(13,'and'),.085))];add(FX,tick(1300,30),ch(13,'and')+.1,.25);ding(ch(13,'charles'),.12)
 if F=='cr':

@@ -19,3 +19,4 @@ Right after an upload: POST `https://www.googleapis.com/upload/youtube/v3/thumbn
 | robot, sock, train, plane, roof, pov | robot-make-me-rich, who-takes-your-socks, train-toy, plane-toy, train-roof, pov-pompeii |
 | alex, boat, fridge, earths, phone | alexander-the-great (speech), ship-toy, fridge-v2, two-earths, phone-one-percent |
 | gkhan, gnovak, gluka, gmessi, gcleo | goated-genghis-khan, goated-novak-djokovic, goated-luka-doncic, goated-lionel-messi, goated-cleopatra |
+| galex, ghaal, gryu, gcr, gfed | goated-alexander-the-great, goated-erling-haaland, goated-charles-ryu, goated-cristiano-ronaldo, goated-roger-federer |
