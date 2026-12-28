@@ -119,3 +119,4 @@ dialog{width:min(420px,calc(100vw - 24px));border:1px solid var(--a);border-radi
 @media(max-width:1080px){#c-word{grid-column:1/-1}}
 @media(min-width:1200px) and (max-height:700px){#p-today .wo .tk{min-height:28px}#c-work h2 .txt,.wh .txt{min-height:22px}#c-vid #vids div{line-height:1.08}#c-vid #vids span{line-height:1.08}#c-vid small{font-size:13px}}
 #move label{font-size:14px;color:var(--soft)}#i-mv{font:800 26px/1 var(--num);color:var(--ink);text-align:center;margin-top:2px}#move .chip{font-size:17px}
+@media(min-width:1200px){#p-today>#c-vid #vids{flex:1 1 0;min-height:140px;overflow-y:auto;align-content:start;scrollbar-width:thin}}
