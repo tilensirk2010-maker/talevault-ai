@@ -1,0 +1,21 @@
+import * as T from 'three';const pi=Math.PI;
+export const extend=p=>{const H=p.rest;const top=()=>{let y=0;const b=p.pcs.find(q=>q.kind=='body').p0;for(let i=1;i<b.length;i+=3)y=Math.max(y,b[i]);return y};p.H=top();p.seed=p.n.charCodeAt(0)*.37+p.n.length+(+p.n[1]||0)*1.7;p.smile=0;p.base={};
+ p.at=(x,z,ry=0,y=0)=>{p.root.visible=true;p.root.position.set(x,y,z);p.root.rotation.set(0,ry,0);return p};
+ p.arm=(sd,u,l,w)=>{const e=sd=='L'?1:-1;const f=a=>[a[0]*e,a[1],a[2]];p.aim('upperarm01.'+sd,'lowerarm01.'+sd,f(u));p.aim('lowerarm01.'+sd,'wrist.'+sd,f(l));if(w)p.aim('wrist.'+sd,'finger3-1.'+sd,f(w));return p};
+ p.fist=(sd,k=1)=>{const e=sd=='L'?1:-1;for(let f=2;f<6;f++)for(let j=1;j<4;j++)p.turn(`finger${f}-${j}.${sd}`,0,0,-e*k*(j==1?.9:1.1));p.turn('finger1-2.'+sd,0,-e*k*.5,0);return p};
+ p.leg=(sd,u,l,f)=>{const e=sd=='L'?1:-1;const q=a=>[a[0]*e,a[1],a[2]];p.aim('upperleg01.'+sd,'lowerleg01.'+sd,q(u));p.aim('lowerleg01.'+sd,'foot.'+sd,q(l));p.aim('foot.'+sd,'toe2-1.'+sd,q(f||[.12,-.42,1]));return p};
+ p.rise=dy=>{p.b.root.position.y=p.b.root.userData.p0.y+dy;return p};p.bend=(x,y=0,z=0)=>{p.turn('spine04',x*.4,y*.3,z*.4);p.turn('spine02',x*.6,y*.7,z*.6);return p};
+ p.head=(yaw,pit=0,roll=0)=>{p.turn('neck02',pit*.4,yaw*.35,roll*.3);p.turn('head',pit*.6,yaw*.65,roll*.7);return p};
+ const _w=new T.Vector3();p.wpos=(b,o)=>{p.root.updateMatrixWorld(true);const v=new T.Vector3();if(o)v.fromArray(o).applyMatrix4(p.b[b].matrixWorld);else v.setFromMatrixPosition(p.b[b].matrixWorld);return v};
+ const ik=(A,B,C,tar,pole)=>{const S0=p.wpos(A);const S1=p.root.worldToLocal(S0),t=p.root.worldToLocal(tar.clone()).sub(S1);const a=p.rest[A].h.distanceTo(p.rest[B].h),b=p.rest[B].h.distanceTo(p.rest[C].h);let d=t.length();const u=t.clone().normalize();d=Math.min(a+b-.004,Math.max(Math.abs(a-b)+.02,d));const ca=(a*a+d*d-b*b)/(2*a*d),sa=Math.sqrt(Math.max(0,1-ca*ca));const n=new T.Vector3(...pole);n.addScaledVector(u,-n.dot(u)).normalize();const e=u.clone().multiplyScalar(ca*a).addScaledVector(n,sa*a);p.aim(A,B,e.toArray());const l=u.clone().multiplyScalar(d).sub(e).normalize();p.aim(B,C,l.toArray());return l};
+ // hand goes to a point of the world , foot too
+ p.reach=(sd,tar,w,pole)=>{const e=sd=='L'?1:-1;const l=ik('upperarm01.'+sd,'lowerarm01.'+sd,'wrist.'+sd,tar,pole||[e*.55,-.8,-.25]);p.aim('wrist.'+sd,'finger3-1.'+sd,w?w:l.toArray());return p};
+ p.foot=(sd,tar,f)=>{const e=sd=='L'?1:-1;ik('upperleg01.'+sd,'lowerleg01.'+sd,'foot.'+sd,tar,[e*.12,.1,1]);p.aim('foot.'+sd,'toe2-1.'+sd,f||[e*.12,-.42,1]);return p};
+ p.palm=sd=>p.wpos('wrist.'+sd).lerp(p.wpos('finger3-1.'+sd),.85);
+ p.sit=(h=.0)=>{p.stand();p.bend(.10+.008*Math.sin(p.seed));return p};
+ // rest pose that breathes
+ p.idle=t=>{const q=t+p.seed*3;p.stand();for(const[s_,e]of[['L',1],['R',-1]]){p.arm(s_,[.17,-1,.03+.012*Math.sin(q*1.1)],[.10,-1,.24]);p.leg(s_,[.10,-1,.0],[.03,-1,-.03])}p.bend(.02+.010*Math.sin(q*1.5),.02*Math.sin(q*.45),.008*Math.sin(q*.6));p.head(.05*Math.sin(q*.5),.02*Math.sin(q*.7));return p};
+ p.walk=(ph,k=1,run=0)=>{p.stand();const S=Math.sin(ph),C=Math.cos(ph);const amp=.42*k*(run?1.5:1);for(const[s_,e]of[['L',1],['R',-1]]){const a=S*e,c=C*e;const bend=Math.max(0,c)*(run?1.5:.75)*k+.06;const th=a*amp+(run?.14:.02);const u=[.05,-Math.cos(th),Math.sin(th)],lw=th-bend;p.leg(s_,u,[.02,-Math.cos(lw),Math.sin(lw)],[.1,-.40-.5*Math.max(0,-a)*k,1]);const ar=-a*(run?.9:.42)*k;const el=run?1.35:.30+.18*Math.max(0,-a);p.arm(s_,[.16,-Math.cos(ar),Math.sin(ar)],[.02,-Math.cos(ar+el),Math.sin(ar+el)])}p.rise(-.018-.022*k*Math.abs(S)*(run?1.8:1));p.bend(run?.20:.05,.07*S*k,0);p.head(0,run?-.12:-.02);if(run)for(const s_ of['L','R'])p.fist(s_,.7);return p};
+ // face : mood + smile + talk + blink
+ p.mood=(t,o={},talk=0)=>{const q=(t*.29+p.seed*1.37)%1,bl=q<.018?q/.018:q<.030?1:q<.055?1-(q-.03)/.025:0;const f={...o};const add=(k,v)=>f[k]=(f[k]||0)+v;if(!f.stare)add('eye-closure',Math.min(1,bl*1.0));delete f.stare;if(p.smile){add('mouth-corner-puller',p.smile);add('eye-slit',p.smile*.15)}if(talk){add('mouth-open',talk*.62);add('mouth-parling',talk*.16);add('mouth-protusion',.14*talk*Math.max(0,Math.sin(t*9)))}for(const k in f)f[k]=Math.round(f[k]*50)/50;p.face(f);p.look(.05*Math.sin(t*.7+p.seed)+(o.ex||0),0);return p};
+ p.gaze=(x,y)=>p.look(x,-y)};
