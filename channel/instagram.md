@@ -47,7 +47,7 @@ Votes: our connection can only write a normal comment, not make a poll with butt
 ## A third Reel at 11:30 from January 4 (the user, Dec 28)
 
 One week with two a day first (Dec 28 to Jan 3) to gather numbers. From Mon Jan 4 three a day: the normal two and one at 11:30.
-11:30: Jan 4 Robot, Jan 5 Socks, Jan 6 Train [P], Jan 7 Plane [P], Jan 8 Roof fight [P], Jan 9 Pompeii [P]. These six go on Instagram before YouTube, on purpose. From Jan 10 the 11:30 slot is still empty: needs more videos, plan it with the user.
+11:30: Jan 4 Robot, Jan 5 Socks, Jan 6 Train [P], Jan 7 Plane [P], Jan 8 Roof fight [P], Jan 9 Pompeii [P]. These six go on Instagram before YouTube, on purpose. Jan 10 Golden key, Jan 11 60 windows (answer B7 as a comment on Jan 12), Jan 12 Golden star without voice (yes on Dec 28; own reminders at 11:25). From Jan 13 the 11:30 slot is empty.
 Jan 4, 10:00: show the numbers of the first week. The entries are in `instagram-plan.json` (note "third Reel").
 
 ## What to do each day (one reminder a day, 5 minutes before the first Reel)
