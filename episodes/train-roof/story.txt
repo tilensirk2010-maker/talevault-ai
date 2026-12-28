@@ -1,0 +1,14 @@
+[HOOK]
+There is a man on the roof of this train. And he is not a passenger.
+[RULE]
+He came out of wagon six. But this train only has five.
+[FIGHT]
+So Nika climbed up to stop him. First punch. Nothing. Second punch. He caught it. And then, he threw her.
+[TUNNEL]
+Behind him, she saw a tunnel. Down! In the dark, you only see his eyes. Closer. And closer. So she kicked.
+[LIGHT]
+Light. And he was gone. She pulled the pin, and wagon six rolled away. Five wagons. Just like it should be.
+[TWIST]
+So why can she still hear steps?
+[END]
+Should she turn around? Yes or no?
