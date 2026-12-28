@@ -1,6 +1,6 @@
 # Goated person: Charles Ryu (North Korea)
 
-Series "Goated person from every country's history", see `../goated-persons.md`. Length 61 s, 1080 x 1920, 30 pictures a second. Made Dec 28; no upload day yet (needs the user's yes). Not made for kids.
+Series "Goated person from every country's history", see `../goated-persons.md`. Length 61 s, 1080 x 1920, 30 pictures a second. Upload: Sat Jan 30, 15:35 (yes on Dec 28). Not made for kids.
 
 ## True facts
 

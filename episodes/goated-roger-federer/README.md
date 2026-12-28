@@ -1,6 +1,6 @@
 # Goated person: Roger Federer (Switzerland)
 
-Series "Goated person from every country's history", see `../goated-persons.md`. Length 69 s, 1080 x 1920, 30 pictures a second. Made Dec 28; no upload day yet (needs the user's yes). Not made for kids.
+Series "Goated person from every country's history", see `../goated-persons.md`. Length 69 s, 1080 x 1920, 30 pictures a second. Upload: Wed Feb 3, 18:25 (yes on Dec 28). Not made for kids.
 
 ## True facts
 

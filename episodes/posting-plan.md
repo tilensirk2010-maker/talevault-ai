@@ -120,3 +120,5 @@ Links from scary Shorts to the long films (yes on Dec 27; the user sets them in 
 Chat style (asked by the user on Dec 27): like Jarvis from Iron Man: calm, polite, a little dry humour, short answers, one question at a time, say what comes next. Still simple English and honest.
 
 Series "Goated person from every country's history" (`goated-persons.md`), asked for on Dec 27: `goated-genghis-khan`, `goated-novak-djokovic`, `goated-luka-doncic`, `goated-lionel-messi`, `goated-cleopatra`. The user said yes on Dec 27, reminders set, uploaded live: Dončić Mon Jan 18, 17:12; Khan Wed Jan 20, 15:43; Messi Fri Jan 22, 19:36; Cleopatra Sun Jan 24, 14:21; Djokovic Tue Jan 26, 18:07. The user liked the intro.
+
+Goated persons 6 to 10 (yes on Dec 28, reminders set, uploaded live): Haaland Thu Jan 28, 20:14; Charles Ryu Sat Jan 30, 15:35; Ronaldo Mon Feb 1, 16:20; Federer Wed Feb 3, 18:25; Alexander Fri Feb 5, 17:10. The user wants the two Ronaldo videos (Jan 11 and Feb 1) and the two Alexander videos (Jan 15 and Feb 5) far apart: keep about three weeks if anything moves. January dates were offered and the user chose this plan.

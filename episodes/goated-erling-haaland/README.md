@@ -1,6 +1,6 @@
 # Goated person: Erling Haaland (Norway)
 
-Series "Goated person from every country's history", see `../goated-persons.md`. Length 69 s, 1080 x 1920, 30 pictures a second. Made Dec 28; no upload day yet (needs the user's yes). Not made for kids.
+Series "Goated person from every country's history", see `../goated-persons.md`. Length 69 s, 1080 x 1920, 30 pictures a second. Upload: Thu Jan 28, 20:14 (yes on Dec 28). Not made for kids.
 
 ## True facts
 

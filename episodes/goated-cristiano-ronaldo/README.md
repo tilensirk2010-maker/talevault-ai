@@ -1,6 +1,6 @@
 # Goated person: Cristiano Ronaldo (Portugal)
 
-Series "Goated person from every country's history", see `../goated-persons.md`. Length 67 s, 1080 x 1920, 30 pictures a second. Made Dec 28; no upload day yet (needs the user's yes). Not made for kids.
+Series "Goated person from every country's history", see `../goated-persons.md`. Length 67 s, 1080 x 1920, 30 pictures a second. Upload: Mon Feb 1, 16:20 (yes on Dec 28). Not made for kids.
 
 ## True facts
 
