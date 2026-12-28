@@ -7,3 +7,4 @@ Private planner page for the user (dark, glowing, yellow by default, any colour)
 Artifact "Glow planner 2027": https://claude.ai/artifact/K1VKerC3DryL2fEpGiRKsG (slug `91d5f31e-7269-4470-a62d-65cf9b40d1db`). Read the live version with `get_artifact` before publishing again.
 - Reading (Dec 28): on top the pages of today (goal 5 a day), at the bottom a bar for the whole book over all days (`bookN`, `bookP` in `app.js`); the user's book has 207 pages. Name, pages and "Start a new book" are on the page "Me". The daily aim there only counts for the day's percent.
 - Workouts (Dec 28): card under "Today's plan", collection `workouts` ({n, days, steps:[{i,n}], from, to, o}), ticks in the day as `w[workout][step]`. The user's first: Ab workout, every day: Plank; Side plank, both arms; Dead bug; Superman.
+- Move (Dec 28): the user types the hours of exercise (`min` in the day stays in minutes), goal 2 hours; the old timer is gone.
