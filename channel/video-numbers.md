@@ -8,10 +8,12 @@ Compare fairly: numbers taken at different ages are not the same. Best is about 
 
 | # | Video | Type | Length | Measured | Views | Stayed | Swiped | Likes | New subs | Hours watched | First line | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Mom Finds Everything | family comedy | 0:44 | Dec 27, 4.4 h after upload | 1,021 to 1,100 | 54.6% | 45.4% | 20 | 1 | - | "My mom can find anything. It's honestly scary." | Those who stay watch 77%, 97% Shorts feed. Early number: ask again after 2 days |
-| 2 | My Dog Thinks I Leave Forever | pet comedy | 0:38 | Dec 28 18:02 | 1,100 | 57.7% | 42.3% | 16 | 0 | 7.0 | "Day one. My human is gone." | 97% Shorts feed, 586 unique viewers (count to Dec 27), no retention chart yet |
+| 1 | Mom Finds Everything | family comedy | 0:44 | Dec 29 21:28, 2.2 days after upload | about 1,380 (Studio "1,3 tis.") | 55.2% | 44.8% | 20 | 1 | 7.0 | "My mom can find anything. It's honestly scary." | 97% Shorts feed, 672 unique viewers. Second wave of about 230 views some 35 h after upload. Retention chart (read by eye): about 145% at 0:00, about 90% at 0:09, about 65% at 0:21, about 45% at the end. About 18 s watched per view (own sum). Women 35 to 44; USA 49%, Philippines 9%, India 5%. Early number after 4.4 h: 54.6% stayed |
+| 2 | My Dog Thinks I Leave Forever | pet comedy | 0:38 | Dec 29 21:29, 2 days after upload | about 1,430 (Studio "1,4 tis.") | 58.7% | 41.3% | 17 | 1 | 8.8 | "Day one. My human is gone." | 97% Shorts feed, 743 unique viewers. Second wave of about 290 views some 34 h after upload. Retention chart (read by eye): about 145% at 0:00, about 110% at 0:06, about 90% at 0:12, about 80% at 0:18, about 50% at the end. About 22 s watched per view (own sum), the best share of its length of the first four. Women 35 to 44; USA 69%, Philippines 8%, Australia 3%. Early number: 57.7% stayed |
 | 3 | In This Town, People Couldn't Stop Dancing | true history | 2:11 | Dec 28 18:05, 2 days after upload | 1,200 | 67.8% | 32.2% | 19 | 2 | 22.2 | "In this town, people started dancing, and they could not stop." | 96% Shorts feed, 719 unique viewers. First retention chart (read by eye): about 135% at 0:00, about 85% at 0:12 (steepest fall), about 55% at 1:05, about 40% at the end. About 67 s watched per view (own sum) |
 | 4 | My Dad Has NEVER Been Asleep | family comedy | 0:48 | Dec 28 18:07, 2 days after upload | 1,359 | 61.5% | 38.5% | 22 | 6 | 6.8 | "My dad has never been asleep. Ask him." | 96% Shorts feed, 711 unique viewers. Second wave of about 240 views some 32 h after upload. Retention chart (read by eye): about 130% at 0:00, about 70% at 0:10, about 50% at 0:23, about 40% at the end. About 18 s watched per view (own sum) |
+
+Seen in three videos (Mom, Dog, Dad): a second push of about 230 to 290 views some 32 to 35 hours after upload. So judge a Short only after 2 days. Not a rule yet.
 
 ## Who watches (Studio, "Občinstvo")
 
@@ -21,6 +23,7 @@ Compare fairly: numbers taken at different ages are not the same. Best is about 
 
 - YouTube, views / likes (no comments anywhere), 9 subscribers, about 7,500 views in all: Mom 1,390 / 20; Dad 1,344 / 22; Dancing 1,270 / 19; Grandma 1,195 / 15 (17 h old); Dog 1,159 / 17; Nobody can lie 1,150 / 12 (13 h old).
 - Instagram, 0 followers: Dad 732 views, 13 likes, 1 share, 15.6 s average watch time (18 h); Mom 174 views, 3 likes, 20.8 s (14 h); Dancing 168 views, 0 likes, 71.7 s of 131 s (35 h).
+- TikTok, Dec 29 about 21:30: Dancing still 0 views in the user's own app too, about 23 h after posting (so it is not a late number).
 - TikTok: Dancing posted by the user on Dec 28 at 22:16; 0 views, 0 likes after 11 h (the number can be late).
 
 ## Instagram Reels (screenshots from the user; own table, not counted in the 15 YouTube videos)
