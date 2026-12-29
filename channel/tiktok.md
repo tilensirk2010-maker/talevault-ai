@@ -10,3 +10,7 @@ The user posts at 21:15 (their choice, Dec 29; before that 22:00). A daily remin
 Not in the plan: scary house (people write HOUSE, and we cannot answer on TikTok), the tent parts (the vote is over by then).
 
 - Dec 31 only: two videos. Pause At Midnight, sent 12:45, posted by the user 13:00; Last Words 20:55 / 21:15.
+
+## 0 views (open, Dec 29)
+
+Dancing (Dec 28) and Dad (Dec 29) both show 0 views on the profile page. No lock sign seen on the videos or the account in the user's screenshot. Still to look at: the 2 messages in the TikTok inbox and the video analytics in TikTok Studio. TikTok says accounts under 16 are not shown in the For You feed: the user talks to the parent if that is the reason, no false birthday. Dad was posted without our cover.
