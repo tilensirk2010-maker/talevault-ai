@@ -9,3 +9,5 @@ Asked for Dec 29, 2026: one long film "just like" the seven channels of reel Dfh
 - Thumbnails: `thumb_A.jpg`, `thumb_B.jpg` (made with `mk.js`).
 - Code: `video-code/` (`tl.py` word times, `film.js` every shot by line id, `node run.js B still out 12.5`, `node run.js B vid out.mp4 0 1000 24`, `mix.py A|B` sound). Films themselves are not in git.
 - Fix a line: the shot carries the id of the line, for example `p19` is the rolling coin.
+- Finished and sent on Dec 29 (watch copies, 1280 wide). Full quality only in the scratchpad: `out/Toy Shop - Version A (drawn).mp4` (941 MB), `out/Toy Shop - Version B (3D cartoon).mp4` (669 MB). If they are gone, render again from `video-code/`.
+- My scores: B 7/10, A 6/10. Weakest part: the computer voices (A and B). Advice: go on with B.
