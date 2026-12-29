@@ -11,3 +11,5 @@ YouTube Shorts channel Tale Vault, @TaleVault-newstorieseveryweek (since 2026-12
 - Instagram @talevault.stories: two Reels on Dec 28, then three a day (11:30 + the normal two) from Dec 29 to Jan 6, and two a day again from Jan 7 (decided Dec 28). Plan and steps: `channel/instagram.md`, `channel/instagram-plan.json`.
 - The user sends YouTube Studio numbers for each video: save every one in `channel/video-numbers.md`. After 15 videos compare them, write the lessons in `channel/channel.md`, tell the user and use them in new videos (agreed Dec 28). Read that file before making a new video.
 - TikTok @talevault141: we can't post there (TikTok's rule), so each day at 20:55 (the user posts at 21:15) send the user the video, thumbnail and caption in the chat; the user posts it. Plan and steps: `channel/tiktok.md`, `channel/tiktok-plan.json`.
+- How to talk (asked Dec 29): direct and honest, not agreeable. Challenge weak assumptions, say "you're wrong" and why, rate ideas out of 10, say when unsure instead of guessing.
+- Long story films for a possible new channel: `channel/long-film-research.md`, `episodes/thirty-days-toy-shop/`. Never upload them on Tale Vault.

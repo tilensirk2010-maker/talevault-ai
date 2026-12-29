@@ -1,0 +1,188 @@
+#hook
+L a1 .25|There is a price tag on your wrist.
+L a2 .5|You did not put it there.
+L a3 .35|It says: thirty coins.
+L a4 .9|And the door behind you has just locked itself.
+L a5 .35|This is Thimble's Toy Shop. You only came in to get out of the snow.
+L a6 .3|On your way in, a girl with a red ribbon ran out past you. She was crying.
+L a7 .15|She pushed something into your hand, and she said one word.
+G a8 .6|Sorry.
+L a9 .3|It was a coin. One single coin.
+L a10 .7|Remember that coin.
+L a11 .3|Behind the till hangs a brass board. The shop rules. Tonight, there is only one.
+C a12 .6|Nothing leaves this shop unpaid.
+L a13 1.6|So. You have thirty days, four thousand toys, and a door that thinks you are one of them.
+#day1
+L b1 .35|Day one. First problem: the door.
+L b2 .25|You pull it. You kick it. You throw the cash register at the window.
+L b3 .45|The window does not even get a scratch.
+L b4 .4|The cash register gets up, goes ding, and slides back to its place. By itself.
+L b5 .25|And there is a new line on the board.
+C b6 .8|Please do not throw the till.
+L b7 .3|Fine. Then you will pay. You put the girl's coin on the counter. The till spits it out.
+C b8 .5|Stock cannot buy stock.
+L b9 .7|So you hide the coin in the one place nobody ever looks. Inside your hat.
+L b10 .3|Your phone still works. You call home. Your mum picks up.
+M b11 .25|Hello?
+Y b12 .3|Mum! It's me!
+M b13 .5|Sorry. Who?
+C b14 1.2|Stock has no family.
+#midnight
+L c1 .6|At midnight, every light in the shop goes out at once.
+L c2 .5|And something very tall comes up from the basement.
+L c3 .45|It wears the shopkeeper's coat. There is no shopkeeper in it.
+L c4 .4|Where the face should be, there is a lamp. It is holding a pencil.
+C c5 .2|Four thousand and one. Four thousand and two.
+L c6 .4|It is counting. Every single toy. And all the toys sit very, very straight.
+L c7 .7|You are standing in the middle of the floor.
+L c8 .35|Tap. Tap. On the back shelf, an old bear with one eye pats the empty place beside him.
+L c9 .5|You run. You climb. You sit. You do not breathe.
+L c10 1.1|The lamp stops in front of you. It looks at you for a very long time.
+C c11 .7|Thirty.
+L c12 1.1|And it writes you down. Second problem: the count. Every night, everything must be in its place.
+B c13 .3|Good climb.
+Y c14 .3|You can talk?
+B c15 .4|At night. When there is something to say.
+Y c16 .3|And is there something to say?
+B c17 1.0|No. You just looked lonely.
+#day2
+L d1 .35|In the morning, your tag has changed. Twenty nine.
+L d2 .5|You are getting cheaper. One coin, every day.
+L d3 .3|That sounds like good news. It is not. Because every time the price goes down, it takes something with it.
+L d4 .3|On day three, it takes your reflection.
+L d5 .6|On day five, your shadow.
+Y d5a .3|My shadow is gone!
+B d5b .3|I have seen worse.
+Y d5c .3|What is worse than that?
+B d5d .3|The penguin lost his knees.
+L d5e .9|The penguin looks away.
+L d6 .3|But wait. This is a shop. There are customers! Why don't you just ask for help?
+L d7 .35|You try. At nine o'clock the bell rings, and a man walks in. You run at him, shouting.
+L d8 .7|Then he looks at you. And you stop. Your arms. Your legs. Your mouth.
+C d9 .4|Toys do not move when somebody is looking.
+L d10 .2|He picks you up.
+N d11 .35|Ugh. Creepy.
+Y d11a .4|Rude.
+L d12 .3|And he puts you back. The moment he looks away, you can move again.
+L d13 .9|It is the only good rule in the building. Remember that one, too.
+#food
+L e1 .3|Third problem: food. There is a sweet counter, with eleven jars. Eleven jars, thirty days. You do the maths.
+L e2 .4|By day eight, only the liquorice is left. You look at it. It looks at you. Nobody is happy.
+L e3 .5|Then, on day nine, you stop being hungry.
+L e4 .3|You knock on your hand.
+L e5 1.2|It sounds like a door.
+#girl
+L f1 .3|And every day, at twelve minutes past four, the girl with the red ribbon comes back.
+L f2 .5|She never comes in. She looks at you through the glass, she counts something in her hand, and she goes home.
+L f3 .3|On day seven, you are angry with her.
+L f4 1.0|On day ten, you are waiting for her.
+#day11
+L g1 .3|Day eleven. An old lady buys the tin drummer from the place next to yours.
+L g2 .5|The bell rings. And through the window, you see it happen.
+L g3 .5|The bag rips. And a real boy is standing in the snow, in his pyjamas, laughing.
+L g4 .7|So that is the way out. Somebody has to buy you.
+L g5 .4|But then comes midnight. The Counter stops at the back shelf.
+C g6 .5|Twenty nine.
+L g7 .3|It counts again.
+C g8 .6|Twenty nine.
+L g9 .8|Very slowly, it walks to the front door. It opens it. And it waits.
+L g10 .4|In the morning, there is a new toy beside you. A little wooden postman.
+L g11 .5|His letters are still lying on the floor.
+P g11a .35|Excuse me. Is this number fourteen?
+B g11b .7|Sit down, son.
+C g12 .6|When one leaves, one comes in.
+L g13 1.1|And now you understand the girl. She got out. You walked in. That is why she was sorry.
+#day14
+L h1 .35|Day fourteen. The bear shows you a trick. The tags come off, but only if you swap them.
+L h2 .4|His tag on your wrist, and for one minute you cost what he costs.
+L h3 1.0|The shop does not know you. The shop only knows the tag.
+#day16
+L i1 .3|Day sixteen. Twelve minutes past four. This time, the door opens.
+L i2 .35|The girl walks straight to you. You cost fifteen. And she puts sixteen coins on the counter. One for every day.
+L i3 .8|You are going home.
+L i4 .4|And then you see who is holding the door for her. Her little brother. With one foot already inside.
+C i5 .5|When one leaves, one comes in.
+L i6 .3|You cannot shout. You cannot move. She is looking right at you.
+L i7 .4|Then she looks down, to count her coins. You have three seconds.
+L i8 .3|Next to you stands a rocking horse. Ninety five coins.
+L i9 .6|You swap.
+L i10 .4|She looks up. She looks at the tag. She looks at you.
+L i11 .5|Then she reads the board. And she looks at her brother.
+L i12 .6|She takes his hand, and they are gone.
+L i13 1.3|It is the worst deal anybody ever made in this shop. You would do it again.
+#day18
+L j1 .35|Day eighteen. You want to know what happens on day thirty. So at night, you follow the Counter down.
+L j2 .5|There are more shelves down there. Rows and rows of them, older and older. Thousands of toys. All of them facing the wall.
+L j3 .3|And at the very end, one empty shelf. With thirty places. And a sign.
+L j4 .5|Christmas Eve.
+L j5 .3|Day thirty is Christmas Eve.
+C j6 1.3|What is not sold, is put away.
+#day20
+L k1 .4|Day twenty. Eleven coins. And this time, it takes your name.
+L k2 .3|You know that you had one. It was short. People used to shout it up the stairs.
+L k3 .4|Then you take off your hat. And there, next to the coin, is a label. Your mum sews one into everything you own.
+L k4 1.0|You read it. From now on, you read it every morning, before you do anything else.
+#day23
+L m1 .3|Day twenty three. There is a new rule. And it is the first one that makes you smile.
+C m2 .5|Last day sale. Back shelf. One coin each.
+L m3 .4|One coin each. Thirty toys. And a girl who saves one coin a day.
+Y m4 .4|When one leaves, one comes in. But what if everybody leaves?
+L m4a .5|The bear thinks about it for a long time.
+B m4b .7|That, I have not seen.
+L m5 1.0|The Counter can count anything. But have you ever tried to count nothing?
+#day24
+L n1 .3|You cannot tell her. When she looks at you, you freeze. So you write.
+L n2 .4|The window is covered in ice, and a wooden finger is very good for that. You write it backwards, so she can read it from outside.
+L n3 .6|It takes you all night.
+L n4 .4|Twelve minutes past four. She stops. She reads.
+L n5 .35|She counts the back shelf with her finger. Then she opens her hand, and counts again.
+L n6 1.2|And she nods.
+#day28
+L o1 .4|Day twenty eight. Three coins. Your legs do not work any more. One of your eyes is a button.
+L o2 .4|The bear has not moved for two days.
+Y o2a 1.3|Hey. Have you seen worse?
+L o2b .5|He does not answer. You hold his paw anyway.
+L o3 1.2|Hold on. Two more.
+#day30
+L p1 .4|Day thirty. Christmas Eve. One coin. The shop closes at six.
+L p2 .5|Twelve minutes past four. She is not there.
+L p3 .4|Five o'clock. The snow is so thick that you cannot see the street.
+L p4 .5|Half past five. The basement door opens. It has never come up this early.
+L p5 .6|It is carrying a very big box.
+L p6 .5|Two minutes to six. It reaches for the sign on the door.
+L p7 .4|And the bell rings.
+G p8 .5|All of them, please.
+L p9 .4|She pours her coins on the counter. The Counter looks at her. It looks at the board. Nothing leaves unpaid. But she is paying.
+L p10 .3|So it counts.
+C p11 .25|One. Two. Three.
+C p12 .7|Twenty eight. Twenty nine.
+L p13 .5|It stops. There is a hole in her pocket. One coin is somewhere out there, in the snow.
+C p14 .7|One stays.
+L p15 .4|One minute to six. The girl stares at the coins. The lamp stares at the coins.
+L p16 .9|And nobody is looking at you.
+L p17 .4|You have one arm that still works. You have a hat. And in that hat, you have a coin.
+L p18 .5|Stock cannot buy stock. But nobody ever said that stock cannot drop something.
+L p19 .5|It falls. It rolls. Past the postman. Under the rocking horse. Slower. And slower.
+L p20 .8|And it stops against her shoe.
+L p21 .4|She picks it up. She knows this coin. She gave it to you, thirty days ago.
+G p22 .9|Thirty.
+L p23 .4|The lamp flickers. It counts them again. And again. But there is no mistake.
+L p24 1.6|And the bell above the door rings thirty times.
+L p25 .9|Even the till goes ding.
+#end
+L q1 .4|Thirty people are standing in the snow, in all the wrong clothes. The postman is already worried about his letters.
+P q1a .3|I am extremely late.
+L q2 .4|And the bear is a very big man, with a very big beard. He looks at all the faces. He looks at the sky.
+B q2a 1.0|I have never seen better.
+L q3 .2|Your phone rings.
+M q4 .3|Where are you? Dinner is getting cold!
+L q5 1.0|And then she says your name. It is the best word you have ever heard.
+L q6 .4|Behind you, the shop is dark. The Counter stands in front of an empty shelf.
+C q7 .5|Zero. Zero.
+L q8 1.2|And the lamp goes out.
+L q9 .4|In the morning, there is no shop. There is only a wall. And a brass board, with one last line on it.
+C q10 .8|Downstairs was not included. P.S. The till forgives you.
+L q11 .5|Thousands of toys. All of them, still facing the wall.
+L q12 .35|You look at the girl. She opens her hand. One coin.
+G q13 .8|Day one.
+L q14 3|So. Would you go back in?

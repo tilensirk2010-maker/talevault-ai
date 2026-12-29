@@ -1,0 +1,10 @@
+const {chromium}=require('playwright'),fs=require('fs');const F=fs.readdirSync('../film/fonts').find(x=>/baloo/i.test(x));
+(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1280,height:720}});for(const m of['A','B']){const d=f=>'data:image/jpeg;base64,'+fs.readFileSync(f).toString('base64');
+await p.setContent(`<style>@font-face{font-family:B;src:url(data:font/ttf;base64,${fs.readFileSync('../film/fonts/'+F).toString('base64')})}body{margin:0}</style><canvas id=c width=1280 height=720></canvas>`);
+await p.evaluate(async([a,z,m])=>{await document.fonts.load('800 40px B');const im=u=>new Promise(r=>{const i=new Image;i.onload=()=>r(i);i.src=u});const A=await im(a),Z=await im(z),g=c.getContext('2d');
+g.save();g.beginPath();g.moveTo(0,0);g.lineTo(676,0);g.lineTo(604,720);g.lineTo(0,720);g.clip();g.filter=m=='A'?'brightness(1.25) contrast(1.08)':'brightness(1.12)';g.drawImage(A,350,40,970,970*720/676,0,0,676,720);g.restore();
+g.save();g.beginPath();g.moveTo(676,0);g.lineTo(1280,0);g.lineTo(1280,720);g.lineTo(604,720);g.clip();g.filter=m=='A'?'brightness(1.2) contrast(1.1)':'brightness(1.08)';g.drawImage(Z,395,8,1000,1000*720/676,604,0,676,720);g.restore();
+g.strokeStyle='#fff';g.lineWidth=12;g.beginPath();g.moveTo(677,-5);g.lineTo(603,725);g.stroke();
+const tag=(x,y,t,r)=>{g.save();g.translate(x,y);g.rotate(r);g.fillStyle='#fff1cc';g.strokeStyle='#1d1238';g.lineWidth=12;g.beginPath();g.moveTo(-86,-96);g.lineTo(86,-96);g.lineTo(128,-52);g.lineTo(128,96);g.lineTo(-128,96);g.lineTo(-128,-52);g.closePath();g.fill();g.stroke();g.fillStyle='#b02020';g.beginPath();g.arc(0,-70,11,0,7);g.fill();g.textAlign='center';g.textBaseline='middle';g.font='800 170px B';g.fillText(t,0,30);g.restore()};tag(478,592,'30',.08);tag(1130,592,'1',-.08);
+const tx=(t,x)=>{g.textAlign='center';g.textBaseline='middle';g.lineJoin='round';g.font='800 104px B';g.strokeStyle='#1d1238';g.lineWidth=26;g.strokeText(t,x,66);g.fillStyle='#fff';g.fillText(t,x,66)};tx('DAY 1',300);tx('DAY 30',980)},[d(`t${m}/1.jpg`),d(`t${m}/2.jpg`),m]);
+await p.screenshot({path:`thumb_${m}.jpg`,type:'jpeg',quality:92})}await b.close()})()

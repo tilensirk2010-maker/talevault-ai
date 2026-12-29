@@ -5,3 +5,5 @@
 3. F1 "POV: What Verstappen saw in Brazil": DONE. YouTube Monday Jan 18, 19:30 (yes on Dec 29, reminder set). Instagram and TikTok days still to propose.
 4. Reel DhfhdoZgs1n watched: it says post Reels in the app from Insights > Best practices > Reach > camera icon. Not possible through our connection (only by hand in the app) and no proof that it brings more reach. Told the user.
 5. Planner: Jarvis globe DONE (Dec 29), own page "Jarvis" in the Glow planner.
+6. Long film in the style of the channels, two versions (`episodes/thirty-days-toy-shop`): made Dec 29, waiting for the user's opinion. New channel only if they like it.
+7. "In This Town, Every Lie Makes You Shrink" (first channel, AY53bfyeXEE, 40 likes and 2 comments by the user): asked if it should go on Tale Vault too. Advice: not now, too close to Nobody Can Lie (Dec 28); January 31 is free. Waiting for the file, the views and a yes.
