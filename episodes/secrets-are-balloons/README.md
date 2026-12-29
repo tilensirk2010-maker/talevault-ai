@@ -7,3 +7,4 @@ Asked for Dec 29, 2026 ("write it and make a video because I am going to sleep")
 - Everything is invented. Description says so.
 - Thumbnail `_thumbnails/balloon.jpg`, TikTok size `_thumbnails/tiktok/balloon.jpg`.
 - Code: `video-code/` (`story.txt` > `voices.py` > `tl.py` word times > `ev.py` balloon times > `film.js` shots > `mix.py` sound).
+- Finished file: `video.mp4` (phone size, 52 MB); best quality in the scratchpad `out/TaleVault - Every Secret Becomes A Balloon.mp4`.
