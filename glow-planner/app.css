@@ -120,3 +120,5 @@ dialog{width:min(420px,calc(100vw - 24px));border:1px solid var(--a);border-radi
 @media(min-width:1200px) and (max-height:700px){#p-today .wo .tk{min-height:28px}#c-work h2 .txt,.wh .txt{min-height:22px}#c-vid #vids div{line-height:1.08}#c-vid #vids span{line-height:1.08}#c-vid small{font-size:13px}}
 #move label{font-size:14px;color:var(--soft)}#i-mv{font:800 26px/1 var(--num);color:var(--ink);text-align:center;margin-top:2px}#move .chip{font-size:17px}
 @media(min-width:1200px){#p-today>#c-vid #vids{flex:1 1 0;min-height:140px;overflow-y:auto;align-content:start;scrollbar-width:thin}}
+#bed{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:10px;font-size:14px;color:var(--soft)}#bed input{width:auto;flex:none;min-height:36px;padding:2px 8px;font-weight:600;color:var(--ink)}#bed input::-webkit-calendar-picker-indicator{margin-left:2px;filter:none}
+@media(min-width:1200px) and (max-height:800px){#p-today #bed{margin-top:5px}#p-today #bed input{min-height:32px;font-size:15px}#sleep .sb span{height:28px}}
