@@ -229,3 +229,11 @@ Use this for every new script, with our own stories:
 - Exactly 2 Shorts a day. A long video may go between them as a third. Post them live at the time, never schedule them on YouTube.
 - Show every new video to the user before it goes public.
 - New videos end with one short spoken line that asks for a one-word comment.
+
+## Reel "7 new channels exploding in their first 30 days" (DfhMBt3tQ0Z, watched Dec 29)
+
+- Shows seven channels with mostly LONG videos (about 8 to 23 minutes): Jeremy Bearimy ("What if you ..." with one round character), Nobody Gets In (stickman survival, "Day 1 / Day 30", each film another locked place), Depth Theory (scary sea animals, black and white drawings with one red arrow), GrandGecko (GTA 6), Buried Evidence, Ordnung wie in Japan (German), tavieenfilm (family psychology with stick people).
+- What they share: one clear idea per channel, one look, same hero, thumbnail with two to four words, titles that ask one question or give one fear.
+- Useful for us: the same hero in every film; "Day 1 ... Day 30" as a frame; one simple look can win; a "What if you ..." title.
+- Be careful: he shows only seven winners, the income is a guess by a tool, and he advertises his own course page. No promise for us.
+- Idea, not made: one hero locked in another place each time (own hero, own places), as a third long film for Tale Vault or for the second channel (`second-channel-idea.md`, talk on Jan 12).
