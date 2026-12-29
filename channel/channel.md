@@ -181,6 +181,13 @@ What we saw on 2026-12-27, about 20:00 (Nova Gorica), from the user's YouTube St
 - lindenchasteen, "5 YouTube settings" (38 s, 77,299 plays, 1,260 likes). The settings: (1) channel not made for kids, (2) automatic dubbing on, (3) viewers may clip the content, (4) only 1 to 3 channel keywords, (5) an end screen that leads to the next long video. He says "95% more views" but shows no proof: treat them as good housekeeping, not as magic. The first is already our choice for every upload. 2 to 4 are in Studio > Settings > Channel; 5 is for long films (Jan 2, Jan 9, Jan 30). The user has to check these in Studio.
 - wegyaz, map advert made in code (28 s, 4,176 plays, 52 likes, 56 comments, "Comment MOTION"). Finished picture first, then the editor filling up at high speed, a bright burst, then the full result: search bar typed, phone, route, flying low over a 3D city at night, red pin, logo. Lesson: show the result, then the making of it, then the result again. The camera never stops and every cut hides in a fast move. We can make this look with our own map and city, without the Google name or logo.
 
+**Post DhIbpeIIF1n, "50+ negative hooks" (sent by the user, Dec 29).** Six kinds of first lines: call out a mistake, bust a myth, warning signs, hard truth, stop doing this, confession. Made for tips channels; no proof in the post. What fits our stories:
+- Myth (explainers, true stories): "Your fridge doesn't make cold.", "Everyone says ___. They're wrong." Only when it is really true.
+- Warning (scary): "Don't open the door until you count to six.", "If your street looks like this, run."
+- Confession (funny, family): "I was wrong about my grandma, and it cost me one cookie."
+- Not for us: invented numbers ("90% of people...") and scaring viewers about themselves.
+- Use one kind in about every third video, not in all, so the openings do not look the same.
+
 For every new Short:
 
 1. The strangest thing is big in the first picture, and the first sentence says it. No hello, no slow start.
