@@ -1,0 +1,5 @@
+import * as K from './kit.js';import * as W from './wld.js';import * as Q from './ppl.js';const {T,s,look,sh,go,sin}=K;
+const c=Q.LEO(),e=W.egg(1);const br=W.breath(1),mo=W.motes(120,'#ffb060',.25,[30,16,30]);
+const A=[[W.forest,W.ASH,[2,4,10],[0,2.5,0]],[W.room,W.ROOMN,[4,6,13],[-1,3.4,-3]],[W.village,W.DAY,[2,6,20],[0,5,-16]],[W.village,W.FIRE,[2,6,20],[0,6,-16]],[W.hill,W.NIGHT,[1,3.5,11],[0,5,-10]],[W.yard,W.GOLDEN,[2,4,16],[0,9,-20]],[W.throne,W.THR,[1,5,17],[0,6,-9]],[W.cave,W.CAVE,[0,6,-30],[0,7,10]],[W.falls,W.DAY,[0,7,28],[0,11,-14]]];
+A.forEach(([q,m,p,l],i)=>sh(i,m,(u,k,t)=>{q.visible=true;c.at(1.5,0,.2).idle(t).face('determined',t);c.cl.wave(t);if(i==0){e.visible=true;e.position.set(-1.5,0,3)}if(i==3){W.vfire.visible=true;W.vfire.go(t);mo.f(t,0,0,-5);W.lite(0,'#ff7a2a',300,-6,6,-6,50)}if(i==1){q.fl.f(t);W.lite(0,'#ffa040',60,-6,4,-2,26)}if(i==6){q.go(t);W.lite(0,'#ffa040',90,-6,7,-4,40);W.lite(1,'#ffa040',90,6,7,-4,40)}if(i==7)br(t,[-6,4,-10],[8,5,-8],2);look(p,l,50)},{ss:30}));
+go({hide(){W.hide();c.g.visible=false}});

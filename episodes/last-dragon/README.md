@@ -12,4 +12,4 @@ What we learned from the four reels (views when read on Dec 29: 2.99 M, 866 K, 2
 
 Clues that pay off: blue fire (Part 1) proves the truth (Parts 2 and 3); nine nights (Part 1) saves her (Part 4); the sneeze; "the last dragon".
 
-Status: scripts written Dec 29, waiting for the user's yes. Then build: Leo at 7, 10, grown and old; Ember small and big; mother, king, captain, old woman, girl. No upload days yet. All invented: say so in the description.
+Status: the user said yes on Dec 29 ("make all the other parts of the series"). Built the same day in `video-code/`; titles and descriptions in `upload.md`. No upload days yet. All invented: the description says so.
