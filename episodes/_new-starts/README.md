@@ -26,9 +26,9 @@ After the first-picture test (`channel/channel.md`) four more Shorts got a new f
 
 **The user said yes on Dec 28.** The new videos have the normal names in the scratchpad `out/`, so the reminders use them. The old ones are in `out/Old start/`. Code of the two Crown films: `dec28/`.
 
-## Dec 29: four more (sent to the user, NOT approved yet)
+## Dec 29: four more (the user said yes on Dec 29; now in use)
 
-Only pictures changed; sound (same checksum), length and subtitles are the same. New files: scratchpad `out/New start 2/` (same file names). The reminders still use the old files in `out/`. After the user's yes: move the old ones to `out/Old start/` (Six Statues and Marathon already have an older version there: add "Dec 28" to the name), then copy the new ones to `out/`.
+Only pictures changed; sound (same checksum), length and subtitles are the same. The new files have the normal names in the scratchpad `out/`, so the reminders use them. The old ones are in `out/Old start/` (Six Statues and Marathon with "(Dec 28)" in the name).
 
 | Film | What is new |
 |---|---|
