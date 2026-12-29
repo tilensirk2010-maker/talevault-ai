@@ -43,6 +43,7 @@ for a in range(0,n,int(.045*SR)):
         d=np.exp(-np.arange(int(.05*SR))/(.009*SR));k=min(len(d),n-a);pops[a:a+k]+=d[:k]*rng.uniform(.4,1)
 own+=bp(rng.standard_normal(n)*pops,90,1200)*.35
 PT=[1.7,4.6,7.3,9.6,12.3,13.9,17.0,20.0,22.6,25.4,28.6,31.4,34.6,37.9,41.4,45.6];SD=[-1,1,1,-1,1,-1,1,1,-1,1,-1,1,-1,1,-1,-1]
+PT=[p-min(1,4.6/(.155*float(np.interp(p-.5,T0,v))))+.45 for p in PT];print([round(p,2) for p in PT])
 out=np.stack([own,own],1)
 # weather in three layers: spray, rain on the helmet, wind
 wa=bp(rng.standard_normal((n,2)).T,500,4500).T;out+=wa*(.035+.075*SP**1.5)[:,None]

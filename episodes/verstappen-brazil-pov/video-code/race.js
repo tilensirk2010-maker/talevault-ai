@@ -20,7 +20,7 @@ const SW=new T.Group();SW.position.set(0,.590,.61);SW.rotation.x=.52;me.add(SW);
  let k=0;for(const[x,y,cl]of[[-.085,.045,'#e0203a'],[.085,.045,'#22b04a'],[-.085,.012,'#ffd23a'],[.085,.012,'#2a7ae0'],[-.085,-.045,'#ff8a1a'],[.085,-.045,'#e8ecf0']]){const e=new T.Mesh(new T.CylinderGeometry(.0085,.0085,.012,14).rotateX(pi/2),new T.MeshStandardMaterial({color:cl,emissive:cl,emissiveIntensity:.35,roughness:.4}));e.position.set(x,y,-.02);st.add(e)}for(const x of[-.045,0,.045]){const e=new T.Mesh(new T.CylinderGeometry(.013,.013,.014,18).rotateX(pi/2),new T.MeshStandardMaterial({color:'#2c2e34',roughness:.4,metalness:.4}));e.position.set(x,-.045,-.02);st.add(e)}}
 const scr=paint(512,288,()=>{});const sq=new T.Mesh(new T.PlaneGeometry(.125,.070),new T.MeshBasicMaterial({map:scr,color:new T.Color(1.25,1.25,1.25)}));sq.rotation.y=pi;sq.position.set(0,.022,-.0165);st.add(sq);
 export const vels=t=>(s0(t+.02)-s0(t-.02))/.04;const BL=K.D.v;const gearOf=v=>v<30?2:v<38?3:v<47?4:v<56?5:v<65?6:v<74?7:8;
-const posAt=t=>17-PT.filter(p=>t>=p-.30).length;
+const CT=PT.map(p=>p-Math.min(1,4.6/(.155*vels(p-.5))));const posAt=t=>17-CT.filter(p=>t>=p).length;
 const CK=(t)=>t<2.7?0:t<3.75?ez((t-2.7)/1.05):t<FIN+.55?1:1-ez((t-FIN-.55)/1.1);
 seed(3);const drops=[...Array(58)].map(()=>({x:R(),y:R(),r:4+R()**3*17,ph:R(),sp:.25+R()*.9}));
 const tmp=document.createElement('canvas');tmp.width=W/4;tmp.height=H/4;const tg=tmp.getContext('2d');
@@ -38,9 +38,9 @@ window.frame=(t,q=.93)=>{const sd=s0(t),sp=vels(t),lat=mylat(t),dl=(mylat(t+.04)
  if(!ins){cp.x+=vx;cp.y+=vy}const wp=cp.applyMatrix4(me.matrixWorld);const la=lerp(16,11+sp*.22,k);const tl=lerp(.7,1,k);const aim=V(...K.pt(sd+la,lat*(1-.55*k)+ln(sd+la)*.4*k,lerp(.6,.88,k)));if(ins)aim.lerp(wp.clone().add(V(sin(me.rotation.y),K.slope(sd),cos(me.rotation.y)).multiplyScalar(la)),.72);if(out)aim.lerp(V(0,1.35,5).applyMatrix4(me.matrixWorld),.85*(1-k));
  const roll=clamp(K.kv(sd)*sp*sp*.0011,-.05,.05);E.look(wp.toArray(),aim.toArray(),lerp(50+3*sin(t*2),64,k),roll*k);cam.near=ins?.05:.15;cam.updateProjectionMatrix();
  // spray behind every car
- const L=[];const sprayOf=(f,now,id,n,al,own)=>{for(let i=0;i<n;i++){const tau=((i+((t*30/ (own?1:1))%1))/n)*1.5+.02;const kk=Math.floor(t*n/1.5-i);const tt=t-tau;const[q1,l1]=f(tt);const h1=Math.abs(sin(kk*127.1+id*31.7))*43758.5%1,h2=Math.abs(sin(kk*269.5+id*11.3))*24634.6%1,h3=Math.abs(sin(kk*71.7+id*5.1))*9234.7%1;const s1=(h1<.5?-1:1)*(.62+.3*h3)+(h2-.5)*tau*1.6;const p=K.pt(q1-1.9,l1+s1,.25+.35*h2+tau*(1.35+.9*h3)-tau*tau*.32);const d=Math.hypot(p[0]-wp.x,p[1]-wp.y,p[2]-wp.z);const v=clamp((now-25)/45);L.push({p,d,s:.55+tau*3.0+h2*.5,a:al*v*(1-tau/1.5)**1.2*clamp((d-1.2)/3.5),r:h3*6})}};
+ const L=[];const sprayOf=(f,now,id,n,al,own)=>{for(let i=0;i<n;i++){const tau=((i+((t*30/ (own?1:1))%1))/n)*1.5+.02;const kk=Math.floor(t*n/1.5-i);const tt=t-tau;const[q1,l1]=f(tt);const h1=Math.abs(sin(kk*127.1+id*31.7))*43758.5%1,h2=Math.abs(sin(kk*269.5+id*11.3))*24634.6%1,h3=Math.abs(sin(kk*71.7+id*5.1))*9234.7%1;const s1=(h1<.5?-1:1)*(.62+.3*h3)+(h2-.5)*tau*1.6;const p=K.pt(q1-1.9,l1+s1,.25+.35*h2+tau*(1.35+.9*h3)-tau*tau*.32);const d=Math.hypot(p[0]-wp.x,p[1]-wp.y,p[2]-wp.z);const v=clamp((now-25)/45);L.push({p,d,s:.55+tau*3.0+h2*.5,a:al*v*Math.max(0,1-tau/1.5)**1.2*clamp((d-1.2)/3.5),r:h3*6})}};
  cars.forEach((c,i)=>{const[qq]=rpos(rv[i],t);const d=qq-sd;if(d>-8&&d<150)sprayOf(tt=>rpos(rv[i],tt),sp,i,d<60?64:26,.62)});if(!ins)sprayOf(tt=>[s0(tt),mylat(tt)],sp,99,70,.30);K.spray(L);
- const hh=K.head(sd);K.rain(t,[sin(hh)*sp,0,cos(hh)*sp]);K.GU.TT.value=t;
+ const hh=K.head(sd);K.rain(t,[sin(hh)*sp,0,cos(hh)*sp]);K.GU.TT.value=t;K.GU.mb.value=sp/30;
  s.updateMatrixWorld(true);sunFix();K.reflect(sd+(ins?14:3),[K.RAIN,SW,...(ins?[me]:[])]);const c=V(...K.pt(sd+(ins?9:2),0,0));E.draw(t,c);
  // drops on the visor
  if(k>.9){tg.save();tg.translate(tmp.width,tmp.height);tg.rotate(pi);tg.drawImage(g.canvas,0,0,tmp.width,tmp.height);tg.restore();const a=clamp((k-.9)*10);for(const d of drops){const life=((t*d.sp*.5+d.ph)%1),kk=Math.floor(t*d.sp*.5+d.ph);const x=((d.x+kk*.377)%1)*W,cx=(x-W/2)*(1+life*.5)+W/2,y0=((d.y+kk*.619)%1)*H*.80,y=y0-life*life*160*(sp/60),r=d.r*(life<.08?life/.08:1)*(1-Math.max(0,life-.75)*3);if(r<1.5||y<0)continue;g.save();g.globalAlpha=.80*a;g.beginPath();g.ellipse(cx,y,r,r*1.18,0,0,7);g.clip();g.drawImage(tmp,cx/4-r*1.6,(H-y)/4-r*1.6,r*3.2,r*3.2,cx-r*1.3,y-r*1.4,r*2.6,r*2.8);g.restore();g.save();g.globalAlpha=.5*a;g.strokeStyle='rgba(20,28,34,.55)';g.lineWidth=Math.max(1,r*.14);g.beginPath();g.ellipse(cx,y,r,r*1.18,0,.3,2.8);g.stroke();g.fillStyle='rgba(255,255,255,.75)';g.beginPath();g.arc(cx-r*.32,y-r*.42,r*.17,0,7);g.fill();g.restore()}}
@@ -48,7 +48,7 @@ window.frame=(t,q=.93)=>{const sd=s0(t),sp=vels(t),lat=mylat(t),dl=(mylat(t+.04)
  // words
  const G=g.createLinearGradient(0,0,0,430);G.addColorStop(0,'rgba(8,12,20,.50)');G.addColorStop(1,'rgba(8,12,20,0)');g.fillStyle=G;g.fillRect(0,0,W,430);
  txt('POV: What Verstappen',W/2,225,82,'#ffffff','Baloo',.17);txt('saw in Brazil',W/2,312,82,'#ffd23a','Baloo',.17);
- let lp=-9;PT.forEach(p=>{if(t>=p-.30)lp=p-.30});const pop=Math.exp(-(t-lp)*6);const fin=t>FIN+.9;
+ let lp=-9;CT.forEach(p=>{if(t>=p)lp=p});const pop=Math.exp(-(t-lp)*6);const fin=t>FIN+.9;
  if(!fin){g.save();g.translate(160,505);g.scale(1+.45*pop,1+.45*pop);txt('P'+pos,0,0,150,pop>.12?'#3dff7a':pos==1?'#ffd23a':'#ffffff','Bangers',.17);g.restore();txt(Math.round(sp*3.6)+' km/h',62,570,46,'#ffffff','Baloo',.2,'left')}
  else{const a=ez((t-FIN-.9)/.35);g.save();g.globalAlpha=a;txt('Started 17th.',W/2,500,120,'#ffffff','Bangers');if(t>FIN+1.8)txt('Finished 1st.',W/2,640,150,'#ffd23a','Bangers');g.restore();if(t>FIN+2.5)txt('Who is your favourite driver?',W/2,775,62,'#ffffff','Baloo',.18)}
  return E.jpg(q)};
