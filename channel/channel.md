@@ -188,6 +188,11 @@ What we saw on 2026-12-27, about 20:00 (Nova Gorica), from the user's YouTube St
 - Not for us: invented numbers ("90% of people...") and scaring viewers about themselves.
 - Use one kind in about every third video, not in all, so the openings do not look the same.
 
+**The T-Rex was not good enough (the user, Dec 29):** "The voice in the video and the t-rex is not as realistic as I wanted it to be." So:
+- Realistic animals and people made with our own 3D engine do not look real enough. Do not promise "realistic" for them: say it before starting, and show one still picture for a yes before drawing a whole video.
+- What works in our engine: cartoon and Roblox style, machines, places, weather.
+- The computer voice did not fit a realistic film. For such videos use sounds and text only, or let the user hear a 5-second voice test first.
+
 For every new Short:
 
 1. The strangest thing is big in the first picture, and the first sentence says it. No hello, no slow start.
