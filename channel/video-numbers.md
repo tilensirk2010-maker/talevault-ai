@@ -15,6 +15,17 @@ Compare fairly: numbers taken at different ages are not the same. Best is about 
 
 Seen in three videos (Mom, Dog, Dad): a second push of about 230 to 290 views some 32 to 35 hours after upload. So judge a Short only after 2 days. Not a rule yet.
 
+## First channel (@Newstories-everyweek1), for learning only, not counted in the 15
+
+| Video | Type | Length | Measured | Views | Stayed | Swiped | Likes | New subs | Hours watched | First line |
+|---|---|---|---|---|---|---|---|---|---|---|
+| In This Town, Every Lie Makes You Shrink (AY53bfyeXEE) | impossible town rule, school love story | 2:55 | Dec 29 22:55, about 4 days after upload | 1,304 | **72.3%** | 27.7% | 40 | 8 | 22.1 | "In this town, every time you tell a lie, you shrink one inch." |
+
+- 96% Shorts feed, 745 unique viewers. Nearly all views in one push, then it stood still (2 views in the last 48 h). About 61 s watched per view (own sum), 35% of the length. Curve (read by eye): about 130% at 0:00, about 85% at 0:15, about 60% at 0:40, about 45% at 1:27, about 35% at the end: after 0:40 almost nobody leaves.
+- Best of all five videos so far in stayed, likes (3.1%) and new subscribers. Second best stayed is Dancing (67.8%), also "In this town" and also long. The three family Shorts have 55 to 62%.
+- But views are the same as everywhere (about 1,150 to 1,430). So a better video has not brought more views yet; the feed gives each Short about one test round.
+- Five videos on two channels: a strong hint, not a rule. Test: Nobody Can Lie is the same idea in 0:38. If it stays near 72%, the rule in line 1 does the work; if it is much lower, the full story does.
+
 ## Who watches (Studio, "Občinstvo")
 
 - Sent Dec 28 right after the Dad numbers, so probably the Dad video (the picture has no title): 99% new viewers; biggest group women 35 to 44; USA 56%, South Africa 4%, Australia 2%.

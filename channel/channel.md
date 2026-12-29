@@ -237,3 +237,16 @@ Use this for every new script, with our own stories:
 - Useful for us: the same hero in every film; "Day 1 ... Day 30" as a frame; one simple look can win; a "What if you ..." title.
 - Be careful: he shows only seven winners, the income is a guess by a tool, and he advertises his own course page. No promise for us.
 - Idea, not made: one hero locked in another place each time (own hero, own places), as a third long film for Tale Vault or for the second channel (`second-channel-idea.md`, talk on Jan 12).
+
+## Learned from "Every Lie Makes You Shrink" (our best Short so far, Dec 29)
+
+Why it probably works (read from the words; the picture was not watched):
+1. Line 1 is the whole rule, with a number, and you can see it: lie = one inch smaller.
+2. In 20 seconds four people show the rule, each funny (Dee ducks through doors, Mr. Gus lives in a teapot). No explaining.
+3. The hero wants one thing (Anna) and breaks the rule himself at 0:45. The mistake is his own.
+4. It gets worse in small steps with the same sound ("Pop!"): under the table, in a shoe, in a pencil case.
+5. A rival (Rex) with a riddle: why does he not shrink? The answer comes only at 2:20.
+6. A deadline: Friday, the dance.
+7. A side joke becomes the helper, and the last line turns the whole story ("I made that whole thing up").
+
+For the next town story: rule + own mistake + repeating sound + rival or riddle + deadline + last line that flips it. 2:20 to 2:55 is fine when all of these are in. Without them stay short.
