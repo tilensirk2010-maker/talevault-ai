@@ -15,7 +15,7 @@ const pool={};const cars=rv.map(o=>{const c=C.make(o.lv);c.rotation.order='YXZ';
 const place=(c,q,lat,dl,t,sp)=>{const p=K.pt(q,lat,0),h=K.head(q),sl=K.slope(q);c.position.set(...p);c.rotation.set(-Math.atan(sl)+.0015*sin(t*41+q),h+Math.atan2(dl,Math.max(12,sp)),clamp(-K.kv(q)*sp*sp*.0009,-.03,.03)+.002*sin(t*37+lat*9));const roll=-q/.36;c.wh.forEach((w,i)=>{w.rotation.y=i<2?clamp(K.kv(q+2)*3.6*1.6+dl*.01,-.35,.35):0;w.children[0].rotation.set(0,0,pi/2);w.children[0].rotateY(roll)})};
 // ---- wheel and hands
 const SW=new T.Group();SW.position.set(0,.612,.665);SW.rotation.x=.40;me.add(SW);const st=new T.Group();SW.add(st);WL2.wheel.rotation.y=pi;WL2.wheel.scale.setScalar(.93);st.add(WL2.wheel);{const c=new T.Mesh(new T.CylinderGeometry(.03,.036,.16,24).rotateX(pi/2),new T.MeshStandardMaterial({color:'#0c0d10',roughness:.5}));c.position.z=.10;st.add(c)}
-const lamp=new T.PointLight('#dfe8f0',.5,1.3,2);lamp.position.set(.05,1.02,.22);me.add(lamp);
+const lamp=new T.PointLight('#dfe8f0',.62,1.6,1.4);lamp.position.set(0,1.14,.10);me.add(lamp);
 export const vels=t=>(s0(t+.02)-s0(t-.02))/.04;const BL=K.D.v;const gearOf=v=>v<30?2:v<38?3:v<47?4:v<56?5:v<65?6:v<74?7:8;
 const CT=PT.map(p=>p-Math.min(1,4.6/(.155*vels(p-.5))));const posAt=t=>17-CT.filter(p=>t>=p).length;
 const CK=(t)=>t<2.7?0:t<3.75?ez((t-2.7)/1.05):t<FIN+.55?1:1-ez((t-FIN-.55)/1.1);
@@ -24,7 +24,7 @@ const tmp=document.createElement('canvas');tmp.width=W/4;tmp.height=H/4;const tg
 const txt=(a,x,y,p,c,f='Bangers',lw=.16,al='center')=>{g.save();if(al!='center'){g.font=`${f=='Bangers'?400:f=='Baloo'?800:700} ${p}px ${f}`;x+=g.measureText(a).width/2*(al=='left'?1:-1)}outline(a,x,y,p,c,f,lw,'#0a0d14');g.restore()};
 window.frame=(t,q=.93)=>{const sd=s0(t),sp=vels(t),lat=mylat(t),dl=(mylat(t+.04)-mylat(t-.04))/.08;const k=CK(t),ins=k>.985;
  E.mood('w',WET);P.ss=ins?17:20;P.ao=.22;if(t>PT[15]){const c=ez((t-PT[15])/3);P.hk=lerp(.0040,.0024,c);P.ex=lerp(.70,.84,c)}
- place(me,sd,lat,dl,t,sp);helm.visible=!ins;const pos=posAt(t);
+ place(me,sd,lat,dl,t,sp);helm.visible=!ins;lamp.intensity=ins?.62*clamp(.15+(k-.9)*8.5):.06;const pos=posAt(t);
  st.rotation.z=clamp(K.kv(sd+3)*17+dl*.06,-1.15,1.15)*-1+.02*sin(t*23);
  {const ac=(vels(t+.08)-vels(t-.08))/.16,rv=((sp-26)%9.5)/9.5;WL2.show({rev:clamp(.25+.75*(rv<0?0:rv)),gear:gearOf(sp),pos,v:sp,gap:'-'+(.1+.9*Math.abs(sin(t*.35))).toFixed(1),bat:.5+.5*sin(t*.21),br:-ac/42,th:.4+ac/18})}
  cars.forEach((c,i)=>{const[qq,la]=rpos(rv[i],t);const d=qq-sd;c.visible=d<175&&d>(k<.98?-60:-9);if(c.visible){const[,l2]=rpos(rv[i],t+.04);const[q2]=rpos(rv[i],t+.05);place(c,qq,la,(l2-la)/.04,t,(q2-qq)/.05);c.rl.visible=Math.floor(t*8+i)%2==0}});me.rl.visible=Math.floor(t*8)%2==0;

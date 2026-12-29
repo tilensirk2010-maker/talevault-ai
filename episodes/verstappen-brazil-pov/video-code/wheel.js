@@ -12,7 +12,7 @@ const lab=paint(2200,1700,(g,w,h)=>{g.fillStyle='#121316';g.fillRect(0,0,w,h);co
  t('TV-20',0,-.0725,44,'#8a929c');});lab.anisotropy=8;
 const pl=new T.Shape();[[0,.0655],[.070,.0655],[.090,.0625],[.108,.056],[.1175,.044],[.1185,.0],[.1125,-.030],[.099,-.047],[.082,-.054],[.072,-.0655],[.052,-.079],[0,-.081]].forEach(([x,y],i,A)=>i?pl.lineTo(x,y):pl.moveTo(x,y));[[.052,-.079],[.072,-.0655],[.082,-.054],[.099,-.047],[.1125,-.030],[.1185,0],[.1175,.044],[.108,.056],[.090,.0625],[.070,.0655]].forEach(([x,y])=>pl.lineTo(-x,y));
 const pg=new T.ExtrudeGeometry(pl,{depth:.016,bevelEnabled:true,bevelSize:.0035,bevelThickness:.0035,bevelSegments:4});{const p=pg.attributes.position,u=pg.attributes.uv;for(let i=0;i<p.count;i++)u.setXY(i,X(p.getX(i))/2200,1-Y(p.getY(i))/1700)}
-const plate=add(pg,PM({map:lab,roughness:.42,specularIntensity:.7,clearcoat:.55,clearcoatRoughness:.16}),0,0,-.016);const F=.0036; // front face height
+const plate=add(pg,PM({map:lab,roughness:.62,specularIntensity:.22}),0,0,-.016);const F=.0036; // front face height
 // screen housing
 const blk=PM({color:'#0b0c0e',roughness:.55,specularIntensity:.5});add(new RoundedBoxGeometry(.110,.078,.012,4,.005),blk,0,.0175,.004);
 export const scr=paint(1024,600,()=>{});add(new T.PlaneGeometry(.097,.0568),new T.MeshBasicMaterial({map:scr,color:new T.Color(1.15,1.15,1.15)}),0,.0095,.01015);
