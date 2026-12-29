@@ -123,4 +123,6 @@ Series "Goated person from every country's history" (`goated-persons.md`), asked
 
 Goated persons 6 to 10 (yes on Dec 28, reminders set, uploaded live): Haaland Thu Jan 28, 20:14; Charles Ryu Sat Jan 30, 15:35; Ronaldo Mon Feb 1, 16:20; Federer Wed Feb 3, 18:25; Alexander Fri Feb 5, 17:10. The user wants the two Ronaldo videos (Jan 11 and Feb 1) and the two Alexander videos (Jan 15 and Feb 5) far apart: keep about three weeks if anything moves. January dates were offered and the user chose this plan.
 
-The Last Dragon, four parts (`last-dragon`, yes on Dec 29, reminders set, uploaded live): Part 1 Mon Jan 25, 19:15; Part 2 Tue Jan 26, 20:50; Part 3 Wed Jan 27, 15:10; Part 4 Fri Jan 29, 20:20 (Jan 28 is full). Free YouTube places after this, one each: Jan 18, 19, 22, 23, 31.
+The Last Dragon, four parts (`last-dragon`, yes on Dec 29, reminders set, uploaded live): Part 1 Mon Jan 25, 19:15; Part 2 Tue Jan 26, 20:50; Part 3 Wed Jan 27, 15:10; Part 4 Fri Jan 29, 20:20 (Jan 28 is full). Free YouTube places after this, one each: Jan 19, 22, 23, 31.
+
+`verstappen-brazil-pov` (POV: What Verstappen Saw In Brazil, version with the new steering wheel): Mon Jan 18, 19:30. The user said yes on Dec 29, reminder set, uploaded live. Instagram and TikTok days not agreed yet.
