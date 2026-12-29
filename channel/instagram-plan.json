@@ -75,13 +75,13 @@
  },
  {
   "at": "2026-12-31 11:30",
-  "name": "train",
-  "file": "/tmp/claude-0/s/190609863419/scratchpad/out/TaleVault - This Train Never Stops.mp4",
-  "cover": "episodes/_thumbnails/train.jpg",
-  "caption": "I Only Made 5 Wagons. Count Them. 🚂\n\nI started with a toy train and five wagons. Six steps later, there were six.\n\nThe story, the train and the tunnel are invented.\n\nWould you open the last door? Yes or no?\n\n#reels #scary #train #animation",
-  "vote": "Would you open the last door? Write YES or NO 👇",
+  "name": "ny27",
+  "file": "/tmp/claude-0/s/190609863419/scratchpad/out/Pause At Midnight (Dec 31).mp4",
+  "cover": "episodes/_thumbnails/ny27.jpg",
+  "caption": "Pause At Midnight! What Will 2027 Bring You? 🎆\n\nPause exactly at midnight. There are 8 surprises, and 1 is legendary.\n\nWhat did you get? Write it in the comments and send it to a friend!\n\nHappy New Year from Tale Vault! 💛\n\n#newyear #2027 #challenge #reels",
+  "vote": null,
   "media_id": null,
-  "note": "third Reel at 11:30, before YouTube on purpose"
+  "note": "third Reel at 11:30, before YouTube on purpose (user said yes on Dec 29)"
  },
  {
   "at": "2026-12-31 16:30",
@@ -448,5 +448,15 @@
   "caption": "Too Good For His Age After 16 Minutes 🇸🇮\n\nSlovenia's goated person: Luka Dončić. After 16 minutes, the coaches moved him to kids three years older. And that was only the start.\n\nThis is a fan-made cartoon of a true story. Luka Dončić has nothing to do with this video. The pictures and small moments are made up, the facts are not.\n\nWhich country should be next? Write it in the comments!\n\n#lukadoncic #slovenia #basketball #reels",
   "vote": null,
   "media_id": null
+ },
+ {
+  "at": "2027-01-19 19:50",
+  "name": "train",
+  "file": "/tmp/claude-0/s/190609863419/scratchpad/out/TaleVault - This Train Never Stops.mp4",
+  "cover": "episodes/_thumbnails/train.jpg",
+  "caption": "I Only Made 5 Wagons. Count Them. 🚂\n\nI started with a toy train and five wagons. Six steps later, there were six.\n\nThe story, the train and the tunnel are invented.\n\nWould you open the last door? Yes or no?\n\n#reels #scary #train #animation",
+  "vote": "Would you open the last door? Write YES or NO 👇",
+  "media_id": null,
+  "note": "moved from Dec 31 (user said yes on Dec 29); after its YouTube Short at 18:20"
  }
 ]

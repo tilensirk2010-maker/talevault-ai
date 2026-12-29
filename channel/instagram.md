@@ -47,7 +47,7 @@ Votes: our connection can only write a normal comment, not make a poll with butt
 ## A third Reel at 11:30 from December 29 to January 6 (the user, evening of Dec 28)
 
 Three Reels a day from Dec 29 to Jan 6, **from Jan 7 two a day again** (this replaces "third Reel from Jan 4"). The normal two stay as they are.
-11:30: Dec 29 Robot, Dec 30 Socks, Dec 31 Train [P], Jan 1 Plane [P], Jan 2 Roof fight [P], Jan 3 Pompeii [P], Jan 4 Golden key, Jan 5 60 windows, Jan 6 Golden star without voice (+ answer B7 as a comment under 60 windows). All nine go on Instagram before YouTube, on purpose. No 11:30 Reel from Jan 7: the user said no to Whistler, Khan, Messi, Cleopatra and Djokovic on Jan 7 to 11.
+11:30: Dec 29 Robot, Dec 30 Socks, Dec 31 Pause At Midnight (the Train [P] moved to Jan 19, 19:50), Jan 1 Plane [P], Jan 2 Roof fight [P], Jan 3 Pompeii [P], Jan 4 Golden key, Jan 5 60 windows, Jan 6 Golden star without voice (+ answer B7 as a comment under 60 windows). All nine go on Instagram before YouTube, on purpose. No 11:30 Reel from Jan 7: the user said no to Whistler, Khan, Messi, Cleopatra and Djokovic on Jan 7 to 11.
 One daily reminder at 11:25 does this slot until Jan 6 (own reminder, not the one of the normal two). Jan 4, 10:00: numbers of the first week.
 
 ## What to do each day (one reminder a day, 5 minutes before the first Reel)

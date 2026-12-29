@@ -8,3 +8,5 @@ Connected through Composio (toolkit `tiktok`) on Dec 28, checked the same evenin
 
 The user posts at 21:15 (their choice, Dec 29; before that 22:00). A daily reminder at 20:55 (Dec 29 to Jan 18) sends today's video + cover with SendUserFile and the caption in the chat in a code block. The user also wants the title (Dec 28): send the first line of the caption alone in its own code block, then the whole text. Send only a video that is already public on YouTube. Then set `sent` in the plan and commit. Look with `TIKTOK_LIST_VIDEOS` which ones the user has posted and set `posted`. If the user is behind, do not pile up: say so kindly and ask.
 Not in the plan: scary house (people write HOUSE, and we cannot answer on TikTok), the tent parts (the vote is over by then).
+
+- Dec 31 only: two videos. Pause At Midnight, sent 12:45, posted by the user 13:00; Last Words 20:55 / 21:15.
