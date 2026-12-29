@@ -1,0 +1,70 @@
+#hook
+L h1 .12|In this town, every secret you keep turns into a balloon.
+L h2 .3|Get ten, and you fly away.
+L j1 .15|Grandma Plum has just one. It's her age.
+L j2 .15|My teacher has six, so he wears iron boots.
+L j3 .2|The mayor has nine. He gives every speech holding a lamp post.
+L j4 .2|And our postman opened one letter he shouldn't have.
+L j5 .35|We still get mail. It just falls from the sky.
+#monday
+L a1 .1|I'm Theo, and I had zero balloons.
+L a2 .25|Not because I'm good. Because I can't keep my mouth shut.
+L a3 .15|Then on Monday, my best friend Mia pulled me behind the school.
+G a4 .1|Promise you won't tell anyone?
+Y a5 .15|I promise.
+G a6 .7|On Saturday, I'm moving away.
+L a7 .55|Her balloon was gone. Now it was mine.
+L a8 .15|But she still had one left.
+Y a9 .15|What's in that one?
+G a10 .25|You'll see.
+L b1 .2|I wanted to yell, please don't go. Instead I said,
+Y b2 .65|Oh. Cool.
+L b3 .3|Turns out, the things you don't say count too.
+#tuesday
+L c1 .1|Tuesday. Mom asked if I was okay.
+Y c2 .6|I'm fine.
+L c3 .1|Then my balloons knocked over her favorite lamp.
+Y c4 .6|It was the wind.
+L c5 .2|Wednesday, I did something really dumb.
+L c6 .6|I stole the key to the moving van, and hid it in the dog's bowl.
+L c7 .1|Dad found it. I said the dog did it.
+L c8 .7|Even the dog got a balloon.
+L c9 .2|By Friday, I had nine.
+L c10 .15|I ate dinner on the ceiling.
+L c11 .4|Dad tied me to the bathtub so I could sleep.
+#saturday
+L d1 .2|Then it was Saturday. The van was running.
+L d2 .1|Mia looked at my nine balloons.
+G d3 .3|Theo? Is there something you want to tell me?
+L d4 .35|There was. There was so much.
+Y d5 .75|Nope. Have a nice trip.
+L d6 .3|Ten.
+#sky
+L e1 .3|My shoes left the grass. Then came the rooftops. Then the birds.
+L e2 .2|And up there, on a cloud, sat our postman. Sorting letters.
+P e3 .15|Ah. A visitor.
+Y e4 .1|How do I get down?
+P e5 .3|Say them out loud. A secret can't hold you once somebody hears it.
+L e6 .25|Far below, the little van drove away.
+L f1 .05|So I yelled.
+Y f2 .3|Mom! I broke the lamp!
+Y f3 .3|Dad! It wasn't the dog!
+Y f4 .3|I stole the key!
+L f5 .2|I was sinking. But the biggest one still held me.
+Y f6 .1|Mia! I'm not fine!
+Y f7 .1|You're my best friend, and I don't want you to go!
+#land
+L g1 .3|And I dropped like a piano.
+L g2 .2|I landed on a couch. In the back of their van.
+L g3 .2|And the van had stopped.
+Y g4 .15|Why did you stop?
+G g5 .25|Because we're here.
+L g6 .3|I looked up. It was the empty house right next to mine.
+G g7 .7|You never asked where.
+L g8 .3|That was her last balloon.
+#end
+L i1 .15|The postman came down too. He told everybody what was in that letter.
+L i2 .8|Grandma Plum is a hundred and twelve.
+L i3 .2|So now I have zero balloons again.
+L i4 .5|Okay. One.
+L i5 1.1|How many would you have?
