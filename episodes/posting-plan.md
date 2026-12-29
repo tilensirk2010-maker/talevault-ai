@@ -125,4 +125,6 @@ Goated persons 6 to 10 (yes on Dec 28, reminders set, uploaded live): Haaland Th
 
 The Last Dragon, four parts (`last-dragon`, yes on Dec 29, reminders set, uploaded live): Part 1 Mon Jan 25, 19:15; Part 2 Tue Jan 26, 20:50; Part 3 Wed Jan 27, 15:10; Part 4 Fri Jan 29, 20:20 (Jan 28 is full). Free YouTube places after this, one each: Jan 19, 22, 23, 31.
 
+"In This Town, Every Lie Makes You Shrink" (from the first channel, AY53bfyeXEE, 2:55; yes on Dec 29, uploaded live): Sun Jan 31, 17:20. Two things from the user first: the video file, and the old video hidden on the first channel (not public in two places). Still free after this, one each: Jan 19, 22, 23, and a second place on Jan 31.
+
 `verstappen-brazil-pov` (POV: What Verstappen Saw In Brazil, version with the new steering wheel): Mon Jan 18, 19:30. The user said yes on Dec 29, reminder set, uploaded live. Instagram and TikTok days not agreed yet.
