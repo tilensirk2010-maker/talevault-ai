@@ -16,3 +16,9 @@ Compare fairly: numbers taken at different ages are not the same. Best is about 
 ## Who watches (Studio, "Občinstvo")
 
 - Sent Dec 28 right after the Dad numbers, so probably the Dad video (the picture has no title): 99% new viewers; biggest group women 35 to 44; USA 56%, South Africa 4%, Australia 2%.
+
+## All channels, read by API on Dec 29 at 9:24 (Nova Gorica)
+
+- YouTube, views / likes (no comments anywhere), 9 subscribers, about 7,500 views in all: Mom 1,390 / 20; Dad 1,344 / 22; Dancing 1,270 / 19; Grandma 1,195 / 15 (17 h old); Dog 1,159 / 17; Nobody can lie 1,150 / 12 (13 h old).
+- Instagram, 0 followers: Dad 732 views, 13 likes, 1 share, 15.6 s average watch time (18 h); Mom 174 views, 3 likes, 20.8 s (14 h); Dancing 168 views, 0 likes, 71.7 s of 131 s (35 h).
+- TikTok: Dancing posted by the user on Dec 28 at 22:16; 0 views, 0 likes after 11 h (the number can be late).
