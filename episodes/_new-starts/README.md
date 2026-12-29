@@ -25,3 +25,16 @@ After the first-picture test (`channel/channel.md`) four more Shorts got a new f
 | Marathon 1904 (user's film, only cut again) | Fred at the smoking car, "HE TOOK A CAR IN A MARATHON?!" |
 
 **The user said yes on Dec 28.** The new videos have the normal names in the scratchpad `out/`, so the reminders use them. The old ones are in `out/Old start/`. Code of the two Crown films: `dec28/`.
+
+## Dec 29: four more (sent to the user, NOT approved yet)
+
+Only pictures changed; sound (same checksum), length and subtitles are the same. New files: scratchpad `out/New start 2/` (same file names). The reminders still use the old files in `out/`. After the user's yes: move the old ones to `out/Old start/` (Six Statues and Marathon already have an older version there: add "Dec 28" to the name), then copy the new ones to `out/`.
+
+| Film | What is new |
+|---|---|
+| Quack In Court (Jan 10) | duck first with "WHY IS A DUCK ON TRIAL?!", then judge, then a shocked man |
+| The Boy Who Always Cried (Jan 11) | the crying boy stands as a giant on Madeira while the camera pulls back (new shot in `boy-who-cried/video-code/cr.js`) |
+| Six Statues (Jan 12) | statue faces at 1.9, 5.2 and 8.3 s, close-up of the door handle |
+| Marathon 1904 (Jan 15) | the chased runner at 4.1 s, the man in the car at 5 s, a scared runner at 11.3 s, the boss's smile on "on purpose" |
+
+Code: `dec29/cut.py` (moves shots, keeps the subtitles), `dec29/cuts.py` (finds pictures that flash by for a few frames; run it after every cut).
