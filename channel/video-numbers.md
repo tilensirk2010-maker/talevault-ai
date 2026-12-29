@@ -22,3 +22,15 @@ Compare fairly: numbers taken at different ages are not the same. Best is about 
 - YouTube, views / likes (no comments anywhere), 9 subscribers, about 7,500 views in all: Mom 1,390 / 20; Dad 1,344 / 22; Dancing 1,270 / 19; Grandma 1,195 / 15 (17 h old); Dog 1,159 / 17; Nobody can lie 1,150 / 12 (13 h old).
 - Instagram, 0 followers: Dad 732 views, 13 likes, 1 share, 15.6 s average watch time (18 h); Mom 174 views, 3 likes, 20.8 s (14 h); Dancing 168 views, 0 likes, 71.7 s of 131 s (35 h).
 - TikTok: Dancing posted by the user on Dec 28 at 22:16; 0 views, 0 likes after 11 h (the number can be late).
+
+## Instagram Reels (screenshots from the user; own table, not counted in the 15 YouTube videos)
+
+Skip rate: lower is better. The curves are read by eye.
+
+| Reel | Length | Measured | Views | Viewers | Skip rate | Likes | Shares | Follows | Average watched | Curve |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Dancing | 2:10 | Dec 29 14:48, about 41 h after posting | 168 | 132 | 22.0% | 0 (0.0%) | 0.0% | 0 | 1 min 11 s | about 40% left at 0:10, about 25% at 0:50, about 16% at the end |
+| Dad | 0:47 | Dec 29 14:49, about 24 h after posting (the chart ends at 18 h) | 738 | 565 | 35.7% ("Higher") | 13 (2.3%, "Higher") | 0.2% ("Higher") | 0 | 15 s | half gone at about 0:06, about 35% left at 0:10, about 21% at the end |
+
+- Both: about 92% from the Reels tab, 7.5 to 7.8% from Explore. Nearly all views came in one short push (Dad: in the first 3 hours), then it stood still.
+- Both lose most people in the first 10 seconds; who is still there after that mostly stays to the end. Same as on YouTube: the first 10 seconds are the job. Only two Reels, not a rule yet.
