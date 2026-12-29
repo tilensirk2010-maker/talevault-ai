@@ -1,0 +1,10 @@
+import * as E from './eng.js';import * as K from './dino.js';import * as W from './world.js';const {T,V,s,P,cam,clamp,lerp,ez,g,U,sun,outline}=E;s.add(K.G);const rim=new T.DirectionalLight('#cfeaff',0),key=new T.DirectionalLight('#a8c8d8',0);rim.position.set(-6,5.5,-6);key.position.set(6,4.5,9);rim.target.position.set(0,3,1);key.target.position.set(0,3,1);s.add(rim,rim.target,key,key.target);const sin=Math.sin,cos=Math.cos;
+const DAY={top:'#2f86ee',bot:'#a8d4ff',sun:'#ffffff',sp:2.2,hs:'#e4f0ff',hg:'#9ab07a',hp:1.5,ep:.5,fill:.5,dir:[-.55,1,.8],haze:'#bcdcff',hk:.0005,ex:1,cloud:0,sat:1.08,con:.1,vig:.12,bl:.08,sh:[1,1,1],hi:[1,1,1]};
+const NOON={...DAY,top:'#4a86c0',bot:'#cfdccf',sun:'#ffeabc',sp:3.7,hs:'#cfe0e6',hg:'#4a5030',hp:.75,ep:.45,fill:.25,haze:'#a8c0b4',hk:.0016,cloud:.5,con:.28,vig:.3,bl:.16,sat:1.05,sh:[.95,1,1.03],hi:[1.04,1,.95]};
+NOON.dir=[.12,1,.75];const STORM={...NOON,top:'#0a141a',bot:'#35525c',sun:'#b4dcf0',sp:3.6,hs:'#6a96a6',hg:'#141a14',hp:.75,ep:.75,fill:.22,dir:[.75,.85,-.55],haze:'#1c3238',hk:.010,ex:1.12,cloud:.8,con:.34,vig:.5,bl:.3,sat:.88,sh:[.90,1.0,1.06],hi:[1,1,.99]};
+const mds=['DAY','DAY','DAY','DAY','DAY','NOON','STORM','STORM','STORM','STORM','STORM'],MM={DAY,NOON,STORM};
+export const state=(n,t,x={})=>{const real=n>0;K.toy(!real);K.SU.skin.value=n>=2?1:0;K.SU.col.value=n>=3?1:0;K.SU.wet.value=n>=7?1:0;W.PLAIN.visible=n<4;W.JUNG.visible=n>=4;W.GU.det.value=n>=4?1:0;W.GU.wetg.value=n>=7?1:0;W.GU.rain.value=n>=9?1:0;W.MIST.visible=n>=8;W.RAIN.visible=n>=9;
+ E.mood(mds[n],MM[mds[n]]);sun.castShadow=n>=5;rim.intensity=n>=6?2.7:n>=5?.6:0;key.intensity=n>=6?1.9:0;K.eyeM.emissiveIntensity=n>=6?.55:.10;P.ao=n>=5?.6:0;P.ss=10;if(n>=8){P.hk=.020;P.haze='#2c474e'}if(n==4)P.ao=0;W.LM.forEach(m=>{m.roughness=n>=7?.62:.75;m.color.setScalar(n>=6?.40:1)});
+ if(x.flash){rim.intensity+=5*x.flash;key.intensity+=2.5*x.flash;sun.intensity+=5*x.flash;E.P.ex+=.35*x.flash}
+ W.step(t,x.off||0);s.updateMatrixWorld(true);if(n>=7){sun.position.copy(cam.position);W.reflect()}E.draw(t,V(.3,1.6,1.2))};
+export {E,K,W};
