@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Glow planner 2027</title>
-<meta name="claude:search" content="A dark, glowing personal planner for 2027 with six pages: today, week, year, mind maps, notes and settings. A person plans days by typing plain sentences, drags plans in a week calendar, and tracks water, sleep, movement, reading, habits, streaks and mood. The glow starts yellow and can be changed to any colour. A life dashboard, habit tracker and life wheel in one page.">
+<meta name="claude:search" content="A dark, glowing personal planner for 2027 with seven pages: today, a Jarvis page with a glowing globe, week, year, mind maps, notes and settings. A person plans days by typing plain sentences, drags plans in a week calendar, and tracks water, sleep, movement, reading, habits, streaks and mood. The glow starts yellow and can be changed to any colour. A life dashboard, habit tracker and life wheel in one page.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&family=Saira+Extra+Condensed:wght@600;700;800&display=swap">
 <link rel="stylesheet" href="app.css"></head><body>
@@ -24,6 +24,18 @@
  <section id="c-line"><h2>One line a day</h2><textarea id="i-line" rows="2" maxlength="300" aria-label="One line about today" placeholder="What is worth remembering about today?"></textarea><div id="lines"></div></section>
  <section class="lit" id="c-word"><h2>Word of the year</h2><div id="word"></div></section>
  <section id="c-vid"><h2>Tale Vault uploads today</h2><div id="vids"></div></section>
+</div>
+<div id="p-core" hidden>
+ <canvas id="globe" aria-hidden="true"></canvas>
+ <div id="jname"><b>JARVIS</b><span>AI CORE</span><small id="jpc"></small></div>
+ <div class="jc" id="jl">
+ <section id="j-now"><h2>Next up</h2><div id="jnext"></div></section>
+ <section id="j-day"><h2>Your day</h2><div id="jday"></div></section>
+ </div><div class="jc" id="jr">
+ <section id="j-vid"><h2>Uploads today</h2><div id="jvids"></div></section>
+ <section id="j-goal"><h2>Goals</h2><div id="jgoal"></div></section>
+ </div>
+ <form id="f-core"><input id="i-core" aria-label="Tell Jarvis a plan" placeholder="Tell Jarvis: football tue 17:00" maxlength="160" autocomplete="off"><button class="go">Add</button></form>
 </div>
 <div id="p-week" class="grid" hidden>
  <section id="cal"><div class="row"><h1 id="wt"></h1><button class="round" id="wprev" aria-label="Week before"></button><button class="chip" id="wnow">This week</button><button class="round" id="wnext" aria-label="Next week"></button><form id="f-week"><input id="i-week" aria-label="Add a plan" placeholder="Type it like you say it: dentist tue 16:00" autocomplete="off"><button class="go">Add</button></form></div>
