@@ -12,4 +12,4 @@ What we learned from the four reels (views when read on Dec 29: 2.99 M, 866 K, 2
 
 Clues that pay off: blue fire (Part 1) proves the truth (Parts 2 and 3); nine nights (Part 1) saves her (Part 4); the sneeze; "the last dragon".
 
-Status: the user said yes on Dec 29 ("make all the other parts of the series"). Built the same day in `video-code/`; titles and descriptions in `upload.md`. All four films finished and sent to the user on Dec 29 (1:34, 1:20, 1:19, 1:17). Suggested days: Jan 25 19:15, Jan 26 20:50, Jan 27 15:10, Jan 29 20:20, waiting for the yes. All invented: the description says so.
+Status: the user said yes on Dec 29 ("make all the other parts of the series"). Built the same day in `video-code/`; titles and descriptions in `upload.md`. All four films finished and sent to the user on Dec 29 (1:34, 1:20, 1:19, 1:17). YouTube days (the user said yes on Dec 29): Part 1 Jan 25 19:15, Part 2 Jan 26 20:50, Part 3 Jan 27 15:10, Part 4 Jan 29 20:20; reminders set, uploaded live. No Instagram or TikTok days yet. All invented: the description says so.
