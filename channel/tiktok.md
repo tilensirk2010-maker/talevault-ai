@@ -14,3 +14,5 @@ Not in the plan: scary house (people write HOUSE, and we cannot answer on TikTok
 ## 0 views (open, Dec 29)
 
 Dancing (Dec 28) and Dad (Dec 29) both show 0 views on the profile page. No lock sign seen on the videos or the account in the user's screenshot. Still to look at: the 2 messages in the TikTok inbox and the video analytics in TikTok Studio. TikTok says accounts under 16 are not shown in the For You feed: the user talks to the parent if that is the reason, no false birthday. Dad was posted without our cover.
+- Dec 29, about 22:00: the user opened Dancing in a private window (not logged in) and it opened, so the video IS public. TikTok Studio shows no warning. So TikTok is not recommending it: under-16 rule or a new account that is still being checked (not known which).
+- **Fri Jan 1, at the 20:55 message:** look at TIKTOK_LIST_VIDEOS. If all videos still have about 0 views, say it: the account is the reason, not the videos; the user looks at the account's age with the parent before more evenings go into TikTok. One or two views can be our own test.
