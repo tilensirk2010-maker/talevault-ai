@@ -1,4 +1,4 @@
-# Never invite the villain to a video call (0:52)
+# Never invite the villain to a video call (0:54)
 
 Asked for Dec 30, 2026 ("recreate one like this"): reel DhfHhomhp4g (y_jeong.hoon, about 1.09 million plays). We use only the shape: a serious leader, a video call, a villain who talks only in rhymes. Heroes, words, voices, jokes and ending are our own; no Marvel.
 

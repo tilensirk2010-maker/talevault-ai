@@ -23,8 +23,8 @@ G g2 .3|Steve. Don't look back there.
 S s11 .55|Blair? Where?
 B b7 .25|There.
 S s12 1.1|Aaaah!
-B b8 .75|Now. The meteor.
-L l4 .25|You saved us? Why?
+B b8 1.8|Now. The meteor.
+L l4 .8|You saved us? Why?
 B b9 .8|Because Blair does care.
 S s13 .3|Can I have my chair back?
 B b10 1.0|Blair does not share.
