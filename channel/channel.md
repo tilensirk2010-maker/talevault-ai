@@ -186,7 +186,7 @@ What we saw on 2026-12-27, about 20:00 (Nova Gorica), from the user's YouTube St
 - Why it works (our opinion): something huge + something harmless that do not fit together. The viewer has a question before second 3, and the hero's face says it is bad news. The offer comes back in the middle, so the promise is kept.
 - For us: hero in the middle of the trouble, one sentence of 8 to 12 words that sounds impossible, a short silent look, "Let me explain", then the rule. Do not give away the twist.
 - Not proof: "Every Lie Makes You Shrink" opened with the rule and kept 72.3%. So use this in about every third story and compare the stayed numbers.
-- Idea, not decided: a new opening for the balloon Short (Jan 22): Theo high over the roofs, "I'm flying over my town because I said: I'm fine. Let me explain."
+- First test (the user said yes on Dec 30): the balloon Short, Jan 22. Compare its stayed number with "Every Lie Makes You Shrink" (72.3%): Theo high over the roofs, "I'm flying over my town because I said: I'm fine. Let me explain."
 
 **Post DhIbpeIIF1n, "50+ negative hooks" (sent by the user, Dec 29).** Six kinds of first lines: call out a mistake, bust a myth, warning signs, hard truth, stop doing this, confession. Made for tips channels; no proof in the post. What fits our stories:
 - Myth (explainers, true stories): "Your fridge doesn't make cold.", "Everyone says ___. They're wrong." Only when it is really true.
