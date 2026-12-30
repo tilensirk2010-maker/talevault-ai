@@ -7,6 +7,7 @@ Connected through Composio (toolkit `instagram`) since Dec 27. Post only what th
 | Dec 27 | nobody-could-stop-dancing (test, first Reel) | 18140304112678392 |
 | Dec 28 15:20 | dad | 18448035112199597 |
 | Dec 30 12:37 (planned 11:30) | sock | 18166767751511344 |
+| Dec 30 14:50 | lie | 17974246710231289 |
 
 How it worked: put the mp4 and the cover JPG on temporary Composio storage (`upload_local_file` or an upload address from the workbench), then `POST /me/media` through `proxy_execute` with `media_type REELS`, `video_url`, `cover_url`, `caption`, `share_to_feed true`; wait until `status_code` is FINISHED (keep each call under 60 s); then `INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH`. Never send the publish step twice.
 
