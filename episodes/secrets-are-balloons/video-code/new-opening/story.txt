@@ -1,0 +1,4 @@
+#cold
+L o1 .06|I'm flying over my town, because I said,
+Y o2 .95|I'm fine.
+L o3 .05|Let me explain.
