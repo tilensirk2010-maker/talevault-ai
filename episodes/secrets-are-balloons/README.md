@@ -2,7 +2,7 @@
 
 Asked for Dec 29, 2026 ("write it and make a video because I am going to sleep"). Built from the lessons of "Every Lie Makes You Shrink" (72.3% stayed): rule in line 1, funny examples, the hero's own mistake, a repeating sound (foop / pop), a riddle (why does Mia still have one balloon?), a deadline (Saturday), a last-second turn. New: a counter "x / 10" on screen.
 
-- Status: **not uploaded**. Proposed: YouTube Jan 22 (free place), after the user's yes.
+- Status: planned, YouTube Fri Jan 22, 17:10 (yes on Dec 30). Not uploaded yet.
 - Look: the new 3D cartoon look (same drawing engine as `thirty-days-toy-shop` version B), own characters: Theo, Mia, Grandma Plum, the teacher, the mayor, the postman, the dog.
 - Everything is invented. Description says so.
 - Thumbnail `_thumbnails/balloon.jpg`, TikTok size `_thumbnails/tiktok/balloon.jpg`.
