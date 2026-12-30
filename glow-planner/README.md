@@ -10,3 +10,4 @@ Artifact "Glow planner 2027": https://claude.ai/artifact/K1VKerC3DryL2fEpGiRKsG 
 - Move (Dec 28): the user types the hours of exercise (`min` in the day stays in minutes), goal 2 hours; the old timer is gone.
 - Sleep (Dec 29): the user types "Asleep at" (`bed`) and "Woke up at" (`up`, both HH:MM, in the day of waking up); the page calculates `sleep` in hours.
 - Jarvis page (Dec 29): second page, a turning dotted globe with rings (canvas `globe` in `app.js`, colour of the planner), next plans, uploads, the day in numbers, goals, and a line "Tell Jarvis" that uses the same reader as "Clear your head". Stops when the page is hidden; stands still with reduced motion.
+- Water (Dec 30): in liters like the Move square (`ml` in the day, in millilitres), goal 2 liters, buttons -1/4 and +1/4 or type a number. Older days saved glasses (`water`); the page counts one glass as 250 ml (our assumption).
