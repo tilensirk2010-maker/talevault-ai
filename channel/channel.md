@@ -188,6 +188,11 @@ What we saw on 2026-12-27, about 20:00 (Nova Gorica), from the user's YouTube St
 - Not proof: "Every Lie Makes You Shrink" opened with the rule and kept 72.3%. So use this in about every third story and compare the stayed numbers.
 - First test (the user said yes on Dec 30): the balloon Short, Jan 22. Compare its stayed number with "Every Lie Makes You Shrink" (72.3%): Theo high over the roofs, "I'm flying over my town because I said: I'm fine. Let me explain."
 
+**"Four reasons humans spend money" (reel DhCKD1xAiBV by kavin_9e, sent by the user without words, watched Dec 30; 361,002 plays, 50 s).** Marketing advice, not a story. Four people buy the same gym card for four reasons: health, dating, staying independent, a class reunion; he names them survival, reproduction, safety, status (his claim, not checked).
+- Look: he talks in the lower part; above, a small picture for every phrase; captions of 2 to 4 words, the important ones bigger and slanted.
+- For us: (1) say the number in line one ("only four reasons"), people stay to count; (2) one object, four people, four reasons is a good story shape; (3) before choosing a title write four, each for a different feeling, and take the strongest.
+- Story idea, not decided: "Four strangers buy the same umbrella on a sunny day."
+
 **Post DhIbpeIIF1n, "50+ negative hooks" (sent by the user, Dec 29).** Six kinds of first lines: call out a mistake, bust a myth, warning signs, hard truth, stop doing this, confession. Made for tips channels; no proof in the post. What fits our stories:
 - Myth (explainers, true stories): "Your fridge doesn't make cold.", "Everyone says ___. They're wrong." Only when it is really true.
 - Warning (scary): "Don't open the door until you count to six.", "If your street looks like this, run."
