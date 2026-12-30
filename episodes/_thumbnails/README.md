@@ -27,3 +27,8 @@ Right after an upload: POST `https://www.googleapis.com/upload/youtube/v3/thumbn
 ## TikTok size (the user, Dec 28)
 
 TikTok cuts a 9:16 cover to **3:4**, so TikTok gets its own pictures: `tiktok/<name>.jpg`, 1080 x 1440, made with `mk_tiktok.js` (add the name and the shift to `D`). Always send the TikTok one for TikTok.
+
+## When the user uploads from the phone (Dec 30)
+
+The user could not add our thumbnail picture on the phone. So for a video the user uploads: also send a version with the thumbnail as its last 0.5 seconds. When uploading a Short, the YouTube app lets you pick a frame of the video as the thumbnail (not tested by us yet; ask the user if it worked).
+Still without our thumbnail: Sleeping Giant (Dec 30).
