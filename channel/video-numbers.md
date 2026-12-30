@@ -48,3 +48,5 @@ Skip rate: lower is better. The curves are read by eye.
 
 - Both: about 92% from the Reels tab, 7.5 to 7.8% from Explore. Nearly all views came in one short push (Dad: in the first 3 hours), then it stood still.
 - Both lose most people in the first 10 seconds; who is still there after that mostly stays to the end. Same as on YouTube: the first 10 seconds are the job. Only two Reels, not a rule yet.
+
+- **Sleeping Giant, first evening (Dec 30, 21:21, from the user):** about 3 hours after the upload "doing really well", 5 new subscribers. Too early for conclusions; full numbers due Jan 1. No custom thumbnail on it.
