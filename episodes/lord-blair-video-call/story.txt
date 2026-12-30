@@ -1,0 +1,30 @@
+#call
+S s1 .25|Hello? Can everybody hear me?
+B b1 .35|Blair is there.
+S s2 .1|Who invited Lord Blair?
+G g1 .2|I did. He asked nicely.
+S s3 .1|Fine. A giant meteor hits us in less than a minute. So, the plan.
+B b2 .25|Blair has a chair.
+S s4 .1|Great. The plan.
+B b3 .15|Blair has a bear.
+L l1 .1|Aww! He has a bear!
+S s5 .1|Blair! Please focus!
+B b4 .35|This is Blair's underwear.
+L l2 .1|Are those little ducks?
+S s7 .15|Kid Nap! Any ideas?
+N n1 .1|Zzz.
+S s8 .15|Good talk.
+B b5 .2|Blair ate a pear.
+S s9 .35|Wait. That's my kitchen.
+B b6 .25|Blair is on the stairs.
+L l3 .3|Steve? Those are your stairs.
+S s10 .3|Nobody panic. He doesn't know which room I'm in.
+G g2 .3|Steve. Don't look back there.
+S s11 .55|Blair? Where?
+B b7 .25|There.
+S s12 1.1|Aaaah!
+B b8 .75|Now. The meteor.
+L l4 .25|You saved us? Why?
+B b9 .8|Because Blair does care.
+S s13 .3|Can I have my chair back?
+B b10 1.0|Blair does not share.

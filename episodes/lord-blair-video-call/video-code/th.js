@@ -1,0 +1,7 @@
+// node run.js M still outdir t t t | node run.js M vid out.mp4 a z fps   (A: ink, B: toon)
+const {chromium}=require('playwright');const http=require('http'),fs=require('fs'),path=require('path'),{spawn}=require('child_process');
+const sv=http.createServer((q,r)=>{const f=path.join(__dirname,decodeURI(q.url.split('?')[0]));if(!fs.existsSync(f)||fs.statSync(f).isDirectory()){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':f.endsWith('.js')?'text/javascript':f.endsWith('.html')?'text/html':f.endsWith('.json')?'application/json':'application/octet-stream'});r.end(fs.readFileSync(f))}).listen(0);
+(async()=>{const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});const p=await b.newPage();p.on('console',m=>{const x=m.text();if(!/ReadPixels/.test(x))console.log(x.slice(0,500))});p.on('pageerror',e=>console.log('ERR',e.message,e.stack.slice(0,400)));
+const [,,M,cmd,out,...a]=process.argv;await p.goto(`http://localhost:${sv.address().port}/index.html?m=${M}`);await p.waitForFunction('window.ready',null,{timeout:60000});const t0=Date.now();
+for(const [n,h] of [['a',1920],['tk',1440]]){const u=await p.evaluate(h=>thumb(1080,h),h);fs.writeFileSync('th/'+n+'.jpg',Buffer.from(u.split(',')[1],'base64'))}
+await b.close();sv.close()})().catch(e=>{console.log(String(e).slice(0,900));process.exit(1)})

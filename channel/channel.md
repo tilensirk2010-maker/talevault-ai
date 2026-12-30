@@ -262,3 +262,11 @@ Why it probably works (read from the words; the picture was not watched):
 7. A side joke becomes the helper, and the last line turns the whole story ("I made that whole thing up").
 
 For the next town story: rule + own mistake + repeating sound + rival or riddle + deadline + last line that flips it. 2:20 to 2:55 is fine when all of these are in. Without them stay short.
+
+## Rhyming villain on a video call (reel DhfHhomhp4g, watched Dec 30)
+
+Animated Roblox-style reel by y_jeong.hoon, about 1.09 M plays; the user says the channel usually gets around 1,000 (not checked). Its caption credits @_matthewtaylor for the original idea, script and voices, so the joke and the acting were made by somebody else first. That may explain part of the views (our guess).
+
+Why it may work: one simple rule you get in 5 seconds (he only rhymes), a serious person who loses patience, each line stranger than the last, a look everybody knows (a video call), and an absurd last line. People can write their own rhyme in the comments.
+
+Our version: `episodes/lord-blair-video-call`. Own heroes and words, plus a clock and a hidden second meaning (the rhymes say where he is). If it does well, the call can be a series: same people, a new guest with one strange rule each time.
