@@ -9,7 +9,7 @@ Posted live at the time, not scheduled on YouTube (Dec 26-30 were already schedu
 | Dec 29 | 17:10 Pizza | 21:15 Two Earths (the user posts it alone) |
 | Dec 30 | 18:45 Sleeping giant | 21:05 Scary house in 6 steps |
 | Dec 31 (three, only this day) | 12:20 Pause At Midnight; 15:25 Last words of the year (user video) | 18:10 Toys (scheduled on YouTube) |
-| Jan 1 | 16:40 Four came out | 20:15 Who stole the crown |
+| Jan 1 | 16:40 We live inside a chimney (Santa) | 20:15 Who stole the crown |
 | Jan 2 | 15:50 Fake thunderstorm, **18:30 long film: Who Turns On The Lights** | 21:10 The crown answer |
 | Jan 3 | 13:50 Crane down | 19:25 Giant egg |
 
@@ -133,3 +133,5 @@ The Last Dragon, four parts (`last-dragon`, yes on Dec 29, reminders set, upload
 
 **Dec 31:** Pause At Midnight (KM1euR_5s8Q) and Last Words (fIyMXccp7z0) uploaded as private at 09:34 (the user said yes); the reminders only switch them to public at 12:20 and 15:25. Thumbnail test again 403: the channel's phone number is still not verified.
 - 12:20: switching Pause At Midnight to public failed, quotaExceeded again (third day; used up between 11:32 and 12:20 although we did little: shared limit of the connection, our guess). Asked the user to switch it, and Last Words at 15:25, in the YouTube Studio app. The user switched it to public (before 12:28).
+
+**Swap (Dec 31, asked by the user: "switch it with some video tomorrow"):** `town-in-a-chimney` goes up Jan 1, 16:40 on YouTube, and takes the Instagram (Jan 2, 14:35) and TikTok (Jan 2, 21:15) places of `four-came-out`. `four-came-out` moves to YouTube Tue Feb 2, 18:40; its Instagram and TikTok days come after that, not decided yet. The crown stays, because its answer comes on Jan 2. Proposed, no yes yet: `never-look-back` Jan 19, 15:30; `name-earns-a-dollar` Jan 23, 14:45; `every-lie-one-inch` Jan 31, 17:20 (in place of the old shrinking video); Lord Blair Feb 2.

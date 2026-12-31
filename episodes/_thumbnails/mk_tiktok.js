@@ -1,7 +1,7 @@
 const {chromium}=require('playwright'),fs=require('fs'),{execFileSync:x}=require('child_process');const S='/tmp/claude-0/s/190609863419/scratchpad/',C=JSON.parse(fs.readFileSync(S+'thumbs/cfg.json'));const L=Object.fromEntries(fs.readFileSync(S+'thumbs/list.txt','utf8').trim().split('\n').map(l=>l.split('|')));
 const b64=(f)=>fs.readFileSync(f).toString('base64');const font=(n,f)=>`@font-face{font-family:${n};src:url(data:font/woff2;base64,${b64(f)})}`;
 /* TikTok size 3:4 (1080x1440): how far the picture moves up */
-const D={dad:140,dog:320,words:120,gran:240,four:320,crown:220,answer:240,mom:320,lie:180,globe:220,leaf:80,slice:220,cake:240,gravity:180,cried:240,lift:220,born:340,max:200,quote:60,boat:160,gluka:232,snowman:40,bro:110};
+const D={chim:60,dad:140,dog:320,words:120,gran:240,four:320,crown:220,answer:240,mom:320,lie:180,globe:220,leaf:80,slice:220,cake:240,gravity:180,cried:240,lift:220,born:340,max:200,quote:60,boat:160,gluka:232,snowman:40,bro:110};
 (async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1080,height:1440}});let k=0;fs.mkdirSync(S+'thumbs/fr',{recursive:true});fs.mkdirSync(S+'thumbs/tk',{recursive:true});
 for(const n of (process.argv[2]?process.argv[2].split(','):Object.keys(D))){const [t,w,col,m='P',o={}]=C[n];const dir=S+L[n].replace(/[^/]*$/,''),base=L[n].split('/').pop(),f=dir+fs.readdirSync(dir).find(q=>q.startsWith(base));const j=S+`thumbs/fr/${n}_${t}.png`;if(!fs.existsSync(j))x('ffmpeg',['-y','-v','error','-ss',String(t),'-i',f,'-frames:v','1','-vf','scale=1080:1920',j]);
 const i=Object.keys(C).indexOf(n),fn=['Bangers','Baloo','Fredoka'][o.f??i%3],ln=w.split('|'),up=i%2?1:-1,P=m!='F',T=m=='T';const z=o.z||1.0,oy=o.oy??0;const yel=['#ffe23a','#fff','#8ff0ff'][i%3];

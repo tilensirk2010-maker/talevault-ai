@@ -26,7 +26,7 @@ Each video goes on YouTube first, on Instagram the same day later or a day after
 | Dec 30 | 14:50 Nobody can lie | 19:20 Pizza |
 | Dec 31 | 16:30 Last words | 19:40 Toys |
 | Jan 1 | 15:10 Sleeping giant | 21:20 Scary house |
-| Jan 2 | 14:35 Four came out | 19:50 Stolen crown [P: colour] |
+| Jan 2 | 14:35 We live inside a chimney (Santa) | 19:50 Stolen crown [P: colour] |
 | Jan 3 | 16:15 Crown answer | 20:25 Crane [P: YES or NO] |
 | Jan 4 | 15:55 Storm | 21:10 Tent 1 [P: TENT or OUTSIDE] |
 | Jan 5 | 15:05 Giant egg | evening Tent 2 [P] |
