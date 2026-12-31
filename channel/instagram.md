@@ -73,3 +73,5 @@ If the mp4 is gone: take it from the chat or rebuild it from the episode folder.
 ## Stories (tested Dec 28, works on this account)
 
 `POST /me/media` with `media_type STORIES` and `video_url` (no caption, no cover; at most 60 s), wait for FINISHED, publish once. Look with `GET /me/stories`. It is the video itself, not the "shared Reel" card, so tapping it does not open the Reel; the user can make that card in the app (Reel, paper plane, "Add to story"). A Story is gone after 24 hours. The user asked for it for Mom on Dec 28; for others ask first.
+
+- **First comment ever (Dec 31, 12:35, Pause At Midnight): "i got puppy!"** The user asked to answer it and invite them to follow; replied about 13:02 (puppy name question, "Can you catch the legendary one?", follow). Liking a comment is not possible through our connection: the user does it in the app.
