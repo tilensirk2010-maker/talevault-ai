@@ -1,0 +1,27 @@
+N .12|In this town, if you hear breathing behind you, you never look back.
+N .3|Mine started on Tuesday.
+N .3|It only eats people who look.
+N .3|So we have no mirrors here. Our barber just says,
+B .1|Trust me.
+N .35|My teacher had his for nine years. He called it Kevin.
+N .4|Everybody can see mine. Nobody will tell me how big it is.
+Y .3|Mom? Is it big?
+M .5|Eat your soup.
+N .4|It followed me to school. It followed me to bed.
+N .3|It smelled like old socks.
+N .5|Then came Friday. And it got hungry.
+N .4|Something wet fell on my shoe.
+N .4|So I ran.
+N .3|I ran down our street. And our street is a circle.
+N .3|Once around. Twice. The breathing got quieter.
+N .4|And then, I saw it. In front of me.
+N .5|I was behind the monster.
+N .5|So I took a deep breath. And I breathed.
+N 1.5|It stopped. It started to shake.
+N .4|Because monsters have the same rule.
+N .6|Now he walks home in front of me. Every day. Very politely.
+N .4|He even carries my bag.
+N .5|But tonight, I counted the breathing.
+N .3|One is me. Two is him.
+N 1.0|Three.
+N 1.0|Would you look back? Comment one word.

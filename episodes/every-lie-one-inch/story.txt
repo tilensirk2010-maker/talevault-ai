@@ -1,0 +1,30 @@
+N .12|In this town, every lie makes you one inch shorter.
+N .3|This morning, I was taller than my mom. Now I live in her shoe.
+N .35|It started with a cookie.
+M .3|Did you eat the cookies?
+Y .2|No.
+M .55|Is that chocolate on your face?
+Y .2|It's mud.
+M .55|Why is there mud in the kitchen?
+N .45|You see, one lie always needs a friend.
+N .3|By lunch, I was as tall as a bottle of milk.
+N .35|Here, everybody can see how much you lie.
+N .3|Our mayor gives his speeches from inside a cup.
+N .4|But the smallest person in town is my grandma.
+N .3|She sleeps in a matchbox.
+N .3|The kids say she is the biggest liar in the world.
+N .4|So I asked her. Grandma, what did you lie about?
+N .4|She thought about it for a long time.
+G .5|I'm not hungry. You have the last piece.
+G .6|I'm not cold. Take my coat.
+G .6|I'm not tired. I'll stay until you sleep.
+N .8|Sixty years. One inch at a time.
+N .6|I ran home, and I told the truth.
+Y .3|Mom! I ate the cookies! All nine!
+N .8|And I grew back. All of it.
+N .4|Grandma could grow back too. She only has to tell the truth.
+N .4|But she says, those ones she would tell again.
+N .5|So now I carry her in my pocket.
+N .3|And when she says she isn't hungry,
+N .3|I break my cookie in two.
+N .8|Who would be the smallest in your family? Comment one word.

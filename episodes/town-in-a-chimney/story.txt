@@ -1,0 +1,31 @@
+N .12|In this town, we live inside a chimney.
+N .3|And every Christmas, a giant red bottom falls out of the sky.
+N .4|The rest of the year, life here is great.
+N .3|It's always warm. And everything smells like toast.
+N .4|But last year, he took the school.
+N .3|And the year before, he took the church. Twice.
+N .3|Once on the way down. Once on the way up.
+N .45|I'm Poppy. My house has been flat eleven times.
+N .4|We tried a sign. Please use another chimney.
+N .3|He can't read it. He comes down bottom first.
+N .35|So we tried a fire.
+N .3|He just came down faster.
+N .5|Then I had an idea. This house has a back door.
+N .3|Maybe nobody ever told him.
+N .4|So on Christmas Eve, the whole town climbed down.
+N .3|It took a hundred of us to turn the key.
+N .4|Then we put down a cookie. And another one. And another one.
+N .4|All the way from the roof, to the back door.
+N .5|Midnight. We heard the bells.
+N .5|The roof shook. One big boot came over the edge.
+N .6|And then, it stopped.
+C .5|Ooh. Cookies.
+N .7|The boot went away.
+N .3|And far below us, the back door opened.
+N .4|For the first time in three hundred years, nobody fell on us.
+N .4|We danced all night. We were heroes.
+N .5|In the morning, we got a letter.
+N .3|It said. Dear chimney.
+N .3|We live under the back door mat.
+O .5|What have you done?
+N .9|Where should he go in now? Comment one word.

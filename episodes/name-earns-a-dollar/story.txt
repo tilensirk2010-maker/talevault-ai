@@ -1,0 +1,30 @@
+N .12|In this town, every time somebody says your name, you earn one dollar.
+N .3|Nobody ever says mine. But every night at nine, I get one dollar.
+N .4|You see, the richest man here is called Okay.
+N .35|The second richest is a baby. His name is Um.
+N .35|And my neighbor makes money when people sneeze. He is Mister Achoo.
+A .3|Achoo!
+N .6|My name is Bartholomew.
+N .4|People just say, hey, you.
+N .3|I wrote it on my shirt. They said, nice shirt.
+N .35|I ran for class president. The teacher asked, who wants Bartholomew?
+N .5|One dollar. And then she said,
+T .1|Okay.
+N .5|So who says my name at nine o'clock?
+N .35|On Friday, I went to find out.
+N .3|The baker was counting bread. The mayor was talking to a mirror.
+N .35|That doesn't count. He tried.
+N .5|Eight fifty nine. I was almost home.
+N .4|Then I heard it. Behind my own door.
+N .4|It was my little sister. She was telling a story to her toys.
+S .4|And then the dragon was very, very big.
+S .3|But my brother was not afraid.
+S .4|Because he is Bartholomew.
+N 1.0|One dollar.
+N .4|Mom says she practiced that word for a year.
+N .35|It only counts if you say it right.
+N .5|So I never spent them. Not one.
+N .35|I have four hundred and twelve dollars. And I know who every one is from.
+N .5|I told my dad the whole story. He wiped his eyes, and he said,
+D .3|Okay.
+N .7|How rich would your name make you? Comment a number.
