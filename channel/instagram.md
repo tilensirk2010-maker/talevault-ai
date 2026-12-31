@@ -11,6 +11,7 @@ Connected through Composio (toolkit `instagram`) since Dec 27. Post only what th
 | Dec 30 19:24 | slice | 18122779946129842 |
 | Dec 31 11:30 | ny27 | 18138835423704271 |
 | Dec 31 16:30 | words | 18159894331536133 |
+| Dec 31 19:40 | toys | 18138229810749635 |
 
 How it worked: put the mp4 and the cover JPG on temporary Composio storage (`upload_local_file` or an upload address from the workbench), then `POST /me/media` through `proxy_execute` with `media_type REELS`, `video_url`, `cover_url`, `caption`, `share_to_feed true`; wait until `status_code` is FINISHED (keep each call under 60 s); then `INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH`. Never send the publish step twice.
 
