@@ -130,3 +130,5 @@ The Last Dragon, four parts (`last-dragon`, yes on Dec 29, reminders set, upload
 "In This Town, Every Secret Becomes a Balloon" (`secrets-are-balloons`, yes on Dec 30, reminder set, uploaded live): Fri Jan 22, 17:10. Still free after this, one each: Jan 19, 23, 31.
 
 `verstappen-brazil-pov` (POV: What Verstappen Saw In Brazil, version with the new steering wheel): Mon Jan 18, 19:30. The user said yes on Dec 29, reminder set, uploaded live. Instagram and TikTok days not agreed yet.
+
+**Dec 31:** Pause At Midnight (KM1euR_5s8Q) and Last Words (fIyMXccp7z0) uploaded as private at 09:34 (the user said yes); the reminders only switch them to public at 12:20 and 15:25. Thumbnail test again 403: the channel's phone number is still not verified.
