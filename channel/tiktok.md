@@ -4,7 +4,9 @@ Connected through Composio (toolkit `tiktok`) on Dec 28, checked the same evenin
 - Read works (`TIKTOK_GET_USER_STATS`, `TIKTOK_LIST_VIDEOS`). **Public posting does not work**: tested Dec 28 with the dancing video, `TIKTOK_UPLOAD_VIDEO` with `publish: true` gave 403 `unaudited_client_can_only_post_to_private_accounts` (rule of TikTok for the connected app, nothing we can change).
 - The user does not want the TikTok inbox: **send the video, the thumbnail and the caption here in the chat**; the user posts it (Dec 28).
 
-## Plan: one a day (`tiktok-plan.json`)
+## Plan: TWO a day since Jan 1 (`tiktok-plan.json`; the user, Dec 31)
+
+16:00 (reminder 15:45) and 21:15 (reminder 20:55), Jan 1 to 18, on @talevault1234. The 16:00 ones are entries with `time: 16:00`; entries without `time` are 21:15. Dancing, Dad and Dog are posted again because they had 0 views on the old account. All are public on YouTube before their TikTok time. From Jan 19 there are not enough new videos for two a day together with the open proposal (`plan-jan20-feb5-proposal.md`): decide around Jan 16.
 
 The user posts at 21:15 (their choice, Dec 29; before that 22:00). A daily reminder at 20:55 (Dec 29 to Jan 18) sends today's video + cover with SendUserFile and the caption in the chat in a code block. The user also wants the title (Dec 28): send the first line of the caption alone in its own code block, then the whole text. Send only a video that is already public on YouTube. Then set `sent` in the plan and commit. Look with `TIKTOK_LIST_VIDEOS` which ones the user has posted and set `posted`. If the user is behind, do not pile up: say so kindly and ask.
 Not in the plan: scary house (people write HOUSE, and we cannot answer on TikTok), the tent parts (the vote is over by then).
