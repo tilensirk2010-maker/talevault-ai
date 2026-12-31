@@ -5,3 +5,5 @@ Status: finished video still needs the user's yes and an upload day. Not made fo
 Rebuild: `_town-kit` + `video-code/`: voice.py chim, tl.py chim, rend.sh chim 4, mix_chim.py.
 
 Christmas story: finished after Christmas. Ask the user when it should go up.
+
+Finished and sent to the user Dec 31. Proposed (no yes yet): keep for December 2027.
