@@ -132,3 +132,4 @@ The Last Dragon, four parts (`last-dragon`, yes on Dec 29, reminders set, upload
 `verstappen-brazil-pov` (POV: What Verstappen Saw In Brazil, version with the new steering wheel): Mon Jan 18, 19:30. The user said yes on Dec 29, reminder set, uploaded live. Instagram and TikTok days not agreed yet.
 
 **Dec 31:** Pause At Midnight (KM1euR_5s8Q) and Last Words (fIyMXccp7z0) uploaded as private at 09:34 (the user said yes); the reminders only switch them to public at 12:20 and 15:25. Thumbnail test again 403: the channel's phone number is still not verified.
+- 12:20: switching Pause At Midnight to public failed, quotaExceeded again (third day; used up between 11:32 and 12:20 although we did little: shared limit of the connection, our guess). Asked the user to switch it, and Last Words at 15:25, in the YouTube Studio app.
