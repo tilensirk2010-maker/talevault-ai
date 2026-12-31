@@ -24,3 +24,4 @@ Dancing (Dec 28) and Dad (Dec 29) both show 0 views on the profile page. No lock
 
 - Dec 31: the user asked for a third TikTok today: Toys, sent at 19:00 (moved from Jan 5, 16:00, which is now free). Last Words was sent at 15:17, to post right away instead of 21:15.
 - **Dec 31, 17:36, @talevault1234:** Last Words (posted 15:20): **506 views, 44 likes**, 2 shares, 2 saves after about 2 hours. Pause At Midnight (12:30): 260 views, 4 likes, 1 comment ("a puppy"; reply text given to the user, we can read TikTok comments with `GETANYAPI_TIKTOK_VIDEO_COMMENTS` {url}, about $0.00025, but not answer them). 56 followers, no change yet. The story got 8.7% likes, the game 1.5%.
+- **Dec 31, 20:56, @talevault1234 (views / likes):** Toys (posted 19:20) 214 / 13 after 1.5 h; Last Words 516 / 44 (506 at 17:36, so it has stopped); Pause At Midnight 262 / 4. 56 followers, no change.
