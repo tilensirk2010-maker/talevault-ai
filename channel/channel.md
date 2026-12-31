@@ -270,3 +270,13 @@ Animated Roblox-style reel by y_jeong.hoon, about 1.09 M plays; the user says th
 Why it may work: one simple rule you get in 5 seconds (he only rhymes), a serious person who loses patience, each line stranger than the last, a look everybody knows (a video call), and an absurd last line. People can write their own rhyme in the comments.
 
 Our version: `episodes/lord-blair-video-call`. Own heroes and words, plus a clock and a hidden second meaning (the rhymes say where he is). If it does well, the call can be a series: same people, a new guest with one strange rule each time.
+
+## "Cool" or "Wait, why?" (reel Dhkw8OWzUyq by bloxyforgee / Segment Zero, watched Dec 31)
+
+10,234 plays, 37.6 s, an advert for the maker's own paid skill (comment ZERO; not needed, not bought). The numbers are the maker's own and not checked by us.
+
+- Two of their Shorts from the same week: one stopped at 52,351 views, one got 2,011,874. First line of the small one tells the ending ("three officers shot down an invisible jet"): people say "cool" and leave. First line of the big one opens a question ("he locked his locomotive for the night and walked home with the engine still running"): people say "wait, why?" They say 10 of their last 12 million-view Shorts have how or why in the title. They admit that one pair is no proof, and the small film was also 23 s longer.
+- **The test, now a step for every new script:** say the first line to a friend. First word back "cool" = write it again. "Why?" or "how?" = build it. Same for the title.
+- This does not fight with "result first": show a strange result, but keep the reason secret ("I'm flying over my town, because I said: I'm fine").
+- Our own lines (our opinion): strong are Sleeping Giant, Every Lie, Balloon, Four Came Out, Elevator, Who Turns On The Lights, Wilma. Weak: Scary House ("This is a scary story. And this is how it started"; 92 views in 13 h, one case, no proof). The goated intro is also weak by this test, but the user decided it stays.
+- Also good to copy as a shape: two pictures side by side with their numbers in the first 3 seconds; the same place and two friends all the way through; the end cuts straight back to the start (loop).
