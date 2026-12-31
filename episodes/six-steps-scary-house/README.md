@@ -6,4 +6,4 @@
 - Twist: the shadow already stands next to the ugly house at 0:02, so people go back to check. The last picture cuts back to the storm.
 - Video code: `video-code/` (`tex.py` textures, `world.js` house and garden, `main.js` light, fog, puddles, camera and words, `mix.py` sound).
 
-- **Uploaded** by the user on YouTube, Dec 30, 2026, about 21:05 (from the computer; the pencil trick on the phone was not tried). Video id not known yet. HOUSE comments are checked twice a day (9:23 and 17:23).
+- **Uploaded** by the user on YouTube, Dec 30, 2026, about 21:05 (from the computer; the pencil trick on the phone was not tried). Video id Gxs8M5GwTEA (published 20:33). HOUSE comments are checked twice a day (9:23 and 17:23).

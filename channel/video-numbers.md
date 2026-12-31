@@ -50,3 +50,4 @@ Skip rate: lower is better. The curves are read by eye.
 - Both lose most people in the first 10 seconds; who is still there after that mostly stays to the end. Same as on YouTube: the first 10 seconds are the job. Only two Reels, not a rule yet.
 
 - **Sleeping Giant, first evening (Dec 30, 21:21, from the user):** about 3 hours after the upload "doing really well", 5 new subscribers. Too early for conclusions; full numbers due Jan 1. No custom thumbnail on it.
+- **YouTube through the connection, Dec 31 09:24 (views / likes):** 16 subscribers, 11,110 channel views. Sleeping Giant 1,918 / 14 (14.5 h old, our most viewed on this channel), Nobody can lie 1,449 / 13, Pizza 1,232 / 20, Grandma 1,205 / 15, Two Earths 343 / 5 (2 comments), Scary House 92 / 5 (13 h old).
