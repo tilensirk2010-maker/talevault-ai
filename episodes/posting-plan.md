@@ -146,3 +146,14 @@ The Last Dragon, four parts (`last-dragon`, yes on Dec 29, reminders set, upload
 - Jan 1: Santa J3nizOU8gBs (16:40), Stolen crown WNVN4dQ9Qec (20:15) uploaded 10:51 and scheduled.
 
 **Swap (Jan 1, yes from the user):** `pause-the-egg` goes up on YouTube Tue Jan 5, 16:12, in place of `last-leaf`, which moves to Sun Feb 7, 16:12 (day in February chosen by us). The leaf's Instagram (Jan 7, 15:35) and TikTok (Jan 8, 21:15) places go to the egg game (yes from the user on Jan 1). New Instagram and TikTok dates for the leaf, after Feb 7, are open; its captions are in `last-leaf/instagram-tiktok.json`.
+
+**Two-part town videos (days: yes from the user on Jan 1), YouTube:**
+
+- Mon Feb 1, 15:55: `twelve-got-on-1`
+- Wed Feb 3, 20:05: `twelve-got-on-2`
+- Thu Feb 4, 16:40: `your-eyes-glow-1`
+- Sat Feb 6, 17:15: `your-eyes-glow-2`
+- Mon Feb 8, 18:10: `birthday-vote-1`
+- Wed Feb 10, 16:25: `birthday-vote-2`
+
+Instagram and TikTok days for them are open.
