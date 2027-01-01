@@ -6,3 +6,5 @@
 - Answer Short (28 seconds, `answer.txt`): Blue did it, but the crown is under the guard's hat. The guard opened the door on purpose.
 - Upload the answer about one day after the mystery.
 - Voice: George (4.4 cents, answer 2.9 cents). Music: detective tune with walking bass, made in code.
+
+YouTube: WNVN4dQ9Qec, scheduled for Jan 1, 20:15.

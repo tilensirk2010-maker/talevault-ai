@@ -1,6 +1,6 @@
 # Posting plan (exactly 2 videos per day, asked by the user on Dec 26)
 
-Posted live at the time, not scheduled on YouTube (Dec 26-30 were already scheduled before that rule). Times are Nova Gorica time.
+**From Jan 1, 2027: every morning right after 09:00 the day's YouTube videos are uploaded and scheduled (the user, Jan 1); see "Upload rules" at the end.** Before that: posted live at the time. Times are Nova Gorica time.
 
 | Day | First | Second |
 |---|---|---|
@@ -137,3 +137,10 @@ The Last Dragon, four parts (`last-dragon`, yes on Dec 29, reminders set, upload
 **Swap (Dec 31, asked by the user: "switch it with some video tomorrow"):** `town-in-a-chimney` goes up Jan 1, 16:40 on YouTube, and takes the Instagram (Jan 2, 14:35) and TikTok (Jan 2, 21:15) places of `four-came-out`. `four-came-out` moves to YouTube Tue Feb 2, 18:40; its Instagram and TikTok days come after that, not decided yet. The crown stays, because its answer comes on Jan 2. **Yes from the user on Dec 31, reminders set, uploaded live:** `never-look-back` Jan 19, 15:30; `name-earns-a-dollar` Jan 23, 14:45; `every-lie-one-inch` Jan 31, 17:20 (in place of the old shrinking video, which is not uploaded any more). Not agreed yet: Lord Blair Feb 2, 15:30.
 
 - Dec 31, 15:25: Last Words (fIyMXccp7z0) switched to public through the connection, quota was fine. **When switching a video to public (PUT part=status), always send also `"embeddable":true,"publicStatsViewable":true,"license":"youtube"`**: what is left out is reset to false. It happened here; repaired Jan 1, 09:04.
+
+## Upload rules (the user, Jan 1, 2027: "every morning you can schedule videos for that day with thumbnail and title")
+
+- YouTube only, only the same day, only videos with a yes. Daily reminder 09:06 (`trig_01Cbje64tKQ1Acq1eghGjiGk`). The older reminders of each video say "upload live, not scheduled": the morning run changes them to "check only". If such a reminder fires and the video is already on the channel (private with publishAt, or public): do not upload, only check.
+- Upload: POST `https://www.googleapis.com/upload/youtube/v3/videos` `uploadType=resumable&part=snippet,status`, header `X-Upload-Content-Type: video/mp4`; status `privacyStatus private, publishAt <UTC>, selfDeclaredMadeForKids false, embeddable true, publicStatsViewable true, license youtube`; then `curl -X PUT -T file` to the `location`.
+- Thumbnail: `thumbnails/set` (resumable, `X-Upload-Content-Type image/jpeg` and length). Jan 1, 10:52: still 403, the channel's phone number is not verified.
+- Jan 1: Santa J3nizOU8gBs (16:40), Stolen crown WNVN4dQ9Qec (20:15) uploaded 10:51 and scheduled.
