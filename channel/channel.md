@@ -292,3 +292,10 @@ One creator, 38 Shorts, his own numbers, one video has 42% of his views: a hint,
 - Graphics did not matter: a pretty city 2,200 views, a simple growing house 32,000.
 - Same recipe next day: 1,200. Nothing is a promise.
 Our four new town films against test 4: name ("Nobody ever says mine. But every night at nine, I get one dollar.") and inch ("taller than my mom. Now I live in her shoe.") pass well; look back ("Mine started on Tuesday.") passes; chimney is funny but has no contradiction. Tests 3 and 5 are where we are weakest: most of our stories answer everything.
+
+## Reel by @reelcockpit (sent by the user, Jan 1, 2027; watched as pictures, sound not heard)
+
+https://www.instagram.com/reel/DhqSxvwBpED/ : 21 s, 3D factory, 892 likes and 894 comments after about 3.5 h. Tells that Claude usage counts half until Jan 3 (checked: true, ends Mon Jan 4, 01:00 in Nova Gorica).
+- "Comment DOUBLE, I send you three prompts": people comment because they get something. That gives about one comment per like, not proof that the film is loved. For our stories the free gift is the game (which pet did you get?), not a prompt.
+- Every spoken idea is one thing you can see: days are metal blocks that a press crushes, usage is a tank that is half full. Worth using in our explainers.
+- The last picture is the comment word, big, in the scene itself. Worth a test at the end of a town story.
