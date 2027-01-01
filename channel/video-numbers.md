@@ -70,3 +70,5 @@ Skip rate: lower is better. The curves are read by eye.
 
 - **YouTube through the connection, Jan 1 09:04 (views / likes / comments):** 25 subscribers (16 a day before), 16,183 channel views. **Pause At Midnight 3,824 / 145 / 20 (21 h old: our best Short by far, 3.8% likes)**; Sleeping Giant 2,435 / 15; Last Words 1,051 / 15 (18 h); Toys 365 / 10 (15 h); Scary House 117 / 7. New Year helps the pause game, so the next pause game (the key) is the real test.
 - Comments on Pause At Midnight: nearly all tell what they got (puppy, "all 8"). The user answers most themselves; on Jan 1 we answered three (Ugza_aU, Ugz7Ethes, UgyRyDm).
+- Viewer feedback, Pause At Midnight, Jan 1: "The 7 look like 1": in the next clock or number game make the digits clearer.
+- Pause At Midnight, 12:38: 13 comments in the list, two not answered by us yet (texts given to the user, quota was out at 12:37 after two uploads).
