@@ -1,0 +1,15 @@
+N: In this town, you lose your color when you copy somebody.
+N: Today, my whole class is gray. Only Otto is not.
+N: It starts small. Mia gets a yellow bag. So Anna gets a yellow bag. Pling. Anna is gray.
+N: Ben copies Tom's hair. Pling. Gray.
+N: By Friday, we lost Peter. He stood in front of a wall.
+N: But Otto wears a pot on his head. And a raincoat. In summer. And he is full of color.
+N: I have only my red shoes left. So I get a pot, too.
+O: Stop! Then you copy me!
+N: So what do I do?
+O: What do you like?
+N: Nobody has ever asked me that.
+N: Frogs, I say. I like frogs.
+N: So on Monday, I come to school as a frog. Pling! I am greener than ever.
+N: And on Tuesday, there are thirty frogs. All gray.
+N: What would you come as? One word.

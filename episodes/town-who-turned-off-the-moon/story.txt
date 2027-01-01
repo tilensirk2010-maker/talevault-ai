@@ -1,0 +1,15 @@
+N: In this town, the last one awake turns off the moon.
+N: Tonight, it's me. But the switch is already down. And the moon is still on.
+N: It's a simple rule. The windows go dark, one by one. The last one walks to the tower. Click. Good night.
+N: Once, it was a baby. Nobody slept for a week.
+N: Tonight, every window is dark. So I push the switch up. I push it down. Nothing.
+N: But far away, in the last house, a small light goes on. And off.
+N: Up. On. Down. Off.
+N: Somebody has changed the cable.
+N: So I follow it. Over the square. Under the fence. Through a window.
+N: And there is a boy. He is new here. He sits under his blanket, with a very small lamp.
+B: It gets so dark here. So I took the moon.
+N: And I understand. I'm not the last one awake.
+N: I stay, until he sleeps.
+N: Then I walk back. Click.
+N: Are you the last one awake at home? Yes or no.

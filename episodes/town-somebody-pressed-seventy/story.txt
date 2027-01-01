@@ -1,0 +1,16 @@
+N: In this town, the elevator doesn't go to floors. It goes to ages.
+N: I am ten. And somebody just pressed seventy.
+N: You press five, and you are five again. For ten minutes. Mom does it on bad days. She comes back with jam on her face.
+N: Our teacher pressed sixteen. He came back with a guitar.
+N: There is only one rule. Never go up.
+N: But the doors close. Twenty. Forty. Sixty.
+N: Ding.
+N: A small room. A chair. A cat. And an old man. He has my nose.
+O: You are early.
+N: Am I rich? Do I have a dog? Can I fly? He only laughs.
+N: Then he gives me an old phone. There is one name on it. Leo.
+N: My best friend. We had a fight this morning.
+O: I waited too long. But you are ten.
+N: The doors close. I press ten. With both hands.
+N: And I run.
+N: Who should you call today? One word.

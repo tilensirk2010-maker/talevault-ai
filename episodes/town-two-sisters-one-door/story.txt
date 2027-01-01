@@ -1,0 +1,14 @@
+N: In this town, you never open the door after nine. Not even for your family.
+N: It's nine oh five. My sister is knocking. And my sister is sitting next to me.
+N: After nine, something walks around out there. And it can look like anyone.
+N: Last year, our neighbor opened for his wife. He has never been married.
+X: Open the door. It's me. It's cold.
+N: I look at Nora. She looks at me.
+Y: Don't open it. That's not me.
+N: This morning, Nora cut her hand. I put the bandage on. On this hand. I'm sure.
+N: Now look at the one on the sofa.
+N: And look at the one at the door.
+N: They both smile.
+X: You know it's me.
+Y: You know it's me.
+N: Which one is my sister? Comment door, or sofa.

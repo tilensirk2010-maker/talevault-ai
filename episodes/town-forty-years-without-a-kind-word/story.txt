@@ -1,0 +1,15 @@
+N: In this town, you don't pay with money. You pay with kind words.
+N: Mister Stone hasn't bought anything in forty years. And today, he walked into our bakery.
+N: It's easy. Nice shoes! That's an apple. You are a good friend. That's a bike.
+N: But it must be true. My uncle said, I love your cooking. No pizza for him.
+N: And Mister Stone never says anything nice. So he eats what grows in his garden. Onions.
+N: Now he stands there. With his hat in his hands. And it gets very quiet.
+N: He looks at my grandma, Rosa. He opens his mouth. Nothing comes out.
+N: Then he takes out a piece of paper. It's very old.
+S: For forty years, I walk past this window. Every morning. Not for the bread. For your singing.
+N: And the bell rings. And it doesn't stop.
+N: That was enough for the bread. And the bakery. And the whole street.
+N: Grandma gives him one small roll.
+R: And the rest?
+S: Keep the change.
+N: Now it's your turn. Pay me with one kind word.

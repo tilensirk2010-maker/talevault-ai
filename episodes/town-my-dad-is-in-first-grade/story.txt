@@ -1,0 +1,17 @@
+N: In this town, the kids go to work and the parents go to school.
+N: My dad is in first grade. For the sixth time.
+N: Mom is great. She has a gold star in reading. Mister Hill threw a banana. He is in the corner.
+N: But my dad can't do two plus two.
+N: So every evening, I come home from the office, and we do his homework.
+N: Dad. You have two apples. I give you two more. What do you have?
+D: A pie?
+N: His teacher calls me. She is eight.
+T: He is a nice boy. But he will never see second grade.
+N: That night, there is light in the kitchen.
+N: Dad is writing. Fast. It's all my work from the office. And all of it is right.
+N: Then he takes his own homework. Two plus two. And he writes, five.
+N: And then I understand. In second grade, you do your homework alone.
+N: So, Dad. What is two plus two?
+D: Five?
+N: Wrong. Let's try again.
+N: Which grade are your parents in? Comment a number.

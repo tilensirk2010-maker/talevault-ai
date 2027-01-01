@@ -1,0 +1,2 @@
+# V=film te.sh out times...   (always a new folder, nothing is deleted)
+cd "$(dirname "$0")"; o=$PWD/$V/t_$1_$(date +%s); L0=$PWD/$V/$1.jpg; shift; mkdir -p $o; A=("$@"); for j in 0 1 2 3; do L=""; for((i=j;i<${#A[@]};i+=4)); do L="$L ${A[i]}"; done; [ -n "$L" ] && (timeout 100 node lv.js $o/w$j $L > $o/$j.log 2>&1; k=$j; for f in $o/w$j/*.jpg; do cp $f $o/$(printf %03d $k).jpg; k=$((k+4)); done) & done; wait; cat $o/*.log | head -${N:-8}; ffmpeg -v error -y -pattern_type glob -i "$o/*.jpg" -vf "scale=${SZ:-300}:-1,tile=${C:-6x2}" -frames:v 1 $L0
