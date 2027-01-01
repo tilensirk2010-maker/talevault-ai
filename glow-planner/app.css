@@ -134,3 +134,12 @@ dialog{width:min(420px,calc(100vw - 24px));border:1px solid var(--a);border-radi
 @media(max-width:700px){#jl{grid-area:3/1/4/3}#jr{grid-area:4/1/5/3}#nav button{font-size:12px;padding-inline:0}}
 @media(min-width:1200px) and (max-width:1699px){#p-today .five{gap:3px}#p-today .five button{font-size:12px;padding-inline:0;letter-spacing:-.02em}}
 @media(min-width:1200px) and (max-width:1420px){#p-today .five button{font-size:11px}#c-check{padding-inline:9px!important}}
+
+/* Studio page */
+#p-studio>section{grid-column:span 4;display:flex;flex-direction:column}#c-scripts{--x:60%}#c-posts{--x:100%}.stl{flex:1;overflow-y:auto;margin-top:8px;scrollbar-width:thin}.seg{gap:6px}.seg .chip,.idea .chip{border-style:solid}.seg .chip[aria-pressed=true],.idea .chip[aria-pressed=true]{background:var(--a);color:var(--on);font-weight:700;border-color:transparent}
+.idea{padding:9px 0}.idea p{flex:1;overflow-wrap:anywhere;line-height:1.35}.idea small{display:block;margin-top:3px}.idea .chip{flex:none;font-size:14px;padding:0 11px}.idea.hot p{font-weight:600}
+#scripts button{display:block;width:100%;text-align:start;padding:9px 2px;border-bottom:1px solid var(--line)}#scripts small{display:block}#scripts button:hover{color:var(--a)}
+#posts h3{margin:14px 0 2px;font-size:15px;color:var(--a);text-transform:capitalize}#posts h3:first-child{margin-top:4px}.po{display:flex;gap:10px;align-items:baseline;padding:6px 0}.po span{flex:1;line-height:1.3}.po small{flex:none}.po.gone{color:var(--soft)}
+#rdlg{width:min(640px,calc(100vw - 24px))}#rdlg h2{font-size:20px}#r-b{white-space:pre-wrap;line-height:1.6;font-size:17px;max-height:66vh;overflow:auto;background:var(--well);border-radius:12px;padding:14px 16px}
+@media(min-width:1200px){#p-studio{height:calc(100dvh - 88px);padding-bottom:12px}#p-studio>section{min-height:0}}@media(min-width:1200px) and (max-height:800px){#p-studio{height:calc(100dvh - 72px)}}
+@media(max-width:1199px){.stl{max-height:440px}}@media(min-width:701px) and (max-width:1199px){#p-studio>section{grid-column:span 6}#p-studio>#c-posts{grid-column:1/-1}}@media(max-width:700px){#nav button{font-size:11px}}

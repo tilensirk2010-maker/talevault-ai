@@ -60,6 +60,8 @@ Every rule the user gave, once, as it is valid now. **If another file or an old 
 
 ## Plan and numbers
 - Plan changes: change `planner/videos.json` and `glow-planner/videos.json` (the same) and update both pages.
+- Team of agents (the user, Jan 1): `.claude/agents/`: idea-scout, script-writer, script-checker, numbers-reader. Use them when the user asks for ideas, a script or the team. Order: scout, checker, the user chooses, writer, checker, the user says yes. They never upload, post or spend.
+- Glow planner, page Studio: ideas with "Make it" are the user's choice of what comes next (a script still needs their yes).
 - Save all Studio numbers in `channel/video-numbers.md`. At 15 videos: compare, lessons into this page, tell the user and use them in new videos (Dec 28).
 
 ## Checklist for a new script (one list made from five old ones)
