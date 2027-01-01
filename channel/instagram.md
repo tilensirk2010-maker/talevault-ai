@@ -34,7 +34,7 @@ Each video goes on YouTube first, on Instagram the same day later or a day after
 | Jan 4 | 15:55 Storm | 21:10 Tent 1 [P: TENT or OUTSIDE] |
 | Jan 5 | 15:05 Giant egg | evening Tent 2 [P] |
 | Jan 6 | 16:40 Snow globe | evening Tent 3 [P] |
-| Jan 7 | 15:35 Last leaf [P: LEAF or SOUP] | evening Tent 4 [P] |
+| Jan 7 | 15:35 Pause When The Egg Lands (in place of Last leaf, Jan 1) | evening Tent 4 [P] |
 | Jan 8 | 14:45 Snowman | evening Tent 5 |
 | Jan 9 | 13:25 Wilma | 19:15 Cake [P: DOG, DAD, SISTER or GRANDMA] |
 | Jan 10 | 14:10 Gravity [P: HOLD or FLY] | 19:30 Duck |

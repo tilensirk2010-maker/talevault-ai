@@ -145,4 +145,4 @@ The Last Dragon, four parts (`last-dragon`, yes on Dec 29, reminders set, upload
 - Thumbnail: `thumbnails/set` (resumable, `X-Upload-Content-Type image/jpeg` and length). Jan 1, 10:52: still 403, the channel's phone number is not verified.
 - Jan 1: Santa J3nizOU8gBs (16:40), Stolen crown WNVN4dQ9Qec (20:15) uploaded 10:51 and scheduled.
 
-**Swap (Jan 1, yes from the user):** `pause-the-egg` goes up on YouTube Tue Jan 5, 16:12, in place of `last-leaf`, which moves to Sun Feb 7, 16:12 (day in February chosen by us). The leaf's Instagram (Jan 7, 15:35) and TikTok (Jan 8, 21:15) places must change too, because it would not be on YouTube yet: the user is asked.
+**Swap (Jan 1, yes from the user):** `pause-the-egg` goes up on YouTube Tue Jan 5, 16:12, in place of `last-leaf`, which moves to Sun Feb 7, 16:12 (day in February chosen by us). The leaf's Instagram (Jan 7, 15:35) and TikTok (Jan 8, 21:15) places go to the egg game (yes from the user on Jan 1). New Instagram and TikTok dates for the leaf, after Feb 7, are open; its captions are in `last-leaf/instagram-tiktok.json`.
