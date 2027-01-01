@@ -72,3 +72,4 @@ Skip rate: lower is better. The curves are read by eye.
 - Comments on Pause At Midnight: nearly all tell what they got (puppy, "all 8"). The user answers most themselves; on Jan 1 we answered three (Ugza_aU, Ugz7Ethes, UgyRyDm).
 - Viewer feedback, Pause At Midnight, Jan 1: "The 7 look like 1": in the next clock or number game make the digits clearer.
 - Pause At Midnight, 12:38: 13 comments in the list, two not answered by us yet (texts given to the user, quota was out at 12:37 after two uploads).
+- Pause At Midnight, Jan 1 afternoon, from the user: about 6,000 views on YouTube. Two more pause games made because of it (`pause-the-egg`, `pause-the-star`).
