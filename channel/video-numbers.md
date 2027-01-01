@@ -67,3 +67,6 @@ Skip rate: lower is better. The curves are read by eye.
 - **Winners against loser (Dec 31, screenshots):** left at 0:07: Robot 58%, Mom 52%, Lie 43%, Socks 27%. Socks also has the worst skip rate of the five. Socks says the answer in its first line ("Your washing machine does not eat your socks. Doris takes them."); Robot opens a plan that can go wrong ("make me rich by morning, and don't ask me anything"). This fits the "cool or why" test. Not everything fits: Mom held well and still stopped at 175 views, so there is also luck or something we do not see.
 
 - Told the user on Dec 31: wanted from Instagram around Jan 2: skip rate + curve screenshots of Last Words and Toys (the rest we read ourselves).
+
+- **YouTube through the connection, Jan 1 09:04 (views / likes / comments):** 25 subscribers (16 a day before), 16,183 channel views. **Pause At Midnight 3,824 / 145 / 20 (21 h old: our best Short by far, 3.8% likes)**; Sleeping Giant 2,435 / 15; Last Words 1,051 / 15 (18 h); Toys 365 / 10 (15 h); Scary House 117 / 7. New Year helps the pause game, so the next pause game (the key) is the real test.
+- Comments on Pause At Midnight: nearly all tell what they got (puppy, "all 8"). The user answers most themselves; on Jan 1 we answered three (Ugza_aU, Ugz7Ethes, UgyRyDm).
