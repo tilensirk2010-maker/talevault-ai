@@ -1,0 +1,13 @@
+N .12|Green. It was Leo. The boy who laughs every time I talk.
+N .3|So why was Leo thinking about me?
+N .4|At lunch, my eyes glowed again. Leo was looking at his soup.
+N .35|On the bus, they glowed again. Leo was not on the bus.
+N .35|In the bath, they glowed so bright, the water turned green.
+N .45|So the next day, I asked him.
+N .3|Were you thinking about me?
+N .3|And his eyes glowed.
+L .3|Only because you're thinking about me.
+N .5|Fine. But somebody else thinks about me too.
+N .4|That night, my eyes glowed in the dark. Mom was asleep. Dad was asleep. The dog was asleep.
+N .5|Then I heard it. Something under my bed was thinking about me.
+N .7|Who is under Nora's bed? Comment one word.

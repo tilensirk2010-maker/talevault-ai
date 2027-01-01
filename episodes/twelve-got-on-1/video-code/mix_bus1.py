@@ -1,0 +1,11 @@
+from mlib import *
+X=Mix('bus1');X.voice();S,E,wd,D=X.S,X.E,X.wd,X.D;K=Kit(X,13)
+C=[(60,64,67),(65,69,72),(62,65,69),(67,71,74)];B=[36,41,38,43];L=[72,76,79,76,77,0,74,0,72,76,79,84,79,0,0,0];BB=lambda a,b,g=1,bp=124:K.band(a,b,C,L,B,bp,g,'bell')
+eng=lambda a,b,g=.2:K.fx(nz(b-a,40,220,int(a*3))*(1+.3*np.sin(2*pi*9*q_(b-a))),a,g)
+BB(.1,S(2)-.2);eng(0,S(1)+.2,.3);K.fx(bell(84,.6),wd(1,'twelve'),.12);K.fx(bell(79,.6),wd(1,'eleven'),.12);K.fx(nz(.4,300,3000,4)*bump(int(.4*SR)),S(1)+.3,.3)
+BB(S(2)-.1,S(5)-.3,.9,120);[K.fx(bell(88,.3),wd(2,'light')-.6+i*.1,.05) for i in range(14)];K.fx(stab((48,51,54),.5),wd(3,'not')-.1,.2);K.fx(nz(.5,1500,6000,2)*bump(int(.5*SR)),wd(4,'asleep')-.1,.1)
+BB(S(5)-.1,S(8)-.3,.85,124);[K.fx(tick(1500+i*120,70),wd(5,'count')+.1+i*.22,.2) for i in range(4)];K.low([64,60],wd(6,'eleven')+.3,.15,.08,.4)
+K.pad(S(8),S(9),(48,52,55),.05);K.low([67,64,60],E(8)-.2,.2,.08,.8)
+r0=E(9)+.2;K.rumble(S(9),E(9)+.3,.2);K.fx(whoosh(.6,5,300,3000),E(9),.35);K.tk(r0,S(10),.5,.14);K.steps(r0,S(10)-.2,.25,.12);K.pad(r0,S(11),(48,52,55),.04)
+r1=E(10)+.2;K.tk(r1,S(11),.5,.14);K.steps(r1,S(11)-.2,.25,.12);K.fx(stab((45,51,57),.6),S(11)-.05,.25);BB(S(11)+.3,D-.5,.85,124)
+X.out(float(sys.argv[1]),mg=.5,fg=.45,dk=.36)

@@ -26,6 +26,7 @@ function drawFace(n,blink){const c=document.createElement('canvas');c.width=c.he
  determined(){E();brow(92,72);line([98,182,158,178],11)},
  think(){E(13,18,106);brow(80,66);line([112,186,150,178],10)},
  talk(){E();brow(74,78);open(20,16,186)},
+ sleep(){g.lineWidth=9;g.strokeStyle='#221814';for(const x of[84,172]){g.beginPath();g.arc(x,104,16,.2*Math.PI,.8*Math.PI);g.stroke()}line([114,186,142,186],9)},
  soft(){E();brow(68,78);line([104,178,128,194,152,178],9);blush()}})[n]();
  const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;t.anisotropy=4;return new T.MeshStandardMaterial({map:t,transparent:true,roughness:.8,polygonOffset:true,polygonOffsetFactor:-2})}
 const face=(n,b)=>F[n+(b?1:0)]??=drawFace(n,b);

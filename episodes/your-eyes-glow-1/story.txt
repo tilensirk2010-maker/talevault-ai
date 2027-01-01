@@ -1,0 +1,12 @@
+N .12|In this town, when somebody thinks about you, your eyes glow.
+N .3|Today my eyes glowed in class. But everybody was looking at the board.
+N .4|You see, glowing eyes are normal here.
+N .3|Mom's eyes glow every time I'm late.
+N .3|Our dog glows all day. Everybody loves him.
+N .4|Mine never glow. I'm Nora. I sit in the back.
+N .4|So today, I watched everybody. Four kids. All eyes on the board.
+N .3|Then my eyes glowed. For one second.
+N .4|Somebody in this class thinks about me. And I have to know who.
+N .5|Here is that second again. Watch the kids.
+N 4.4|Did you see it? Pause and look again.
+N .4|Comment the color of the shirt. Part two tells you if you're right.

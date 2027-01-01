@@ -1,0 +1,11 @@
+N .12|You said yes. And tonight, so did the town.
+N .3|Finn stood at the window with his second wish.
+F .3|I wish my brother was back. But a little nicer.
+N .4|Every light in town went on.
+N .35|And there I was. Four plates. Mom hugged me. Dad hugged me.
+N .3|Finn punched me in the arm.
+N .4|But something was different. I said thank you. I never say thank you.
+N .35|I gave Finn the last cookie. I never do that.
+N .3|The town made me nicer. Forever.
+N .5|But next week, it's my birthday. And now I get a wish too.
+N .6|What should I wish for? Comment one word.

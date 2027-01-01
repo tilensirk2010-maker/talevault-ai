@@ -1,0 +1,10 @@
+from mlib import *
+X=Mix('wish2');X.voice();S,E,wd,D=X.S,X.E,X.wd,X.D;K=Kit(X,16)
+C=[(60,64,67),(57,60,64),(65,69,72),(67,71,74)];B=[36,33,41,43];L=[79,0,76,0,77,76,74,0,72,0,74,76,72,0,0,0];BB=lambda a,b,g=1,bp=116:K.band(a,b,C,L,B,bp,g,'bell')
+on_=lambda t,g=.1:K.fx(tick(2400,90),t,g)
+[on_(wd(0,'town')-.8+i*.1) for i in range(12)];K.arp([72,76,79,84],wd(0,'yes'),.08,.12);K.pad(S(1),S(3),(45,52,57),.04);[on_(S(3)+i*.2) for i in range(12)];K.fx(boom(55,1),S(3)+.3,.4)
+BB(S(4)-.1,S(8)-.2,1,120);K.fx(nz(.3,2000,8000,2)*bump(int(.3*SR)),S(4)-.1,.3);K.fx(knock(5,400),wd(5,'punched'),1);K.fx(boom(90,.25),wd(5,'punched'),.4)
+K.arp([84,88],wd(6,'thank'),.1,.1);K.fx(stab((45,48,51),.4),wd(7,'never')-.1,.15)
+K.pad(S(8),E(8)+.3,(48,52,56),.05);K.arp([84,88,91,96,100],wd(8,'forever'),.09,.08);K.low([60,59],E(8)+.1,.2,.1,.4)
+BB(S(9)-.1,D-.5,.85,120);K.jingle(wd(9,'birthday'),wd(9,'birthday')+1,.03);K.arp([72,76,79,84],D-1.1,.1,.12)
+X.out(float(sys.argv[1]),mg=.5,fg=.45,dk=.36)

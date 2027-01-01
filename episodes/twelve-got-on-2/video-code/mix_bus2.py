@@ -1,0 +1,11 @@
+from mlib import *
+X=Mix('bus2');X.voice();S,E,wd,D=X.S,X.E,X.wd,X.D;K=Kit(X,14)
+C=[(57,60,64),(53,57,60),(55,59,62),(52,55,59)];B=[33,29,31,28];L=[76,0,72,0,74,0,71,0,72,0,69,0,71,0,0,0];BB=lambda a,b,g=1,bp=100:K.band(a,b,C,L,B,bp,g,'clar')
+BB(.1,S(4)-.2);K.fx(stab((57,60,64),.4),.05,.15);[K.fx(bell(67,.6),wd(1,w)-.05,.08) for w in('driver','teacher','me')];K.fx(nz(.2,2500,7000,1)*bump(int(.2*SR)),wd(2,'max')-.2,.2)
+K.fx(nz(.6,2000,6000,6)*bump(int(.6*SR)),wd(3,'wrote')-.1,.15);K.arp([72,76,79],wd(3,'friends'),.1,.1)
+eng=lambda a,b,g=.2:K.fx(nz(b-a,40,220,int(a*3))*(1+.3*np.sin(2*pi*9*q_(b-a))),a,g);eng(S(4)-.1,S(5),.35);K.pad(S(4),S(6),(45,52,57),.04)
+K.wind(S(5)-.2,S(9),.06);K.fx(tick(2000,80),wd(5,'light')-.2,.3);K.heart(S(5)+.3,S(6)+.5,.8,.35);K.arp([76,79,84],S(6)+.9,.1,.1)
+K.arp([72,76,79,84],S(7),.07,.12);K.pad(S(8),E(8),(45,48,52),.05);BB(S(9)-.1,S(10)-.1,.8,96)
+[K.fx(tick(1700 if i%2 else 1300,60),S(10)+i*.143,.2) for i in range(14)];K.fx(boom(50,1.4),S(11),.35);K.fx(stab((45,51,57),.8),S(11),.3);K.low([57,56,55],E(11)+.1,.2,.1,.6)
+K.heart(S(12),D-.3,.65,.28);K.wind(S(12),D,.1);K.fx(stab((45,48,51),.7),wd(12,'thirteen')+.05,.25)
+X.out(float(sys.argv[1]),mg=.5,fg=.45,dk=.36)

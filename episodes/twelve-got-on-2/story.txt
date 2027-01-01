@@ -1,0 +1,13 @@
+N .12|Orange. The kid in orange. But nobody remembers a kid in orange.
+N .3|Not the driver. Not the teacher. Not even me.
+N .4|But in my bag, there were two sandwiches. One said, for Max.
+N .35|I don't know a Max. But on my seat, somebody wrote, Sam and Max. Best friends.
+N .45|So after school, I stayed on the bus. All the way to the end.
+N .4|In the dark bus garage, one seat light was still on.
+N .3|And there he was. Orange cap.
+M .3|Sam! You came back!
+M .3|The bus forgot me. And when the bus forgets you, everybody does.
+N .45|So I took his hand. Max, you're coming home.
+N .5|The lights blinked. The bus counted us.
+N .3|Thirteen.
+N .5|But there were only two of us. Who is number thirteen? Comment one word.

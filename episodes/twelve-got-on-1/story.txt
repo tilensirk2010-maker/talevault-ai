@@ -1,0 +1,12 @@
+N .12|In this town, the school bus is never wrong.
+N .3|Today, twelve of us got on. Eleven got off. And the driver says nobody is missing.
+N .4|You see, the bus counts us. Every seat has a light.
+N .3|If one kid is missing, the bus does not move.
+N .3|Once, it waited three hours for Timmy. He fell asleep.
+N .4|I'm Sam. I always count too. Just in case.
+N .4|This morning, I counted twelve. At school, I counted eleven.
+N .3|The bus said, all here. The teacher said, all here.
+N .4|But the seat next to me was empty. And I don't know why that makes me sad.
+N .5|Here is this morning again. Count with me.
+N 6.6|Now count who gets off.
+N 5.6|Who is missing? Comment the color. Part two tells you who.

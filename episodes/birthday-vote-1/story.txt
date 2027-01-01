@@ -1,0 +1,12 @@
+N .12|In this town, your birthday wish comes true only if the whole town says yes.
+N .3|My little brother wished that I would disappear. The town said yes. And I'm still here.
+N .4|You see, the town votes with porch lights. On means yes.
+N .3|Last year, Mia wished for a pony. Three lights. No pony.
+N .3|Grandpa Joe wished for new teeth. Every light went on.
+N .4|Then my brother Finn turned six. He blew out the candles and said it out loud.
+F .3|I wish my brother would disappear!
+N .35|I laughed. Nobody votes for that. Then I looked outside.
+N .3|One light. Ten lights. The whole street.
+N .45|The next morning, Mom put three plates on the table. Not four.
+N .35|I shouted. Nobody heard me. Only Finn looked at me. And he was crying.
+N .5|Tonight, the town votes again. Should Finn get a second wish? Comment yes or no.
