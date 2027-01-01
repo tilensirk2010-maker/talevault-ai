@@ -37,7 +37,7 @@ Ideas for Jan 4 to 9, approved by the user on Dec 27 ("yeah this are good"). Scr
 10. The snow globe that looks like our street (scary), made as an endless loop: `snow-globe-loop`
 11. Two neighbours and one very tall fence (no talking, only sounds)
 12. How do they change the light on top of a tall tower? (explained)
-13. In this town, every leaf pays one dollar: `last-leaf` (funny, warm; script approved Dec 27; video finished; **the user said yes to Tuesday Jan 5, 16:12**, posted live by our own reminder. The second Short that day is meant to be tent Part 2, after the votes)
+13. In this town, every leaf pays one dollar: `last-leaf` (funny, warm; script approved Dec 27; video finished; **moved on Jan 1 to Sunday Feb 7, 16:12**; before: Tuesday Jan 5, 16:12, posted live by our own reminder. The second Short that day is meant to be tent Part 2, after the votes)
 14. Two dads, TENT or OUTSIDE: `two-dads` (scary vote; script approved Dec 27, made first)
 
 Snow globe loop: January 4 at 14:33 (user said yes on Dec 27).
@@ -144,3 +144,5 @@ The Last Dragon, four parts (`last-dragon`, yes on Dec 29, reminders set, upload
 - Upload: POST `https://www.googleapis.com/upload/youtube/v3/videos` `uploadType=resumable&part=snippet,status`, header `X-Upload-Content-Type: video/mp4`; status `privacyStatus private, publishAt <UTC>, selfDeclaredMadeForKids false, embeddable true, publicStatsViewable true, license youtube`; then `curl -X PUT -T file` to the `location`.
 - Thumbnail: `thumbnails/set` (resumable, `X-Upload-Content-Type image/jpeg` and length). Jan 1, 10:52: still 403, the channel's phone number is not verified.
 - Jan 1: Santa J3nizOU8gBs (16:40), Stolen crown WNVN4dQ9Qec (20:15) uploaded 10:51 and scheduled.
+
+**Swap (Jan 1, yes from the user):** `pause-the-egg` goes up on YouTube Tue Jan 5, 16:12, in place of `last-leaf`, which moves to Sun Feb 7, 16:12 (day in February chosen by us). The leaf's Instagram (Jan 7, 15:35) and TikTok (Jan 8, 21:15) places must change too, because it would not be on YouTube yet: the user is asked.
