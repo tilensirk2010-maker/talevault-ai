@@ -1,22 +1,14 @@
-# My channel
+# My channel (facts and research)
 
-- Channel name: Tale Vault, @TaleVault-newstorieseveryweek, ID UCQn9RUKllFCJi2gDm0AP8Kw, made 2026-12-26. Connected through Composio (account alias "Tale Vault"). Ask before every upload, change or publish.
-- Made for kids: the user chose "not made for kids" for every upload (2026-12-26). If a story is clearly aimed at young children, say so before uploading.
+**The rules are in `rules.md`. This file holds what we know and what we learned from other channels.**
+
+- Channel name: Tale Vault, @TaleVault-official, ID UCQn9RUKllFCJi2gDm0AP8Kw, made 2026-12-26. Connected through Composio (account alias "Tale Vault").
 - First channel: @Newstories-everyweek, 8 subscribers on 2026-12-25
 - Niche, in one line: short scripted stories with a twist, as vertical Shorts
 - Who watches (age, what they want from me): [not known yet, ask]
 - Usual video length: serial episodes 40 to 52 s; "In This Town" story 2:54
-- Upload days and time: about one a day since 2026-12-22 (three on 2026-12-25); no fixed time. Channel says "New stories every week."
 - Three channels like mine: @Alexfilms1725 (true history), @robloxcalypzi ("In This Town" stories, main model), @Bloxystory-w2y ("In This Town" Shorts), @BorkyYT (Roblox "what if" stories), @Giangiu-Eng (3D "what if" stories with clever twists), @Crovvle ("In this world" mysteries), @stickpsy101 (40-second stick figure Shorts), @tyc3xmegashorts (big-picture "In this town" stories), @AshFilmsYT (long 25 to 39 minute town stories)
-- What my best video so far did right: too early to say (21 channel views in all)
-
-## Plan (decided by the user on 2026-12-26)
-
-- Now: Shorts only.
-- The user wants the Shorts to not look mass produced: every Short gets its own storyteller, music, caption style and joke format, and goes out at a different time (one in the afternoon, one in the evening, never the same minute).
-- **Since Jan 1, 2027: schedule the day's videos every morning (see `episodes/posting-plan.md`, "Upload rules").** Old rule until then: do not use YouTube's schedule for new videos. Show the user the video first, then upload it as public at the planned time (set a reminder for that time, and keep the video file somewhere it will still exist then). The videos already scheduled for Dec 26-30, 2026 stay scheduled.
-- After YouTube is connected and about 30 Shorts are uploaded: remind the user to make a long video. Start with about 5 minutes.
-- Long story ideas: "I'm The Only Kid In My Town With A Shadow", "Everyone In My Town Forgets Me At Midnight", "I'm The Only One In My Town Who Can Hear The Clock".
+- Numbers of every video: `video-numbers.md`
 
 ## Formats
 
@@ -150,7 +142,7 @@ Do not use, or not proven:
 
 ## Our own numbers: keep people from scrolling away (the user asked on 2026-12-27 to remember this)
 
-READ THIS BEFORE EVERY NEW SCRIPT. Goal: people stop, stay, and do not swipe away.
+Goal: people stop, stay, and do not swipe away.
 
 What we saw on 2026-12-27, about 20:00 (Nova Gorica), from the user's YouTube Studio picture and public numbers:
 
@@ -205,42 +197,7 @@ What we saw on 2026-12-27, about 20:00 (Nova Gorica), from the user's YouTube St
 - What works in our engine: cartoon and Roblox style, machines, places, weather.
 - The computer voice did not fit a realistic film. For such videos use sounds and text only, or let the user hear a 5-second voice test first.
 
-For every new Short:
-
-1. The strangest thing is big in the first picture, and the first sentence says it. No hello, no slow start.
-2. A question opens in the first 3 seconds, and the answer comes only at the end.
-3. Something new to see or hear for every phrase. Cut each sentence that does not move the story.
-4. The last line comes fast and leads back to the start when it fits. No long ending.
-5. Measure against Mom: aim for more than 77% average viewed on a Short of about 45 seconds. Longer ones will be lower, so compare only similar lengths.
-6. When Studio shows a second where many people leave, write it here and do not repeat that mistake.
-
-## TaleVault recipe (the user asked for videos built from all the channels they send)
-
-Use this for every new script, with our own stories:
-
-1. First line: the strange rule or claim, in one breath (Calypzi, GianGiu, BorkyYT). Right after it, a personal problem and an open question (Crovvle).
-2. Four or five quick jokes about how people live with the rule (BorkyYT).
-3. One friend, pet or family member the hero cares about (Calypzi, Bloxystory).
-4. Plant one small thing early that looks like a joke. It decides the ending (GianGiu, BorkyYT, Crovvle).
-5. Ask what the viewer is thinking, then answer it (GianGiu).
-6. True stories: open on one absurd fact and stay deadpan (Alexfilms).
-0. Before all of it: the four checks in the lessons above (idea, first picture with the sound off, length, recipe).
-7. The last line changes what the story meant, or is a short dry joke. No like or subscribe ask.
-8. 0:55 to 2:20 long, a new picture for each phrase, one-word captions, titles that say the rule.
-9. When it fits, let the last line lead back into the first, so the video loops (StickPsy101).
-10. Now and then make a quick one: 30 to 45 seconds, one small moment everybody knows (StickPsy101).
-11. The first picture must be huge and clear with the sound off. A gesture from early on comes back at the end with a new meaning (MEGASHORTS).
-12. Reuse a side character across stories, so it feels like one town (MEGASHORTS). Ours: Nina's grandma.
-13. For longer videos (4 minutes or more): after the rule, tease three or four wild moments that are coming, start with "It all started with a ...", and use a countdown. At the end, explain the clues and say what happened to everybody (AshFilms).
-14. Use exact funny numbers instead of "many" or "a lot" (AshFilms).
-
-## Rules from the user (Dec 26, 2026)
-
-- NEVER write in any video description that the voices are made with AI, on any video, old or new (the user said it twice, Dec 26 and 27).
-- Also leave out "The pictures were made with code, with the help of Claude (AI)" (Dec 27). Only the scary house video says it was made with Claude, because the user asked for that.
-- Exactly 2 Shorts a day. A long video may go between them as a third. Scheduled on YouTube every morning for the same day (since Jan 1, 2027).
-- Show every new video to the user before it goes public.
-- New videos end with one short spoken line that asks for a one-word comment.
+The checklist for a new script is in `rules.md`.
 
 ## Reel "7 new channels exploding in their first 30 days" (DfhMBt3tQ0Z, watched Dec 29)
 
