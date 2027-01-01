@@ -280,3 +280,15 @@ Our version: `episodes/lord-blair-video-call`. Own heroes and words, plus a cloc
 - This does not fight with "result first": show a strange result, but keep the reason secret ("I'm flying over my town, because I said: I'm fine").
 - Our own lines (our opinion): strong are Sleeping Giant, Every Lie, Balloon, Four Came Out, Elevator, Who Turns On The Lights, Wilma. Weak: Scary House ("This is a scary story. And this is how it started"; 92 views in 13 h, one case, no proof). The goated intro is also weak by this test, but the user decided it stays.
 - Also good to copy as a shape: two pictures side by side with their numbers in the first 3 seconds; the same place and two friends all the way through; the end cuts straight back to the start (loop).
+
+## Learned from "Why My Shorts Got Stuck at 1K Views (Then One Hit 113,000)" (TheDailyScroll, azYE67wWXDs, 5:02, 82K views; watched Jan 1, 2027 via transcript)
+
+One creator, 38 Shorts, his own numbers, one video has 42% of his views: a hint, not proof. His format is close to ours (block people, "in this town").
+1. Make something only you can make (not clips). We do.
+2. Use a feeling everybody knows, about the VIEWER, not about your town. Test: tell it to a friend; "that happened to me" = good. (Wrong answer in class: 28K.)
+3. Give the viewer something to do and make the like part of the story ("every like keeps a light on" 22K; "double tap" got 1 like per 6 views). Fits our Pause At Midnight (3,824 views, 145 likes, our best). Do NOT copy his like/follow rules; invent our own.
+4. First 5 seconds: two things that can't both be true (babysitter calls: "I'm late", but she is already in the kitchen): 113K vs 6K for an 8-second start. Title asks the question, does not explain.
+5. Don't answer the question at the end: people go to the comments to guess and ask for part 2.
+- Graphics did not matter: a pretty city 2,200 views, a simple growing house 32,000.
+- Same recipe next day: 1,200. Nothing is a promise.
+Our four new town films against test 4: name ("Nobody ever says mine. But every night at nine, I get one dollar.") and inch ("taller than my mom. Now I live in her shoe.") pass well; look back ("Mine started on Tuesday.") passes; chimney is funny but has no contradiction. Tests 3 and 5 are where we are weakest: most of our stories answer everything.
