@@ -149,7 +149,7 @@ The Last Dragon, four parts (`last-dragon`, yes on Dec 29, reminders set, upload
 
 **Two-part town videos (days: yes from the user on Jan 1), YouTube:**
 
-- Mon Feb 1, 15:55: `twelve-got-on-1`
+- Mon Feb 1, 19:40: `twelve-got-on-1`
 - Wed Feb 3, 20:05: `twelve-got-on-2`
 - Thu Feb 4, 16:40: `your-eyes-glow-1`
 - Sat Feb 6, 17:15: `your-eyes-glow-2`
