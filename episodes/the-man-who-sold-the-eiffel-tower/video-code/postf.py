@@ -22,4 +22,4 @@ if __name__=='__main__':
   import glob,os
   n,w=sys.argv[1],int(sys.argv[2]);os.makedirs(n+'/fj',exist_ok=True)
   for i,f in enumerate(sorted(glob.glob(n+'/fr/*.png'))):
-    if i%4==w:go(f,n+'/fj/'+os.path.basename(f)[:-3]+'jpg',3+i%3)
+    if i%4==w and not os.path.exists(n+'/fj/'+os.path.basename(f)[:-3]+'jpg'):go(f,n+'/fj/'+os.path.basename(f)[:-3]+'jpg',3+i%3)

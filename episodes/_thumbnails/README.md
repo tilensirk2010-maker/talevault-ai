@@ -24,6 +24,7 @@ Right after an upload put it on with `thumbnails/set` (steps in `episodes/postin
 | balloon | secrets-are-balloons (made with a copy of its `film.js`) |
 | hat | town-on-a-giant-hat |
 | inside | town-inside-this-video (made with `video-code/vid_th.js`) |
+| eiffel | the-man-who-sold-the-eiffel-tower (made with `video-code/th.js`) |
 | light | town-one-light-must-stay-on (made with `video-code/lit_th.js`) |
 | drag1, drag2, drag3, drag4 | last-dragon, parts 1 to 4 (made with `video-code/th.js` there, TikTok size is a crop) |
 

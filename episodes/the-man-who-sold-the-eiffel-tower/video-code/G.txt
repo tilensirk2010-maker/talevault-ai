@@ -1,0 +1,53 @@
+N 0.12|This man just sold the Eiffel Tower.
+N 0.15|It is not his.
+N 0.3|So the story goes.
+N 0.12|Paris nineteen twenty five.
+N 0.28|Victor Lustig opens a newspaper.
+N 0.2|The tower is old, and keeping it costs a fortune.
+N 0.22|Most people read that and think: how sad.
+N 0.25|Victor reads it and thinks: how much?
+N 0.4|He needs three things.
+N 0.12|A fancy hotel.
+N 0.12|Fake government paper.
+N 0.15|And a very serious face.
+N 0.4|He invites men who buy old metal.
+N 0.15|Gentlemen. The tower is coming down.
+N 0.15|Seven thousand tons of iron. For sale.
+N 0.15|But shh... It's a secret.
+N 0.2|Of course it's a secret.
+N 0.12|The tower doesn't know yet either.
+N 0.5|One buyer is named André Poisson.
+N 0.15|In French, that means fish.
+N 0.25|And the fish smells something.
+N 0.12|Why the secret?
+N 0.1|Why the hurry?
+N 0.35|One more question, and Victor goes to prison.
+N 0.2|So he does something crazy.
+N 0.2|He asks for a bribe.
+N 0.45|And the fish... relaxes.
+N 0.15|Ah! He wants a bribe?
+N 0.08|Then he really IS from the government.
+N 0.15|He pays.
+N 0.45|Victor takes a train to Austria, and waits for the police.
+N 0.35|Nobody comes.
+N 0.45|The fish is too ashamed to tell anyone.
+N 0.35|So Victor goes back, and tries to sell it again!
+N 0.15|But this buyer is not a fish.
+N 0.12|Victor has to run.
+N 0.4|Ten years later, New York.
+N 0.12|They catch him for printing fake money.
+N 0.25|He ties bedsheets together, and climbs out of the jail window.
+N 0.15|People stop and stare.
+N 0.25|So he takes out a rag, and cleans the windows.
+N 0.12|All the way down.
+N 0.35|Four weeks later, they had him again.
+N 0.5|But here is the strange part.
+N 0.15|We looked for proof that he ever sold the tower.
+N 0.25|The oldest telling we found is a book from nineteen sixty one.
+N 0.25|He was already dead.
+N 0.45|So who told this story first?
+N 0.35|Maybe... Victor.
+N 0.35|Maybe he never sold the tower.
+N 0.15|Maybe he only sold the story.
+N 0.3|And you just bought it.
+N 0.4|True, or trick? One word.

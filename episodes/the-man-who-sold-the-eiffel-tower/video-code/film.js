@@ -54,4 +54,4 @@ window.frame=(t)=>{const st=Math.round(t*12),j=(k,a)=>Math.sin(st*12.9898+k*78.2
   const hx=lp(0,412,ox);$('h3').innerHTML=g(`translate(0,${ny}) rotate(${nr} 540 575)`,fing(540-hx,560,1))+g(`translate(0,${ny}) rotate(${nr} 540 575)`,fing(540+hx,560,-1))}
  // ---- caption, one word at a time
  let h='';TL.L.forEach((l,i)=>{if(i==3||t<l.s||t>l.e+.12)return;let k=0;l.w.forEach((w,n)=>{if(t>=w[1]-.03)k=n});const w=l.w[k],s=/sold/i.test(w[0]),z=lp(1.25,1,cl((t-w[1]+.03)/.09));h=strip(i<2?430:i==2?720:540,1480,(k%2?1.6:-1.6),z,w[0],`padding:6px 38px 12px;font-size:${s?170:138}px;letter-spacing:1px;`+(s?'background:#e0261c;color:#fffdf6':''))});$('cap').innerHTML=h;
-};sd=11;const torn2=torn(-40,1120,1830,26),torn3=torn(-40,1120,1856,20);window.ready=1;
+};sd=11;const torn2=torn(-40,1120,1830,26),torn3=torn(-40,1120,1856,20);window.ready0=1;

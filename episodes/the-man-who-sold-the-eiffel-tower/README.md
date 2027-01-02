@@ -1,5 +1,5 @@
 # The man who sold the Eiffel Tower
-Jan 2, 2027. The user: "I like news collage" (reel DhsmIQUn0WU), then "yes write the script and make the picture". Script and picture: yes ("Yes", Jan 2). Opening (first 10 s, 12 pictures a second like cut paper) sent with two voices: A = am_eric (clearest), B = bm_daniel (British). **Waiting for: opening OK? which voice?** Nothing posted, no day yet. `video-code/`: `rend.sh A`, then `snd_op.py A`.
+Jan 2, 2027. The user: "I like news collage" (reel DhsmIQUn0WU), then "yes write the script and make the picture". Script and picture: yes ("Yes", Jan 2). Opening (first 10 s, 12 pictures a second like cut paper) sent with two voices: A = am_eric (clearest), B = bm_daniel (British). Both voices were refused, see "Voice". Nothing posted, no day yet. `video-code/`: `rend.sh A`, then `snd_op.py A`.
 - Look: news collage. Black and white paper people with a cut-out edge, dots like old print, torn paper. **Hidden rule: only what is a lie is red** (SOLD tag, fake paper, his tie). Plan for the last lines: the whole tower, then the whole picture turns red.
 - `picture-code/`: `node pic.js`, then `python3 post.py` -> `pic.jpg` (run in a scratch folder).
 ## Facts (checked by web search on Jan 2; the pages themselves could not be opened)
@@ -10,4 +10,7 @@ Jan 2, 2027. The user: "I like news collage" (reel DhsmIQUn0WU), then "yes write
 - Invented by us: all spoken lines, "how much?", the newspaper on the picture, his look.
 ## Voice
 - Jan 2, the user: "video is ok but I dont like any voice" (the two free ones). The opening picture is OK.
-- Four ElevenLabs voices through Composio sent (4 cents): 1 = Callum N2lVS1w4EtoT3dr4eOWO, 2 = George JBFqnCBsd6RMkjVDRZzb, 3 = Liam TX3LPaxmHKxFdv7VOQHJ, 4 = Brian nPczCjzI2devNBz1zQrb (stability .4, similarity .8, style .35). Waiting for the choice. Whole script: about 15 to 20 cents.
+- Four ElevenLabs voices through Composio sent (4 cents): 1 = Callum N2lVS1w4EtoT3dr4eOWO, 2 = George JBFqnCBsd6RMkjVDRZzb, 3 = Liam TX3LPaxmHKxFdv7VOQHJ, 4 = Brian nPczCjzI2devNBz1zQrb (stability .4, similarity .8, style .35). **The user chose 2 = George ("I like voice 2", Jan 2).** One storyteller for all lines. Now: whole film.
+## Whole film (Jan 2, evening)
+1:43, 1237 pictures at 12 a second, George, 12 cents for the voice. `SC/out/TaleVault - The Man Who Sold The Eiffel Tower.mp4`. Thumbnail `_thumbnails/eiffel.jpg` ("SOLD?"), TikTok `tiktok/eiffel.jpg`, `description.txt`. Searched again on Jan 2: every source that looks at it names the 1961 book as the oldest known telling.
+Code: page = `film.js` (opening) + `film2.js` (45 scenes), joined as `film.js.full`; `rendG.sh`, `snd_G.py`. **Waiting for: film OK? then a day.**
