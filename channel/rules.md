@@ -22,6 +22,7 @@ Every rule the user gave, once, as it is valid now. **If another file or an old 
 - New videos end with one short spoken line that asks for a one-word comment (Dec 26).
 - True stories: checked facts only; say what is invented.
 - Pause games: big clear digits (viewer, Jan 1).
+- "In this town" videos should be more like Sleeping Giant (the user, Jan 2). Our reading: one huge impossible thing that you see in the first picture; the town lives on it, in it or under it; one rule, and if you break it the WHOLE town is in danger; three quick funny examples; the hero is bad at exactly this rule; the big thing moves; the rule turns out to be understood wrong; about 70 s and about 36 shots, warm movie light, one caption word at a time. Each still gets its own story, twist, voice and music.
 - After about 30 Shorts on the channel: remind the user to make a long video, about 5 minutes (Dec 26).
 - The dark intro of the goated films stays (Dec 28).
 

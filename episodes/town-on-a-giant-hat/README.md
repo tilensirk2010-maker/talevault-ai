@@ -1,0 +1,2 @@
+# The town on a giant hat (script, waiting for the user's yes)
+Asked for on Jan 2, 2027: "In this town videos are good but make them more like a slepping giant one". A big version of The Tallest Hat Wins. Everything is invented. Plan: about 70 s, 36 or more different shots, the look of `episodes/sleeping-giant/` (warm movie light, one caption word at a time), but its own hero, voice and music. First picture: the whole town on the brim of the hat, above the clouds, with the man's face below.
