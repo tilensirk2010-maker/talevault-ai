@@ -12,3 +12,4 @@
 - Mistake to remember: `Vector3.copy(color)` gives NaN and the whole picture turns black. Use `.set(c.r, c.g, c.b)`.
 
 Uploaded Jan 2, 2027, 09:08, private with publishAt: `ion5pHgyjVk`, public at 18:30.
+- Thumbnail (Jan 2, third version, asked for by the user): a close face from the people of the second long film (`gate` project, person "mara"), white eyes, half in the lamp light. `video-code/thumb_face.js` runs in the folder of "How Many People Are Left?", `thumb_words.js` puts the words on.
