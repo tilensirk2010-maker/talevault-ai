@@ -12,4 +12,5 @@
 - Upload: POST `https://www.googleapis.com/upload/youtube/v3/videos` `uploadType=resumable&part=snippet,status`, header `X-Upload-Content-Type: video/mp4`; status `privacyStatus private, publishAt <UTC>, selfDeclaredMadeForKids false, embeddable true, publicStatsViewable true, license youtube`; then `curl -X PUT -T file` to the `location`.
 - Thumbnail: `thumbnails/set` (resumable, `X-Upload-Content-Type image/jpeg` and length). Jan 1, 10:52: still 403, the channel's phone number is not verified.
 - Jan 1: Santa J3nizOU8gBs (16:40), Stolen crown WNVN4dQ9Qec (20:15) uploaded 10:51 and scheduled.
+- Jan 2: Storm bydKt0kHdhE (15:50), long film ion5pHgyjVk (18:30), Crown answer oQwpGGlmINA (21:10) uploaded 09:08 and scheduled. Thumbnail still 403.
 - **When switching a video to public (PUT part=status), always send also `"embeddable":true,"publicStatsViewable":true,"license":"youtube"`**: what is left out is reset to false.

@@ -8,3 +8,5 @@
 - Voice: George (4.4 cents, answer 2.9 cents). Music: detective tune with walking bass, made in code.
 
 YouTube: WNVN4dQ9Qec, scheduled for Jan 1, 20:15.
+
+Uploaded Jan 2, 2027, 09:08, private with publishAt: the answer is `oQwpGGlmINA`, public at 21:10.

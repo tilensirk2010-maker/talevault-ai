@@ -10,3 +10,5 @@
 - `voices.py` makes the voice lines and `tl.json` (all times), `subs.py` adds the sentence times, `mix.py` makes all sounds and music with numbers and mixes them with the voices.
 - `sheet.sh dir fraction` takes one picture of every shot, `pick.sh dir fraction shots...` only some shots, `render.sh` makes the whole film (can be started again, it keeps finished pictures).
 - Mistake to remember: `Vector3.copy(color)` gives NaN and the whole picture turns black. Use `.set(c.r, c.g, c.b)`.
+
+Uploaded Jan 2, 2027, 09:08, private with publishAt: `ion5pHgyjVk`, public at 18:30.

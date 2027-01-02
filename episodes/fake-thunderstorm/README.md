@@ -4,3 +4,5 @@
 - Everything is invented.
 - Narrator: Laura (Juna). Dragon man: Eric. Look: blue night with lanterns, comic letters in capitals. Music: a night march, made in code (mix.py).
 - Code: `video-code/` here, shared parts in `episodes/_trio-code/`.
+
+Uploaded Jan 2, 2027, 09:08, private with publishAt: `bydKt0kHdhE`, public at 15:50.
