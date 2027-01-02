@@ -1,0 +1,6 @@
+# We Live Inside This Video
+Idea from Jan 2, 2027 ("can you make one that is 10/10", "and make that video idea"). Invented. About 75 s. Steps: script, yes; first 5 seconds, yes; then the whole film. Nothing posted.
+- The red ball with a red line behind it in the sky is a progress bar. After the jump it shows the real time left of the video.
+- Loop: the last second (breakfast, morning) is the first picture. The lines on the wall and the set table are seen early and explained at the end.
+- Never says "watch again", "like" or "subscribe".
+- Question for the description: What would you do in your last ten seconds?
