@@ -268,3 +268,6 @@ One creator looked at 45 channels that were stuck and then broke out (his own sh
 6. If everything is flat after 20 to 30 Shorts, change the recipe and give the new one at least 10 tries.
 
 **Used on Tale Vault (our reading):** normal is about 1,300 views. Spark: Pause At Midnight (3,824 on Jan 1, the user says about 6,000 later). Its sentence: "Pause and you get something that is only yours." The follow-ups are ready: claw, town, planet, dinner, garage, star, key. Second, weaker: Sleeping Giant (2,473, 2 times normal): "In this town we live ON or IN something impossible, and there is one rule."
+
+## News collage style (the user, Jan 2, 2027: "I like news collage")
+From reel https://www.instagram.com/reel/DhsmIQUn0WU/ (clipcat.app, 10 styles, number 4). Seen: black-and-white drawn person with a white cut-out edge, torn paper behind, only the flag in colour, a paper strip with the place and a blue typed label with the date, a fold in the paper; small movement, like paper pieces. Use for true history stories, not for town stories. Not copied: the politician and the shooting, the list of 10 styles. Idea proposed: the man who sold the Eiffel Tower twice (facts still to check, no yes yet).
