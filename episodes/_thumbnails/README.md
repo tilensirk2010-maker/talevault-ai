@@ -24,6 +24,7 @@ Right after an upload put it on with `thumbnails/set` (steps in `episodes/postin
 | balloon | secrets-are-balloons (made with a copy of its `film.js`) |
 | hat | town-on-a-giant-hat |
 | inside | town-inside-this-video (made with `video-code/vid_th.js`) |
+| `light.jpg` | One Light Must Stay On | DON'T TURN IT OFF! |
 | drag1, drag2, drag3, drag4 | last-dragon, parts 1 to 4 (made with `video-code/th.js` there, TikTok size is a crop) |
 
 ## TikTok size (the user, Dec 28)
