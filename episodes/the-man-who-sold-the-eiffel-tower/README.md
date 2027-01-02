@@ -13,4 +13,4 @@ Jan 2, 2027. The user: "I like news collage" (reel DhsmIQUn0WU), then "yes write
 - Four ElevenLabs voices through Composio sent (4 cents): 1 = Callum N2lVS1w4EtoT3dr4eOWO, 2 = George JBFqnCBsd6RMkjVDRZzb, 3 = Liam TX3LPaxmHKxFdv7VOQHJ, 4 = Brian nPczCjzI2devNBz1zQrb (stability .4, similarity .8, style .35). **The user chose 2 = George ("I like voice 2", Jan 2).** One storyteller for all lines. Now: whole film.
 ## Whole film (Jan 2, evening)
 1:43, 1237 pictures at 12 a second, George, 12 cents for the voice. `SC/out/TaleVault - The Man Who Sold The Eiffel Tower.mp4`. Thumbnail `_thumbnails/eiffel.jpg` ("SOLD?"), TikTok `tiktok/eiffel.jpg`, `description.txt`. Searched again on Jan 2: every source that looks at it names the 1961 book as the oldest known telling.
-Code: page = `film.js` (opening) + `film2.js` (45 scenes), joined as `film.js.full`; `rendG.sh`, `snd_G.py`. **Waiting for: film OK? then a day.**
+Code: page = `film.js` (opening) + `film2.js` (45 scenes), joined as `film.js.full`; `rendG.sh`, `snd_G.py`. **Film approved by the user ("Good", Jan 2, 18:40). Needs a day.**

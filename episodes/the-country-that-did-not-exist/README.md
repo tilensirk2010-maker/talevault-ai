@@ -1,0 +1,11 @@
+# The country that did not exist (Poyais)
+Long horizontal film for normal YouTube, 1920x1080, about 8 minutes. Jan 2, 2027: the user approved the Eiffel film ("Good") and asked: "now find another true story and make a long video about it". Sister film of the Eiffel story: news collage, red = lie. Status: script and first picture sent, **waiting for yes**. Nothing recorded (the Composio wallet was empty on Jan 2; George for this script about 45 to 50 cents).
+## Facts, checked by web search Jan 2 (summaries of pages, not the pages themselves)
+- Gregor MacGregor, Scottish soldier in the South American wars; 8 million acres from the king of the Mosquito Coast, "for rum and jewelry" in several sources; "Cazique" (prince) of Poyais; guidebook by "Captain Thomas Strangeways", 355 pages, 1822, widely thought to be himself; St Joseph with theatre and opera house; Poyais dollars for real money; banker Mauger; the Edinburgh cobbler as Official Shoemaker to the Princess.
+- Honduras Packet left London Sept 10, 1822, about 70 people; Kennersley Castle left Leith Jan 22, 1823, almost 200. Mexican Eagle from Belize found them in early May 1823, three trips. About 250 sailed, about 180 died (sources 160 to 180), fewer than 50 came back to Britain.
+- James Hastie lost two children; six people signed the paper of Oct 22, 1823 that cleared MacGregor and blamed Hector Hall and others.
+- France 1825: passports for a country nobody knew (30 or 60, sources differ), ship never left Le Havre; trial 1826, he was acquitted. Venezuela 1838 or 1839, pension, buried in Caracas Cathedral with military honours, 1845.
+- Left out on purpose: the cobbler's suicide (one source); "more trees" scene and all spoken lines are ours; "why they signed" is our guess and the script says so.
+- Checked later the same evening: first ship's people were in tents when the second came (March 1823); Hastie, a sawyer, with wife and two or three children (sources differ); Bank of Poyais notes at Spink auctions. Flag and army not confirmed, taken out.
+- To check again before drawing: that he sold Poyais papers for years after 1826.
+- **Hidden thing:** red = lie (as in the Eiffel film). In the first picture one child looks the other way, at the jungle.
