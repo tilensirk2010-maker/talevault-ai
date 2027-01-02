@@ -30,6 +30,7 @@ Every rule the user gave, once, as it is valid now. **If another file or an old 
 - No line about code or Claude. Only exception: the Scary House with its HOUSE prompt (Dec 27).
 - Say what is invented. End with a question.
 - The Alexander description does not name the other channel (Dec 27).
+- Every Short that is uploaded or scheduled gets our thumbnail; Claude puts it on itself, and deletes no video (Jan 2).
 - Every Short gets its own thumbnail, 1 to 4 big words; TikTok gets the 3:4 one; also when an old reminder does not mention it (Dec 27, 28; `episodes/_thumbnails/README.md`).
 
 ## YouTube
@@ -92,4 +93,4 @@ Openings change: rule first, or "result first, then: let me explain" in about ev
 What the numbers say so far (9 videos, a hint): "In this town" 65 to 68% stay, family comedy 52 to 62%, Scary House 35%. Pause games get the most comments.
 
 ## Waiting for the user
-Days for the two new pause games (star, key); Lord Blair Feb 2, 15:30; Instagram and TikTok from Jan 19 (`plan-jan20-feb5-proposal.md`); long-film channel look; umbrella story; phone verification for thumbnails (youtube.com/verify).
+Days for the two new pause games (star, key); Lord Blair Feb 2, 15:30; Instagram and TikTok from Jan 19 (`plan-jan20-feb5-proposal.md`); long-film channel look; umbrella story.

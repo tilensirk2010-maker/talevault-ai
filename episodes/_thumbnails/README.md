@@ -2,7 +2,7 @@
 
 Every Short we upload gets its own custom thumbnail that looks good and matches the video. Vertical 1080 x 1920 JPG, under 2 MB, a strong picture from the video and 1 to 4 big words. Look at it before using it. A new video needs a new one: add a line to `list.txt` and `cfg.json`, then `node mk.js <name>`.
 
-Right after an upload: POST `https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=<id>` for the Tale Vault channel (through Composio), then check with videos.list. Tested on Dec 28 at 9:15 with mom.jpg: YouTube answered 403, "The authenticated user doesn't have permissions to upload and set custom video thumbnails". Custom thumbnails are not switched on for the Tale Vault channel. The user has to verify the phone for THIS channel at youtube.com/verify (the first channel was verified, this one is new); after they say it is done, test again with one video (start the upload with uploadType=resumable, then PUT the picture to the upload address). Until then, still keep the video public, tell the user, and send them the picture for YouTube Studio.
+Right after an upload put it on with `thumbnails/set` (steps in `episodes/posting-plan.md`, "Upload rules"). Works since Jan 2, 2027; before that the channel's phone was not verified.
 
 | Picture | Video folder |
 |---|---|
