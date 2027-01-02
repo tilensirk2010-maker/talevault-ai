@@ -14,6 +14,16 @@ Wish of the user (Dec 27), after the reel DhbM6imjCTL (AINO, Rafael Nadal). One 
 | North Korea | Charles Ryu (user) | `goated-charles-ryu` |
 | Portugal | Cristiano Ronaldo (user) | `goated-cristiano-ronaldo` |
 | Switzerland | Roger Federer (user) | `goated-roger-federer` |
+| America | Kobe Bryant (user) | `goated-kobe-bryant` |
+| Brazil | Pelé (our pick) | `goated-pele` |
+| Jamaica | Usain Bolt (our pick) | `goated-usain-bolt` |
+| Philippines | Manny Pacquiao (our pick) | `goated-manny-pacquiao` |
+| Croatia | Luka Modric (our pick) | `goated-luka-modric` |
+| Poland | Marie Curie (our pick) | `goated-marie-curie` |
+| Germany | Albert Einstein (our pick) | `goated-albert-einstein` |
+| Ethiopia | Abebe Bikila (our pick) | `goated-abebe-bikila` |
+| South Africa | Nelson Mandela (our pick) | `goated-nelson-mandela` |
+| Italy | Leonardo da Vinci (our pick) | `goated-leonardo-da-vinci` |
 
 ## The same in every video
 
@@ -30,4 +40,4 @@ For Genghis Khan and Alexander the last line says "most powerful", not "most goa
 - 55 to 70 seconds. One narrator for the whole series.
 - To add a country: a new figure for the stage (figure + flag), a script, the story scenes.
 
-Code of the series: `goated-persons-video-code/` (`goat.js` = figures, stage and intro; one file per film; `lines.py` = scripts; `mix.py <film> 1.38` = sound). Films 6 to 10 (Greece, Norway, North Korea, Portugal, Switzerland): `goated-persons-video-code/part2/` with a longer `goat.js`.
+Code of the series: `goated-persons-video-code/` (`goat.js` = figures, stage and intro; one file per film; `lines.py` = scripts; `mix.py <film> 1.38` = sound). Films 6 to 10 (Greece, Norway, North Korea, Portugal, Switzerland): `goated-persons-video-code/part2/` with a longer `goat.js`. Films 11 to 20 (the ten from Jan 1, 2027): `part3/` with `lib3.js`.
