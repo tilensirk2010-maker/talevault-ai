@@ -8,3 +8,6 @@ Jan 2, 2027. The user: "I like news collage" (reel DhsmIQUn0WU), then "yes write
 - Jail: out on a sheet rope Sept 1, 1935, caught in Pittsburgh Sept 28; window-cleaner detail from Smithsonian; 20 years in all; died 1947.
 - Proof: earliest known telling is the 1961 book by J. F. Johnson (the Secret Service man) and Floyd Miller; he was not in Paris. The official site treats the sale as true. Before drawing: check again that no older telling is known (the line "the oldest telling we found").
 - Invented by us: all spoken lines, "how much?", the newspaper on the picture, his look.
+## Voice
+- Jan 2, the user: "video is ok but I dont like any voice" (the two free ones). The opening picture is OK.
+- Four ElevenLabs voices through Composio sent (4 cents): 1 = Callum N2lVS1w4EtoT3dr4eOWO, 2 = George JBFqnCBsd6RMkjVDRZzb, 3 = Liam TX3LPaxmHKxFdv7VOQHJ, 4 = Brian nPczCjzI2devNBz1zQrb (stability .4, similarity .8, style .35). Waiting for the choice. Whole script: about 15 to 20 cents.
