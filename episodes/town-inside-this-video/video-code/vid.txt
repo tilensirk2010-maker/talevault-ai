@@ -2,3 +2,40 @@ N .1|In this town, we live inside this video.
 N .25|That red ball is not the sun.
 N .15|It shows how much we have left.
 N .25|And when it reaches the other side, we end.
+N .3|I'm Milo. I'm nine. I have seventy five seconds.
+N 1.0|That was somebody swiping away.
+M .2|We don't take it personally.
+N .12|says the mayor. He is crying.
+N .25|When you pause, we freeze.
+N .35|The baker loves it. His bread never burns.
+N .2|Once, somebody paused Mister Finn in the middle of a sneeze.
+N .35|For two days.
+N .3|And when you turn the sound off.
+N 1.25|That was rude.
+N .35|Everybody tries to stop the red ball.
+N .15|The mayor asked it nicely.
+N .2|The firemen tied it to the church.
+N .55|Now we have no church.
+N .3|Only my grandma does nothing.
+N .12|She is setting the table. For breakfast.
+N .2|Grandma, there is no breakfast. There is only the end!
+G .2|Wash your hands.
+N .35|So I did it myself.
+N .08|I climbed the tallest roof, and I pulled the ball back.
+N 1.05|So I did it myself. I climbed the tallest.
+N .15|It worked!
+N .35|Then the rope broke.
+N .25|And the ball jumped. Forward.
+N .45|Now we had twenty five seconds. Because of me.
+N .3|I ran home.
+N .1|Grandma, I broke the ending.
+N .35|She opened the curtain. Behind it, the whole wall was full of little lines.
+N .15|Four thousand and twelve.
+N .25|Are you counting days?
+G .25|No. Endings.
+G .4|It always ends, Milo. And then somebody comes back.
+N .35|What if nobody does?
+G .35|Then we had a very good minute.
+N .35|She drew one more line.
+N .2|And it got dark.
+G .62|Good morning, Milo! Breakfast!

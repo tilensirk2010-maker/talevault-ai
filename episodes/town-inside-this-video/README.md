@@ -8,3 +8,6 @@ Idea from Jan 2, 2027 ("can you make one that is 10/10", "and make that video id
 ## Jan 2, 14:15
 - Script: the user said yes. First 6 seconds drawn (4 shots) and sent with two voices for Milo: A = am_liam (clearest, 89% of words understood by speech recognition), B = af_heart + am_puck (85%). Waiting for: opening OK? which voice? Only then draw the rest.
 - Code: `video-code/` (vid.txt = opening lines, vid-full.txt = first lines of the whole script; join vid_a.js + vid_b.js).
+- The user: "yes voice A" (am_liam, pitch 1.24). Whole film drawn: 90.6 s, 58 shots. Grandma af_heart + bf_emma, mayor bm_george.
+- Changed in the script: 75 instead of 70 seconds and 25 instead of 20, because these are the real seconds left until it gets dark. "she says" after "Wash your hands" left out (she has her own voice).
+- Join: cat vid_a.js vid_b.js > vid.js. Thumbnail "DON'T SWIPE!": vid_th.js.
