@@ -15,3 +15,8 @@
 - Jan 1: Santa J3nizOU8gBs (16:40), Stolen crown WNVN4dQ9Qec (20:15) uploaded 10:51 and scheduled.
 - Jan 2: Storm bydKt0kHdhE (15:50), long film ion5pHgyjVk (18:30), Crown answer oQwpGGlmINA (21:10) uploaded 09:08 and scheduled, thumbnails on.
 - **When switching a video to public (PUT part=status), always send also `"embeddable":true,"publicStatsViewable":true,"license":"youtube"`**: what is left out is reset to false.
+
+## The 49 videos without a day got one (Jan 2, the user: "and all the other videos give them their own date and time")
+- YouTube only, Jan 31 to Mar 2, in `videos.json`; folder of each: `glow-planner/folders.json`. At most 2 Shorts a day, goated persons and pause games never two days in a row with their own kind. Not in the plan: T-Rex and Huss (the user said no), Moon King (needs a song), scripts without a film (bus, tall fence, ship in a bottle).
+- On purpose: Marie Curie on Feb 11 (day of women and girls in science), This Letter Is Ten Years Late on Feb 14, Never Say Hello first of all.
+- **These 49 are NOT approved for upload until the user says yes to the dates.** The 45 night films still need thumbnails. Instagram and TikTok days: not decided.
