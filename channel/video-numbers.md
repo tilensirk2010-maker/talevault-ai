@@ -17,6 +17,9 @@ Compare fairly: numbers taken at different ages are not the same. Best is about 
 | 7 | The Last Slice Of Pizza | family comedy, nature film | 0:42 | Dec 31 19:23, 2.1 days after upload | about 1,235 (Studio "1,2 tis.") | **52.2%** (lowest so far) | 47.8% | 20 | 2 | 6.2 | "Here, in the wild kitchen, one slice remains." | 98% Shorts feed, 1% search, 513 unique viewers (fewest). Second wave of about 235 views some 32 h after upload. Curve (read by eye): about 140% at 0:00, 120% at 0:04, about 85% at 0:09, then flat (75% at 0:20), about 45% at the end. About 18 s watched per view (own sum), 43% of the length. The loss is all in the first 6 seconds: who stays, stays. |
 | 8 | We Live On A Sleeping Giant | impossible town rule | 1:11 | Jan 1 18:41, 2 days after upload | 2,473 (most of the first nine) | **67.8%** | 32.2% | 15 | **7** (most) | 22.1 | "In this town, we live on the back of a sleeping giant. And nobody is allowed to be loud." | 96% Shorts feed, 3% search, about 1,200 unique viewers (most). About 1,400 views in the first 2 to 3 hours, then slow growth, no clear second wave. Curve (read by eye): about 145% at 0:00, about 100% at 0:07, about 75% at 0:20, about 65% at 0:35, about 50% at the end, no steep fall. About 32 s watched per view (own sum), 45% of the length. Likes only 0.6% |
 | 9 | I Made A Scary Story In 6 Steps | scary, making-of | 0:39 | Jan 1 18:40, 1.9 days after upload | **118** (fewest) | **35.0%** (lowest) | 65.0% | 7 | 0 | 0.3 | "This is a scary story. And this is how it started." | 81% Shorts feed, 12% search, 38 unique viewers. About 80 views in the first 2 hours, then YouTube stopped showing it. Curve (read by eye): about 130% at 0:00, about 90% at 0:06, about 45% at 0:15, then flat to the end. About 9 s watched per view (own sum), 23% of the length. Few people, so the percent is rough |
+| 10 | Pause At Midnight! | pause game | 0:07 | Jan 2 14:01, 2.1 days after upload | **about 10,400** (Studio "10,4 tis.", most by far) | 53.5% (third lowest of the ten) | 46.5% | **278** | **13** (most) | 13.6 | on screen: "PAUSE AT MIDNIGHT! What will 2027 bring you?" | 94% Shorts feed, 4% search. 3,500 engaged views, **163% watched on average (11 s of 7 s): people replay it**, 1 share. About 3,300 views in the first 18 h or so, then a big second wave on Jan 1 (up to about 600 an hour), now down to about 50 an hour. Curve (read by eye): about 240% at 0:00, 190% at 0:03, 130% at the end, never under 100%. Likes 2.7% of views. Unique viewers 1,300 only counts until about Dec 31, not complete |
+
+**After 10 (Jan 2):** the most watched video has one of the lowest "stayed" numbers (53.5%). What it has and the stories do not: people watch it more than once (163%). So replays may matter more than we thought. One video, and New Year helped: the key game is the next test.
 
 **After 9 (Jan 1):**
 - "In this town" stories: 72.3% (first channel), 67.8%, 67.8%, 65.6%. Family comedy: 61.5%, 59.0%, 58.7%, 55.2%, 52.2%. Still no overlap, now 4 against 5.
@@ -80,3 +83,11 @@ Skip rate: lower is better. The curves are read by eye.
 - Viewer feedback, Pause At Midnight, Jan 1: "The 7 look like 1": in the next clock or number game make the digits clearer.
 - Pause At Midnight, 12:38: 13 comments in the list, two not answered by us yet (texts given to the user, quota was out at 12:37 after two uploads).
 - Pause At Midnight, Jan 1 afternoon, from the user: about 6,000 views on YouTube. Two more pause games made because of it (`pause-the-egg`, `pause-the-star`).
+
+## TikTok (screenshots from the user; own table, not counted in the 15)
+
+| Video | Length | Measured | Views | Viewers | Likes | Comments | Shares | New followers | Average watched | Watched to the end | Notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Pause At Midnight | 0:07 | Jan 2 afternoon, 2 days after posting | 263 | 221 | 4 (1.5%) | 1 | 0 | 0 | 4.2 s | 21.2% | Nearly all views on the first day, then it stood still. "Most viewers stopped at 0:01". For You 93.1%, profile 5.2%. 73% female, 18 to 24 46%, 25 to 34 38%. **Slovenia 45.7%, Croatia 34.3%, Bulgaria 8.2%, Bosnia 3.9%, Germany 3.9%; the USA is not in the list** |
+
+- On TikTok our English videos are shown mostly in Slovenia and Croatia; on YouTube mostly in the USA. Our guess: TikTok starts near the place of the account. One video, not a rule yet.
