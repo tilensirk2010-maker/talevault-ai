@@ -11,3 +11,4 @@ Idea from Jan 2, 2027 ("can you make one that is 10/10", "and make that video id
 - The user: "yes voice A" (am_liam, pitch 1.24). Whole film drawn: 90.6 s, 58 shots. Grandma af_heart + bf_emma, mayor bm_george.
 - Changed in the script: 75 instead of 70 seconds and 25 instead of 20, because these are the real seconds left until it gets dark. "she says" after "Wash your hands" left out (she has her own voice).
 - Join: cat vid_a.js vid_b.js > vid.js. Thumbnail "DON'T SWIPE!": vid_th.js.
+- The user approved the finished film on Jan 2 ("yes both are good"). Day: proposed Jan 12, 16:47 (Warm Floor moves to Mar 3, 16:25; Instagram Jan 12 19:25 and TikTok Jan 14 16:00 too); wait for the yes to the day.
