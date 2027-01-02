@@ -1,0 +1,36 @@
+N .1|In this town, every house must leave one light on at night.
+N .2|And nobody remembers why.
+N .25|But we all know what happens if you don't.
+N .3|It comes closer.
+N .3|It has no lights. And it makes no sound.
+N .2|So the baker sleeps with sunglasses.
+N .15|And the mayor pays a man to watch his lamp. And a second man, to watch the first man.
+N .3|I'm Nora. I count the lights every night. Ten houses. Ten lights.
+N .2|Only my grandma is not afraid. Every night she knocks on the window.
+N .15|Three knocks. And one small one.
+G .9|Old habit.
+N .35|Then, on Monday, one light went out.
+N .2|The mayor said it was moths. He gave them a parking ticket.
+N .25|Nine. Eight. Seven.
+N .15|Every night, the ship came lower.
+N .2|And every morning, there was a new man in town. In an old yellow raincoat.
+N .15|He paid for his bread with very old money.
+N .3|Six. Five. Four. Now it touched the church.
+N .2|Three. Two. One.
+N .5|Mine.
+N .3|And I was so scared that I did something stupid.
+N .15|I pulled the blanket over my window.
+N .5|The ship stopped. And slowly, it turned away.
+N .3|Then Grandma came in, with a photo.
+N .15|Ten sailors. Ten yellow raincoats. Lost at sea, fifty years ago.
+G .3|Nora. The light was never there to keep them away.
+N .35|I ran to the roof. I held my lamp as high as I could.
+N .15|Here! We are here!
+N .9|Nothing.
+N .6|And then, on our door.
+N .2|Three knocks. And one small one.
+N 1.2|He was wet. He was twenty six years old.
+N .3|And he was my grandpa.
+N .6|In this town, we leave one light on.
+N .2|Tonight, Grandpa turned mine off.
+N .4|Would you leave yours on? Light, or dark?
