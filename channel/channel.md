@@ -256,3 +256,15 @@ https://www.instagram.com/reel/DhqSxvwBpED/ : 21 s, 3D factory, 892 likes and 89
 - "Comment DOUBLE, I send you three prompts": people comment because they get something. That gives about one comment per like, not proof that the film is loved. For our stories the free gift is the game (which pet did you get?), not a prompt.
 - Every spoken idea is one thing you can see: days are metal blocks that a press crushes, usage is a tank that is half full. Worth using in our explainers.
 - The last picture is the comment word, big, in the scene itself. Worth a test at the end of a town story.
+
+## Learned from "how to escape the 1,000 views jail" (Hhx-O7f_N7A, 9:47, sent by the user Jan 2, 2027, read via transcript, $0.0003)
+
+One creator looked at 45 channels that were stuck and then broke out (his own sheet, not checked; he sells a membership with it). Only winners are in the sample, so a hint, not proof.
+1. Let dead Shorts go: of 400+ stuck at about 1K, none reached 5K two weeks later. Look at a Short for 2 days, then stop.
+2. Keep the recipe, change the idea. The hit looked like the Shorts before it. **Two questions before every script: does everybody know this thing already? Is there something about it that makes them go "wait, what?" If one is no, fix the idea first.**
+3. The spark: a Short with 3 times the normal views comes before the big one. Say in one sentence why it worked, write 10 ideas for that sentence, keep 3, make all 3 before posting the first.
+4. After a hit the next ones are often small again (Noah's Ark 5M, then seven under 4,000). Do not delete, do not change the style. Count how often a good one comes (1 in 14 before, almost 1 in 4 after).
+5. Keep posting after a hit: twice as many second hits. First a part two or the same idea from a new side.
+6. If everything is flat after 20 to 30 Shorts, change the recipe and give the new one at least 10 tries.
+
+**Used on Tale Vault (our reading):** normal is about 1,300 views. Spark: Pause At Midnight (3,824 on Jan 1, the user says about 6,000 later). Its sentence: "Pause and you get something that is only yours." The follow-ups are ready: claw, town, planet, dinner, garage, star, key. Second, weaker: Sleeping Giant (2,473, 2 times normal): "In this town we live ON or IN something impossible, and there is one rule."

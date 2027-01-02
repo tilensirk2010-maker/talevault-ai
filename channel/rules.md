@@ -30,6 +30,7 @@ Every rule the user gave, once, as it is valid now. **If another file or an old 
 - No line about code or Claude. Only exception: the Scary House with its HOUSE prompt (Dec 27).
 - Say what is invented. End with a question.
 - The Alexander description does not name the other channel (Dec 27).
+- YouTube API has a daily limit (new at 09:00 Nova Gorica). On Jan 2 it was used up at about 12:30 by uploads and thumbnail tries: put the day's uploads first, then at most a few thumbnails, no repeated tries.
 - Every Short that is uploaded or scheduled gets our thumbnail; Claude puts it on itself, and deletes no video (Jan 2).
 - Every Short gets its own thumbnail, 1 to 4 big words; TikTok gets the 3:4 one; also when an old reminder does not mention it (Dec 27, 28; `episodes/_thumbnails/README.md`).
 
