@@ -1,0 +1,4 @@
+N .1|In this town, we live inside this video.
+N .25|That red ball is not the sun.
+N .15|It shows how much we have left.
+N .25|And when it reaches the other side, we end.

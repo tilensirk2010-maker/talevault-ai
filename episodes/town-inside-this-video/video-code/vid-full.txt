@@ -1,0 +1,18 @@
+N .1|In this town, we live inside this video.
+N .25|That red ball is not the sun.
+N .15|It shows how much we have left.
+N .25|And when it reaches the other side, we end.
+N .3|I'm Milo. I'm nine. I have seventy seconds.
+N 1.0|That was somebody swiping away.
+M .2|We don't take it personally.
+N .2|When you pause, we freeze. The baker loves it. His bread never burns.
+N .2|Once, somebody paused Mister Finn in the middle of a sneeze. For two days.
+N .3|And when you turn the sound off.
+N 1.3|That was rude.
+N .4|Everybody tries to stop the red ball.
+N .15|The mayor asked it nicely.
+N .2|The firemen tied it to the church. Now we have no church.
+N .2|Only my grandma does nothing. She is setting the table. For breakfast.
+N .2|Grandma, there is no breakfast. There is only the end!
+G .15|Wash your hands.
+N .4|So I did it myself. I climbed the tallest roof, and I pulled the ball back.

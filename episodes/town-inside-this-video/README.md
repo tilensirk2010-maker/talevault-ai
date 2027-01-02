@@ -4,3 +4,7 @@ Idea from Jan 2, 2027 ("can you make one that is 10/10", "and make that video id
 - Loop: the last second (breakfast, morning) is the first picture. The lines on the wall and the set table are seen early and explained at the end.
 - Never says "watch again", "like" or "subscribe".
 - Question for the description: What would you do in your last ten seconds?
+
+## Jan 2, 14:15
+- Script: the user said yes. First 6 seconds drawn (4 shots) and sent with two voices for Milo: A = am_liam (clearest, 89% of words understood by speech recognition), B = af_heart + am_puck (85%). Waiting for: opening OK? which voice? Only then draw the rest.
+- Code: `video-code/` (vid.txt = opening lines, vid-full.txt = first lines of the whole script; join vid_a.js + vid_b.js).
