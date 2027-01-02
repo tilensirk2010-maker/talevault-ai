@@ -18,3 +18,7 @@
 **YouTube money rule from Feb 1, 2027** (new applicants): 1,000 subscribers + 8,000 watch hours in 365 days, or 20M Shorts views in 90 days. Until then 4,000 h or 10M. The small level (500 subs, 3,000 h or 3M Shorts views) stays. Views in the Shorts feed do not count as watch hours. 4,000 h = about 48,000 views of 5 minutes. Under 18 a parent is needed for the money part. Sources: blog.youtube (partner program updates 2027), searchenginejournal.com, thenextweb.com.
 
 Reel DhE4z_Hxffq (Dec 29): "50 reels ready" with Claude Code: read the last 15 reels, keep what the top 3 did, draw in code, nothing goes out before a yes. We already do all of it.
+
+## Explainer videos (Jan 2, from a Reel by @leotalksgen the user sent)
+- The Reel says: a channel passed 100,000 subscribers with 23 animated explainer videos (channel not named, not checked); script, scenes, voice and cut all made by Claude with "a skill" he sends after a comment. We do not need it. Only the words were read, the picture was not seen.
+- Our answer: 4/10 for Tale Vault (mixes the audience), 7/10 for a second channel. Next step after the 45 videos and the planner: one test of about 60 seconds, "Why You Forget Your Dreams" (true facts with sources), then the user decides.
