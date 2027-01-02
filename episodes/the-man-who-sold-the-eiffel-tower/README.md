@@ -1,5 +1,5 @@
 # The man who sold the Eiffel Tower
-Jan 2, 2027. The user: "I like news collage" (reel DhsmIQUn0WU), then "yes write the script and make the picture". **Script and one picture shown, waiting for a yes. No film, no voice, no day yet.**
+Jan 2, 2027. The user: "I like news collage" (reel DhsmIQUn0WU), then "yes write the script and make the picture". Script and picture: yes ("Yes", Jan 2). Opening (first 10 s, 12 pictures a second like cut paper) sent with two voices: A = am_eric (clearest), B = bm_daniel (British). **Waiting for: opening OK? which voice?** Nothing posted, no day yet. `video-code/`: `rend.sh A`, then `snd_op.py A`.
 - Look: news collage. Black and white paper people with a cut-out edge, dots like old print, torn paper. **Hidden rule: only what is a lie is red** (SOLD tag, fake paper, his tie). Plan for the last lines: the whole tower, then the whole picture turns red.
 - `picture-code/`: `node pic.js`, then `python3 post.py` -> `pic.jpg` (run in a scratch folder).
 ## Facts (checked by web search on Jan 2; the pages themselves could not be opened)

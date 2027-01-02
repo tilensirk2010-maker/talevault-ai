@@ -1,0 +1,5 @@
+N 0.12|This man just sold the Eiffel Tower.
+N 0.22|It is not his.
+N 0.38|So the story goes.
+N 0.22|Paris nineteen twenty five.
+N 0.35|Victor Lustig opens a newspaper.
