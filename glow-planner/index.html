@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><title>Glow planner 2027</title>
 <meta name="claude:search" content="A personal planner that looks like glowing blue glass, for 2027 with nine pages: today, a Jarvis page with a glowing globe, a studio with video ideas, scripts and posts, a desk with a daily digest, money, a decision journal and other channels, week, year, mind maps, notes and settings. A person plans days by typing plain sentences, drags plans in a week calendar, and tracks water, sleep, movement, reading, habits, streaks and mood. The glow starts yellow and can be changed to any colour. A life dashboard, habit tracker and life wheel in one page.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap">
 <link rel="stylesheet" href="app.css"></head><body>
 <header id="bar"><div id="top0"><p id="brand"></p><p id="hline"></p></div><nav aria-label="Pages" id="nav"></nav><div id="clock"><b></b><span></span></div><button id="colour" class="round" aria-label="Change colour"></button></header>
 <p id="msg" role="status">Opening your planner…</p>
@@ -63,7 +63,10 @@
  <section id="c-heat"><h2>Every day of 2027<small id="hl"></small></h2><div class="scroll" id="hs"><div id="heat"></div></div><p id="hinfo">Tap a square to see that day.</p></section>
 </div>
 <div id="p-maps" hidden><section id="c-map"><div class="row"><h1 id="mt">Mind maps</h1><div id="crumbs"></div></div><div id="mview"><div id="stage"></div></div><div class="row foot"><p id="mhelp"></p><button class="round" id="zo" aria-label="Zoom out">−</button><button class="chip" id="zf">Fit</button><button class="round" id="zi" aria-label="Zoom in">+</button></div></section></div>
-<div id="p-notes" class="grid" hidden><section id="c-nl"><h2>Notes<button class="go" id="nnew">New note</button></h2><input id="i-find" type="search" aria-label="Search notes" placeholder="Search"><div id="nlist"></div></section>
+<div id="p-notes" class="grid" hidden><div id="jtabs" role="group" aria-label="Journal or notes"><button class="chip" data-jv="book">Journal</button><button class="chip" data-jv="notes">Notes</button></div>
+ <div id="c-book"><div id="book"><div class="edge el"></div><div class="edge er"></div><div class="pg pl" id="jleft"></div><div class="pg pr"><textarea id="i-jr" aria-label="Your journal for this day" placeholder="Write here. It saves by itself." maxlength="6000"></textarea></div><i class="rib"></i></div><div class="row" id="jnav"><button class="chip" data-js="-1">Day before</button><button class="chip" data-js="0">Today</button><button class="chip" data-js="1">Next day</button></div></div>
+ <section id="c-jcal"><h2 id="jmon"></h2><div id="jcal"></div></section><section id="c-jback"><h2>Looking back</h2><div id="jback"></div></section>
+ <section id="c-nl"><h2>Notes<button class="go" id="nnew">New note</button></h2><input id="i-find" type="search" aria-label="Search notes" placeholder="Search"><div id="nlist"></div></section>
  <section id="c-ne"><input id="i-ntitle" aria-label="Title" placeholder="Title" maxlength="120" autocomplete="off"><textarea id="i-nbody" aria-label="Note" placeholder="Write here. It saves by itself." maxlength="60000"></textarea><div class="row"><p id="nat"></p><button class="txt" id="ndel">Delete note</button></div></section></div>
 <div id="p-me" class="grid" hidden>
  <section class="glow" id="c-col"><h2>Your colour</h2><div id="sw"></div><label class="hue">Any colour<input type="range" id="i-hue" min="0" max="360" step="1"></label><label class="sw"><input type="checkbox" id="s-auto">New colour every hour, 7:00 to 22:00. At night: the colour you picked</label></section>
