@@ -22,6 +22,7 @@ Right after an upload put it on with `thumbnails/set` (steps in `episodes/postin
 | galex, ghaal, gryu, gcr, gfed | goated-alexander-the-great, goated-erling-haaland, goated-charles-ryu, goated-cristiano-ronaldo, goated-roger-federer |
 | ny27, trex, f1 | pause-at-midnight, trex-ten-steps, verstappen-brazil-pov (trex and f1: `verstappen-brazil-pov/video-code/thumb.py`) |
 | balloon | secrets-are-balloons (made with a copy of its `film.js`) |
+| hat | town-on-a-giant-hat |
 | drag1, drag2, drag3, drag4 | last-dragon, parts 1 to 4 (made with `video-code/th.js` there, TikTok size is a crop) |
 
 ## TikTok size (the user, Dec 28)

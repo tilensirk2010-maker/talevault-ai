@@ -1,0 +1,36 @@
+N 0.05|In this town, we live on top of a giant hat.
+N 0.25|And nobody is allowed to say hello.
+N 0.4|You see, the man under the hat is very polite.
+N 0.25|If you say hello, he lifts his hat.
+N 0.2|And if he lifts his hat, we all fall off.
+N 0.35|So when we meet, we say goodbye.
+N 0.25|When the phone rings, we just breathe.
+N 0.25|And our parrot wears a scarf around his beak.
+N 0.45|My name is Nelly. And my brother Otto is one.
+N 0.3|He has never said a word.
+N 0.25|The whole town is very happy about that.
+N 0.5|Then came Sunday. Otto stood up in church.
+N 0.3|He looked at everybody. And he opened his mouth.
+O 0.45|Hell
+N 0.25|The mayor gave him a bread roll.
+O 0.5|Low!
+N 0.9|Nobody moved.
+N 0.4|Then the ground did.
+N 0.5|The hat went up. And up.
+N 0.25|The church went left. The bakery went right.
+N 0.25|I held Otto. And Otto held the bread roll.
+N 0.3|And everybody screamed the last word they would ever say.
+G 0.2|Goodbye!
+N 0.55|And the hat stopped.
+N 0.5|Of course. He is polite.
+N 0.25|When you say goodbye, he puts it back on.
+N 0.6|Then I looked over the edge. Nobody ever did.
+N 0.35|And I saw his face. He was smiling.
+N 0.45|For three hundred years, we only told him goodbye.
+N 0.6|So now, every Sunday at ten, we tie ourselves to our chairs.
+N 0.3|One. Two. Three.
+G 0.2|Hello!
+N 0.5|And last Sunday, he said it back.
+B 0.5|Hello.
+N 0.7|We are still looking for the roof.
+N 0.5|Would you say it? Comment hello.
