@@ -1,4 +1,6 @@
 # Glow planner 2027
+**Look since Jan 2, 2027: blue glass** like the reel of @haejuicyy (https://www.instagram.com/reel/DhmW4IEpytb/): glass cards with light edges, a big line on top (`headline`), the bar at the bottom. New on Today: one box for everything (`logOf`, `preview`: "drank 0.5 l, feeling tired, dentist tue 16:00" becomes water, mood and plans), water glass, sleep ring with a moon and a sun to drag (`dial`, 15 minute steps), ring of light for the percent (`gauge`). All styles of the look are at the end of `app.css`. The colour of every hour still works; Blue (258) is the colour of the reel. Not taken over: supplements, protein, muscles, run routes (need a watch or do not fit).
+
 Private planner page for the user (dark, glowing, yellow by default, any colour). Style from a reel the user sent on Dec 28.
 - `index.html`, `app.css`, `app.js`: the page. Data is saved in the page's own database (owner only).
 - Colour: a new one every hour from 7:00 to 22:00 (`hourCol` in `app.js`), at night the colour the user picked. Picking a colour turns this off; the switch is on the page "Me".
